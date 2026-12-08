@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Homomorphisms of oriented subcubic graphs to the Paley tournament on seven vertices</title>
+<meta name="description" content="A characterization of the oriented graphs of maximum degree at most three that map to the Paley tournament on seven vertices, oriented 7-colourings of 3-edge-connected cubic graphs, and a Lean 4 proof.">
+<meta name="citation_title" content="Homomorphisms of oriented subcubic graphs to the Paley tournament on seven vertices">
+<meta name="citation_author" content="Kimura, Sosuke">
+<meta name="citation_publication_date" content="2026/12/08">
+<meta name="citation_online_date" content="2026/12/08">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="oriented colouring; oriented chromatic number; graph homomorphism; Paley tournament; cubic graph; subcubic graph; formal verification; Lean 4">
+<meta name="citation_pdf_url" content="https://so-zes.github.io/oriented-subcubic-paley/paper.pdf">
+<meta name="citation_abstract_html_url" content="https://so-zes.github.io/oriented-subcubic-paley/">
+<meta name="DC.title" content="Homomorphisms of oriented subcubic graphs to the Paley tournament on seven vertices">
+<meta name="DC.creator" content="Kimura, Sosuke">
+<meta name="DC.date" content="2026-12-08">
+<meta name="DC.type" content="Text.Preprint">
+<link rel="canonical" href="https://so-zes.github.io/oriented-subcubic-paley/">
+<style>
+  body { max-width: 46rem; margin: 2.5rem auto; padding: 0 1.2rem; font: 17px/1.6 Georgia, "Times New Roman", serif; color: #1d1d1d; background: #fff; }
+  h1 { font-size: 1.7rem; line-height: 1.3; margin-bottom: .4rem; }
+  .author { font-size: 1.1rem; margin: 0; }
+  .meta { color: #555; font-size: .95rem; margin-top: .2rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  a { color: #1a4fa0; }
+  .links a { display: inline-block; margin: .2rem 1rem .2rem 0; }
+  table { border-collapse: collapse; font-size: .92rem; margin: .6rem 0; }
+  th, td { text-align: left; padding: .2rem .8rem .2rem 0; border-bottom: 1px solid #ddd; vertical-align: top; }
+  pre { background: #f5f5f5; padding: .8rem; overflow-x: auto; font-size: .85rem; line-height: 1.4; }
+</style>
+</head>
+<body>
+<h1>Homomorphisms of oriented subcubic graphs to the Paley tournament on seven vertices</h1>
+<p class="author">Sosuke Kimura</p>
+<p class="meta">Preprint, 8 December 2026. 48 pages.</p>
+
+<p class="links">
+  <a href="paper.pdf">Paper (PDF)</a>
+  <a href="https://github.com/So-Zes/oriented-subcubic-paley">Lean 4 proof (GitHub)</a>
+</p>
+
+<h2>Abstract</h2>
+<p>Let <i>Q</i> be the Paley tournament on ℤ<sub>7</sub>, with <i>a</i> → <i>b</i> if and only if <i>b</i> − <i>a</i> ∈ {1, 2, 4}.
+We characterize the oriented graphs of maximum degree at most three that admit a homomorphism to <i>Q</i>:
+such a graph maps to <i>Q</i> if and only if it contains no member of an explicit list 𝒮, which consists of
+the transitive <i>K</i><sub>4</sub>, finitely many orientations of the prism, of a cubic graph of order eight and of the cube,
+and an infinite family of chains of alternating squares.
+For graphs with a vertex of degree at most two the characterization is close to known results of
+Duffy, MacGillivray and Sopena; the new part is the cubic case.
+The centre of the proof is the statement that every cyclically 4-edge-connected cubic graph other than
+<i>K</i><sub>4</sub>, <i>K</i><sub>3,3</sub> and the cube is <i>Q</i>-universal: each of its orientations maps to <i>Q</i>.
+As consequences, every orientation of a 3-edge-connected cubic graph has an oriented 7-colouring,
+which proves Sopena's conjecture on oriented colourings of graphs of maximum degree three for this class,
+and every orientation of a connected graph of maximum degree three without triangles and without <i>K</i><sub>2,3</sub>
+has an oriented 7-colouring.
+The main theorem and these two consequences are verified in the proof assistant Lean 4 with Mathlib;
+the formal proof uses only the three standard axioms and was re-checked module by module by the Lean kernel.</p>
+
+<h2>Use of AI</h2>
+<p>The proof, the formal proof and the text of the paper were produced by AI systems, which the author set up and directed.
+The table lists the harness, the model and the reasoning effort used for each part of the work.</p>
+<table>
+<tr><th>Work</th><th>Harness</th><th>Model</th><th>Effort</th></tr>
+<tr><td>Search for the proof</td><td>Codex CLI</td><td>GPT-6.2 Astra (OpenAI)</td><td>max</td></tr>
+<tr><td></td><td>Claude Code</td><td>Claude Opus 5.5 (Anthropic)</td><td>xhigh</td></tr>
+<tr><td>Independent checks of the proof</td><td>Claude Code</td><td>Claude Opus 5.5</td><td>xhigh</td></tr>
+<tr><td>Writing of the paper</td><td>Claude Code</td><td>Claude Opus 5.5</td><td>xhigh</td></tr>
+<tr><td>Lean formalization</td><td>Codex CLI</td><td>GPT-6.2 Astra</td><td>max</td></tr>
+<tr><td></td><td>Claude Code</td><td>Claude Opus 5.5</td><td>high, xhigh</td></tr>
+<tr><td>Acceptance check</td><td>Claude Code</td><td>Claude Opus 5.5</td><td>xhigh</td></tr>
+<tr><td>Editing of the English</td><td>Antigravity CLI</td><td>Gemini 4 Neon (Google)</td><td>high</td></tr>
+<tr><td>Checks of the edits and the references</td><td>Claude Code</td><td>Claude Sonnet 5.5 (Anthropic)</td><td>medium</td></tr>
+</table>
+<p>The proof has not been read by a human referee. Section 21 of the paper states what the Lean check covers.</p>
+
+<h2>Cite</h2>
+<pre>@misc{Kimura2026oriented,
+  author = {Kimura, Sosuke},
+  title  = {Homomorphisms of oriented subcubic graphs to the {P}aley tournament on seven vertices},
+  year   = {2026},
+  month  = dec,
+  note   = {Preprint, with a Lean 4 proof},
+  url    = {https://so-zes.github.io/oriented-subcubic-paley/}
+}</pre>
+
+<h2>Licence</h2>
+<p>The paper is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+The Lean code is licensed under the Apache License 2.0.</p>
+</body>
+</html>
