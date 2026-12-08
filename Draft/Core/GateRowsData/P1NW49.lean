@@ -1,0 +1,63 @@
+import Draft.Core.GateStarPlanes
+
+/-! # Mixed-radix weights for one oriented gate slot -/
+
+namespace Seven.GateStar.P1NW49
+
+def weights : Array Nat := #[
+  0x0,
+  0x1,
+  0x1,
+  0x1,
+  0x1,
+  0x1,
+  0x1,
+  0x2000000000000,
+  0x0,
+  0x2000000000000,
+  0x1,
+  0x2000000000001,
+  0x2000000000000,
+  0x2000000000001,
+  0x2000000000000,
+  0x2000000000001,
+  0x0,
+  0x2000000000000,
+  0x2000000000000,
+  0x2000000000001,
+  0x1,
+  0x2000000000000,
+  0x1,
+  0x2000000000000,
+  0x0,
+  0x0,
+  0x1,
+  0x2000000000001,
+  0x2000000000000,
+  0x2000000000000,
+  0x2000000000001,
+  0x2000000000001,
+  0x0,
+  0x1,
+  0x2000000000000,
+  0x2000000000000,
+  0x2000000000000,
+  0x0,
+  0x2000000000001,
+  0x1,
+  0x0,
+  0x1,
+  0x2000000000000,
+  0x0,
+  0x1,
+  0x1,
+  0x2000000000000,
+  0x2000000000001,
+  0x0]
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 300000
+
+theorem correct : CorrectPlane weights 1 true 49 := by decide +kernel
+
+end Seven.GateStar.P1NW49

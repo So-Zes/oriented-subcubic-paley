@@ -1,0 +1,2 @@
+import Draft.Core.GateRowsData.BetaIrreducible3Part0
+import Draft.Core.GateRowsData.BetaIrreducible3Part1

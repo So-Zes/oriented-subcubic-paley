@@ -1,0 +1,18 @@
+import Draft.Core.GatePrintedModels
+
+/-! # Exceptional assignments in scalar-orbit order -/
+
+namespace Seven.GateBits.AlphaIrreducible6Modes
+
+def m660 : ModeRow := ⟨660,0,[]⟩
+def m676 : ModeRow := ⟨676,0,[]⟩
+def m678 : ModeRow := ⟨678,0,[]⟩
+def m684 : ModeRow := ⟨684,0,[]⟩
+def m746 : ModeRow := ⟨746,0,[]⟩
+def m754 : ModeRow := ⟨754,0,[]⟩
+def m764 : ModeRow := ⟨764,0,wordBlock 20 6 0xb83659ef198a4840979804bcc02894⟩
+def m770 : ModeRow := ⟨770,2,[]⟩
+def m772 : ModeRow := ⟨772,2,[]⟩
+def m778 : ModeRow := ⟨778,2,[]⟩
+
+end Seven.GateBits.AlphaIrreducible6Modes

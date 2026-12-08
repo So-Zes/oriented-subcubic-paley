@@ -1,0 +1,30 @@
+import Draft.Core.GateRowsData.SignedMode3x1332
+import Draft.Core.GateRowsData.SignedMode3x3898
+import Draft.Core.GateRowsData.WideTransfer3x3898Data
+import Draft.Core.GateRowsData.WideTransfer3x3898Locations
+
+/-! # Consecutive windows of the physical exceptional boundary -/
+
+namespace Seven.GateSheet.WideTransfer3x3898
+
+open GateBits
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+theorem w5120 : ExceptionBlocks.window image SignedMode3x1332.values SignedMode3x3898.values locations 5120 128=true := by
+  decide +kernel
+
+theorem w5248 : ExceptionBlocks.window image SignedMode3x1332.values SignedMode3x3898.values locations 5248 128=true := by
+  decide +kernel
+
+theorem w5376 : ExceptionBlocks.window image SignedMode3x1332.values SignedMode3x3898.values locations 5376 128=true := by
+  decide +kernel
+
+theorem w5504 : ExceptionBlocks.window image SignedMode3x1332.values SignedMode3x3898.values locations 5504 128=true := by
+  decide +kernel
+
+theorem w5632 : ExceptionBlocks.window image SignedMode3x1332.values SignedMode3x3898.values locations 5632 51=true := by
+  decide +kernel
+
+end Seven.GateSheet.WideTransfer3x3898

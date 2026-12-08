@@ -1,0 +1,3 @@
+import Draft.Core.GateRowsData.beta1betaGroup20ModesPart0
+import Draft.Core.GateRowsData.beta1betaGroup20ModesPart1
+import Draft.Core.GateRowsData.beta1betaGroup20ModesPart2

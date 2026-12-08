@@ -1,0 +1,28 @@
+import Draft.Core.GateProbeNumbers
+import Draft.Core.GateRowsData.beta1betaScreen
+
+/-! # Numbered cycle witnesses for the physical gate screen -/
+
+namespace Seven.GateProbe.beta1betaProbeWalks
+
+open GateModeBits
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+private theorem block0 : checked 3 (beta1betaScreen.witnesses.take 16)=true := by decide +kernel
+
+private theorem block1 : checked 3 ((beta1betaScreen.witnesses.drop 16).take 16)=true := by decide +kernel
+
+private theorem block2 : checked 3 ((beta1betaScreen.witnesses.drop 32).take 16)=true := by decide +kernel
+
+private theorem block3 : checked 3 ((beta1betaScreen.witnesses.drop 48).take 16)=true := by decide +kernel
+
+private theorem block4 : checked 3 ((beta1betaScreen.witnesses.drop 64).take 16)=true := by decide +kernel
+
+private theorem block5 : checked 3 ((beta1betaScreen.witnesses.drop 80).take 16)=true := by decide +kernel
+
+theorem tested : checked 3 beta1betaScreen.witnesses=true :=
+  (checked_take_drop 3 16 (xs:=beta1betaScreen.witnesses) block0 (checked_take_drop 3 16 (xs:=(beta1betaScreen.witnesses.drop 16)) block1 (checked_take_drop 3 16 (xs:=(beta1betaScreen.witnesses.drop 32)) block2 (checked_take_drop 3 16 (xs:=(beta1betaScreen.witnesses.drop 48)) block3 (checked_take_drop 3 16 (xs:=(beta1betaScreen.witnesses.drop 64)) block4 block5)))))
+
+end Seven.GateProbe.beta1betaProbeWalks

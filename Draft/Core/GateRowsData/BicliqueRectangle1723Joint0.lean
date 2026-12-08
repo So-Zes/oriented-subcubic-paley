@@ -1,0 +1,82 @@
+import Draft.Core.GateRowsData.BicliqueRectangle1723Chart
+
+/-! # Independent joint-mask checks on common hub triples -/
+
+namespace Seven.GateStar.Joint.F1723
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+def hubs0 : List Nat :=
+  [0x1a2479cea9300ec702d, 0x1a9c71cae06fa89181a, 0xd5632e16d9947822, 0xd423719712b8ea3b,
+   0x1a946e1cd3572950a69, 0xd561ce04fa190a03, 0xd522912631c47019, 0x1aa54e68f96aab90c02]
+
+def area0 : Nat := 0x2880105329073000039d1535000000000006f060907b904100000104121073000020900250000000000000020909290630
+
+theorem checked0 : Covered area0 :=
+  Masks.Cover.packed hubs0 (by decide +kernel)
+
+def hubs1 : List Nat :=
+  [0x1a1c715a702f9745e18, 0xd5630e3572a8ec3c, 0xd56a91b72aa0e23e, 0xd5632db3d14c7814,
+   0x1a9471c6ad3b9c0500b, 0xd1238d5571fcce2b, 0x1aab95c4ae431c04c0a, 0x1aac4db67c388f04c0a]
+
+def area1 : Nat := 0x8849004000400000001008000000000000000000008847006884900500000004900141e300000000000039040006b4b006
+
+theorem checked1 : Covered area1 :=
+  Masks.Cover.packed hubs1 (by decide +kernel)
+
+def hubs2 : List Nat :=
+  [0x1a946200e5571c00c02, 0x1a9bf9c0a945a246018, 0x1aac61d2e23e9887806, 0x1aac4a16e0449682e0d,
+   0x1aa409ced7551d8c003, 0xcbe36a93a934762e, 0xd4e38e2389c07c01, 0xb89409f388d45e26]
+
+def area2 : Nat := 0x80010000002803080032040228001c000008ea80000a28000000004000014400000000548000000014c082200000000000
+
+theorem checked2 : Covered area2 :=
+  Masks.Cover.packed hubs2 (by decide +kernel)
+
+def hubs3 : List Nat :=
+  [0xce1c6aa458f85e2d, 0xd5224de3a8f85226, 0xd5232d5571b8bc4d, 0xd4a38e1549d4cc3e,
+   0xd4a38e362aa4ea3a, 0xd4a38e3549d07c33, 0xd4a38e056aa0ea3e, 0x18dab8ec712f8e05e21]
+
+def area3 : Nat := 0x200010400000000208000000010400000000000b686010000200270600000040208000880810460100000000480
+
+theorem checked3 : Covered area3 :=
+  Masks.Cover.packed hubs3 (by decide +kernel)
+
+def hubs4 : List Nat :=
+  [0x1aac458e713394c8c25, 0x1a9479bcda528e06028, 0x1a2c4db6c3380f05c24, 0x19ccd236c5551b8be31,
+   0x1a3465c0da518f85e0d, 0x1aad0e38d9692f95c4f, 0x1aad2e36fe549b4b64d, 0xc41c095388f05e04]
+
+def area4 : Nat := 0x2420580010008800019080000000364000000000802820940000000000007289820000000144000030080000948
+
+theorem checked4 : Covered area4 :=
+  Masks.Cover.packed hubs4 (by decide +kernel)
+
+def hubs5 : List Nat :=
+  [0xcde36db6caf87006, 0xd1270a933998702d, 0xd4a1ce053a18cc05, 0xd51f6e13a8f84c1a,
+   0xd3a2ee1541c4782f, 0xd49cee3549d47404, 0xd1238e0511f45e03, 0xd1200f3548e04c06]
+
+def area5 : Nat := 0x401000028102404122504b6800005000080401242034000000000000000000000000000000000000000000000000000000
+
+theorem checked5 : Covered area5 :=
+  Masks.Cover.packed hubs5 (by decide +kernel)
+
+def hubs6 : List Nat :=
+  [0xd4a00a23815c3605, 0xc6de8aa389b8be21, 0xd5638e2389c0980a, 0xcaa32e3612a8ea3e,
+   0xd4a3cc5549d47022, 0xd5632db5797c7c26, 0xd523ce2541d87003, 0xc01c498389305a20]
+
+def area6 : Nat := 0x100800001020a000000001000040000000004010001000000000100051000000901000000004019000000000
+
+theorem checked6 : Covered area6 :=
+  Masks.Cover.packed hubs6 (by decide +kernel)
+
+def hubs7 : List Nat :=
+  [0xd4a3ce6549d47021, 0xd529ce3549a4c214, 0xd363306712a0782f, 0x1a942dc0db52a20520a,
+   0x1aac69c0ac398f8421a, 0x1aa469b2ae431c05821, 0x1a94715276371806803, 0x1aac6dfce257224e614]
+
+def area7 : Nat := 0x10040000000000000000000000008021802000080800008c2100000000000000000000d6a4000
+
+theorem checked7 : Covered area7 :=
+  Masks.Cover.packed hubs7 (by decide +kernel)
+
+end Seven.GateStar.Joint.F1723

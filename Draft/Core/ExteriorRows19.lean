@@ -1,0 +1,215 @@
+import Draft.Core.ExteriorCodes
+
+/-!
+# Four-port colourings on bounded exteriors
+
+Certificate group 20 of 31. Each row records the graph,
+its four deficient vertices and two to four whole-graph colourings.
+-/
+
+namespace Seven.Bounded
+
+set_option maxRecDepth 8000
+set_option maxHeartbeats 0
+
+private def r0 : Entry := ⟨0xc060112000000140c0204000,0x275,0,0xb8b02dc9d084255⟩
+private theorem c0 : r0.HasChecks := ⟨[(1,4),(2,1),(3,0),(3,1),(3,8),(4,0),(6,9),(7,2),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r1 : Entry := ⟨0xc060112000000140c0300000,0x7541,0,0x853a760f0a88d81⟩
+private theorem c1 : r1.HasChecks := ⟨[(2,0),(2,1),(3,0),(3,1),(3,8),(4,0),(6,9),(7,2),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r2 : Entry := ⟨0xc0601120000002400000101c,0x3517,0,0x701a1237010ba81⟩
+private theorem c2 : r2.HasChecks := ⟨[(0,2),(0,3),(0,4),(1,2),(3,8),(4,1),(6,9),(7,2),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r3 : Entry := ⟨0xc0601120000002400000201c,0x2751,0,0x9a839215d285344⟩
+private theorem c3 : r3.HasChecks := ⟨[(0,2),(0,3),(0,4),(1,3),(3,8),(4,1),(6,9),(7,2),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r4 : Entry := ⟨0xc0601120000002400000300c,0x7054,0,0xc1423655da80689⟩
+private theorem c4 : r4.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,3),(3,8),(4,1),(6,9),(7,2),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r5 : Entry := ⟨0xc06011200000024000003014,0x7503,0,0x316a83c44b890a8⟩
+private theorem c5 : r5.HasChecks := ⟨[(0,2),(0,4),(1,2),(1,3),(3,8),(4,1),(6,9),(7,2),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r6 : Entry := ⟨0xc06011200000024000003018,0x5270,0,0x4b46560b12a260⟩
+private theorem c6 : r6.HasChecks := ⟨[(0,3),(0,4),(1,2),(1,3),(3,8),(4,1),(6,9),(7,2),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r7 : Entry := ⟨0xc06011200000024040300010,0x5731,0,0x36854e0d92ad0c4⟩
+private theorem c7 : r7.HasChecks := ⟨[(0,4),(2,0),(2,1),(3,0),(3,8),(4,1),(6,9),(7,2),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r8 : Entry := ⟨0xc06011200000024080300010,0x5730,0,0x16e44e6212a9150⟩
+private theorem c8 : r8.HasChecks := ⟨[(0,4),(2,0),(2,1),(3,1),(3,8),(4,1),(6,9),(7,2),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r9 : Entry := ⟨0xc060112000000240c0100010,0x1275,0,0xb8b02d59d08426a⟩
+private theorem c9 : r9.HasChecks := ⟨[(0,4),(2,0),(3,0),(3,1),(3,8),(4,1),(6,9),(7,2),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r10 : Entry := ⟨0xc060112000000240c0200010,0x275,0,0xb8b1ad09d080255⟩
+private theorem c10 : r10.HasChecks := ⟨[(0,4),(2,1),(3,0),(3,1),(3,8),(4,1),(6,9),(7,2),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r11 : Entry := ⟨0xc060112000000240c0300000,0x7540,0,0x853a76630a88d88⟩
+private theorem c11 : r11.HasChecks := ⟨[(2,0),(2,1),(3,0),(3,1),(3,8),(4,1),(6,9),(7,2),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r12 : Entry := ⟨0xc0601900000000400000301c,0x6491,0,0x2425640c1351880⟩
+private theorem c12 : r12.HasChecks := ⟨[(0,2),(0,3),(0,4),(1,2),(1,3),(3,8),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r13 : Entry := ⟨0xc0601900000000400000700c,0x6490,0,0x242564601351880⟩
+private theorem c13 : r13.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,3),(1,4),(3,8),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r14 : Entry := ⟨0xc060190000000040c0300010,0x6491,0,0x22a576041351cc0⟩
+private theorem c14 : r14.HasChecks := ⟨[(0,4),(2,0),(2,1),(3,0),(3,1),(3,8),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r15 : Entry := ⟨0xc060190000000040c0304000,0x6490,0,0x22a576201351cc0⟩
+private theorem c15 : r15.HasChecks := ⟨[(1,4),(2,0),(2,1),(3,0),(3,1),(3,8),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r16 : Entry := ⟨0xc0601900000001400000300c,0x4916,0,0xb7009b38b62d300⟩
+private theorem c16 : r16.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,3),(3,8),(4,0),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r17 : Entry := ⟨0xc0601900000001400000500c,0x6931,0,0xb4248910976a103⟩
+private theorem c17 : r17.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,4),(3,8),(4,0),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r18 : Entry := ⟨0xc0601900000001400000600c,0x6921,0,0xb4248910976a803⟩
+private theorem c18 : r18.HasChecks := ⟨[(0,2),(0,3),(1,3),(1,4),(3,8),(4,0),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r19 : Entry := ⟨0xc06019000000014000007004,0x6930,0,0xb4258980996b070⟩
+private theorem c19 : r19.HasChecks := ⟨[(0,2),(1,2),(1,3),(1,4),(3,8),(4,0),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r20 : Entry := ⟨0xc06019000000014000007008,0x6920,0,0xb4258980976d818⟩
+private theorem c20 : r20.HasChecks := ⟨[(0,3),(1,2),(1,3),(1,4),(3,8),(4,0),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r21 : Entry := ⟨0xc06019000000014040304000,0x6913,0,0xa6a4803093520c4⟩
+private theorem c21 : r21.HasChecks := ⟨[(1,4),(2,0),(2,1),(3,0),(3,8),(4,0),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r22 : Entry := ⟨0xc06019000000014080304000,0x6903,0,0xa6a580449353150⟩
+private theorem c22 : r22.HasChecks := ⟨[(1,4),(2,0),(2,1),(3,1),(3,8),(4,0),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r23 : Entry := ⟨0xc060190000000140c0104000,0x6912,0,0xa6a48030c76a604⟩
+private theorem c23 : r23.HasChecks := ⟨[(1,4),(2,0),(3,0),(3,1),(3,8),(4,0),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r24 : Entry := ⟨0xc060190000000140c0204000,0x6902,0,0xa6a58044976bc08⟩
+private theorem c24 : r24.HasChecks := ⟨[(1,4),(2,1),(3,0),(3,1),(3,8),(4,0),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r25 : Entry := ⟨0xc060190000000140c0300000,0x4916,0,0xae80b62cb62dd40⟩
+private theorem c25 : r25.HasChecks := ⟨[(2,0),(2,1),(3,0),(3,1),(3,8),(4,0),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r26 : Entry := ⟨0xc0601900000002400000101c,0x6931,0,0xb4258910996b046⟩
+private theorem c26 : r26.HasChecks := ⟨[(0,2),(0,3),(0,4),(1,2),(3,8),(4,1),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r27 : Entry := ⟨0xc0601900000002400000201c,0x6921,0,0xb4258910976d803⟩
+private theorem c27 : r27.HasChecks := ⟨[(0,2),(0,3),(0,4),(1,3),(3,8),(4,1),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r28 : Entry := ⟨0xc0601900000002400000300c,0x4906,0,0xb7009bc4b62d300⟩
+private theorem c28 : r28.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,3),(3,8),(4,1),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r29 : Entry := ⟨0xc06019000000024000003014,0x6930,0,0xb4248980976a118⟩
+private theorem c29 : r29.HasChecks := ⟨[(0,2),(0,4),(1,2),(1,3),(3,8),(4,1),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r30 : Entry := ⟨0xc06019000000024000003018,0x6920,0,0xb4248980976a818⟩
+private theorem c30 : r30.HasChecks := ⟨[(0,3),(0,4),(1,2),(1,3),(3,8),(4,1),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r31 : Entry := ⟨0xc06019000000024040300010,0x6913,0,0xa6a580309353142⟩
+private theorem c31 : r31.HasChecks := ⟨[(0,4),(2,0),(2,1),(3,0),(3,8),(4,1),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r32 : Entry := ⟨0xc06019000000024080300010,0x6903,0,0xa6a4808493520e0⟩
+private theorem c32 : r32.HasChecks := ⟨[(0,4),(2,0),(2,1),(3,1),(3,8),(4,1),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r33 : Entry := ⟨0xc060190000000240c0100010,0x6912,0,0xa6a58030976bc01⟩
+private theorem c33 : r33.HasChecks := ⟨[(0,4),(2,0),(3,0),(3,1),(3,8),(4,1),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r34 : Entry := ⟨0xc060190000000240c0200010,0x6902,0,0xa6a48084c76a620⟩
+private theorem c34 : r34.HasChecks := ⟨[(0,4),(2,1),(3,0),(3,1),(3,8),(4,1),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r35 : Entry := ⟨0xc060190000000240c0300000,0x4906,0,0xae80b664b62dd40⟩
+private theorem c35 : r35.HasChecks := ⟨[(2,0),(2,1),(3,0),(3,1),(3,8),(4,1),(7,2),(7,5),(7,6),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r36 : Entry := ⟨0xc06800200000010000006008,0x5106,2,0x980240cd601c611⟩
+private theorem c36 : r36.HasChecks := ⟨[(0,3),(1,3),(1,4),(4,0),(6,9),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r37 : Entry := ⟨0xc068002000000100c0004000,0x1650,0,0xd052e842e046628⟩
+private theorem c37 : r37.HasChecks := ⟨[(1,4),(3,0),(3,1),(4,0),(6,9),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r38 : Entry := ⟨0xc06800200000020000002018,0x5106,2,0x980340cce01d611⟩
+private theorem c38 : r38.HasChecks := ⟨[(0,3),(0,4),(1,3),(4,1),(6,9),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r39 : Entry := ⟨0xc068002000000200c0000010,0x1650,0,0x10526841e044628⟩
+private theorem c39 : r39.HasChecks := ⟨[(0,4),(3,0),(3,1),(4,1),(6,9),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r40 : Entry := ⟨0xc0680820000000000800301c,0x7614,0,0xc5562d2dea40246⟩
+private theorem c40 : r40.HasChecks := ⟨[(0,2),(0,3),(0,4),(1,2),(1,3),(2,7),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r41 : Entry := ⟨0xc0680820000000000800700c,0x7604,0,0xc5562d65ea40270⟩
+private theorem c41 : r41.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,3),(1,4),(2,7),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r42 : Entry := ⟨0xc068082000000000c8300010,0x6174,0,0x64aa1cb74148d8b⟩
+private theorem c42 : r42.HasChecks := ⟨[(0,4),(2,0),(2,1),(2,7),(3,0),(3,1),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r43 : Entry := ⟨0xc068082000000000c8304000,0x6074,0,0x64aa1cb74148d99⟩
+private theorem c43 : r43.HasChecks := ⟨[(1,4),(2,0),(2,1),(2,7),(3,0),(3,1),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r44 : Entry := ⟨0xc0680820000001000800300c,0x4761,0,0xa2948910b22d900⟩
+private theorem c44 : r44.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,3),(2,7),(4,0),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r45 : Entry := ⟨0xc0680820000001000800500c,0x7631,0,0x515d0919ea44046⟩
+private theorem c45 : r45.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,4),(2,7),(4,0),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r46 : Entry := ⟨0xc0680820000001000800600c,0x1726,0,0x3684f150b22a02b⟩
+private theorem c46 : r46.HasChecks := ⟨[(0,2),(0,3),(1,3),(1,4),(2,7),(4,0),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r47 : Entry := ⟨0xc06808200000010008007004,0x7630,0,0x515cc9c1ea45118⟩
+private theorem c47 : r47.HasChecks := ⟨[(0,2),(1,2),(1,3),(1,4),(2,7),(4,0),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r48 : Entry := ⟨0xc06808200000010008007008,0x726,0,0x36857188b22b035⟩
+private theorem c48 : r48.HasChecks := ⟨[(0,3),(1,2),(1,3),(1,4),(2,7),(4,0),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r49 : Entry := ⟨0xc06808200000010048304000,0x7613,0,0xd588032ea420c4⟩
+private theorem c49 : r49.HasChecks := ⟨[(1,4),(2,0),(2,1),(2,7),(3,0),(4,0),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r50 : Entry := ⟨0xc06808200000010088304000,0x7603,0,0xd590045ea450e0⟩
+private theorem c50 : r50.HasChecks := ⟨[(1,4),(2,0),(2,1),(2,7),(3,1),(4,0),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r51 : Entry := ⟨0xc068082000000100c8104000,0x6721,0,0xd6a0710c1351a02⟩
+private theorem c51 : r51.HasChecks := ⟨[(1,4),(2,0),(2,7),(3,0),(3,1),(4,0),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r52 : Entry := ⟨0xc068082000000100c8204000,0x6720,0,0x76a17161135e620⟩
+private theorem c52 : r52.HasChecks := ⟨[(1,4),(2,1),(2,7),(3,0),(3,1),(4,0),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r53 : Entry := ⟨0xc068082000000100c8300000,0x7641,0,0xd586d09ea406c4⟩
+private theorem c53 : r53.HasChecks := ⟨[(2,0),(2,1),(2,7),(3,0),(3,1),(4,0),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r54 : Entry := ⟨0xc0680820000002000800101c,0x7631,0,0x515cc919ea45103⟩
+private theorem c54 : r54.HasChecks := ⟨[(0,2),(0,3),(0,4),(1,2),(2,7),(4,1),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r55 : Entry := ⟨0xc0680820000002000800201c,0x1726,0,0x36857150b22b02e⟩
+private theorem c55 : r55.HasChecks := ⟨[(0,2),(0,3),(0,4),(1,3),(2,7),(4,1),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r56 : Entry := ⟨0xc0680820000002000800300c,0x4760,0,0xa2948980b22d900⟩
+private theorem c56 : r56.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,3),(2,7),(4,1),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r57 : Entry := ⟨0xc06808200000020008003014,0x7630,0,0x515d09c1ea44070⟩
+private theorem c57 : r57.HasChecks := ⟨[(0,2),(0,4),(1,2),(1,3),(2,7),(4,1),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r58 : Entry := ⟨0xc06808200000020008003018,0x726,0,0x3684f188b22a01d⟩
+private theorem c58 : r58.HasChecks := ⟨[(0,3),(0,4),(1,2),(1,3),(2,7),(4,1),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r59 : Entry := ⟨0xc06808200000020048300010,0x7613,0,0xd590029ea450c4⟩
+private theorem c59 : r59.HasChecks := ⟨[(0,4),(2,0),(2,1),(2,7),(3,0),(4,1),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r60 : Entry := ⟨0xc06808200000020088300010,0x7603,0,0xd588086ea420e0⟩
+private theorem c60 : r60.HasChecks := ⟨[(0,4),(2,0),(2,1),(2,7),(3,1),(4,1),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r61 : Entry := ⟨0xc068082000000200c8100010,0x6721,0,0x76a1710d135e604⟩
+private theorem c61 : r61.HasChecks := ⟨[(0,4),(2,0),(2,7),(3,0),(3,1),(4,1),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r62 : Entry := ⟨0xc068082000000200c8200010,0x6720,0,0xd6a071601351a10⟩
+private theorem c62 : r62.HasChecks := ⟨[(0,4),(2,1),(2,7),(3,0),(3,1),(4,1),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r63 : Entry := ⟨0xc068082000000200c8300000,0x7640,0,0xd586d41ea406e0⟩
+private theorem c63 : r63.HasChecks := ⟨[(2,0),(2,1),(2,7),(3,0),(3,1),(4,1),(6,9),(7,5),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r64 : Entry := ⟨0xc0681020000000000800301c,0x7514,0,0x716a2d2f0a88246⟩
+private theorem c64 : r64.HasChecks := ⟨[(0,2),(0,3),(0,4),(1,2),(1,3),(2,7),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r65 : Entry := ⟨0xc0681020000000000800700c,0x7504,0,0x716a2d670a88270⟩
+private theorem c65 : r65.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,3),(1,4),(2,7),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r66 : Entry := ⟨0xc068102000000000c8300010,0x5174,0,0xa4b41cb5c068d8b⟩
+private theorem c66 : r66.HasChecks := ⟨[(0,4),(2,0),(2,1),(2,7),(3,0),(3,1),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r67 : Entry := ⟨0xc068102000000000c8304000,0x5074,0,0xa4b41cb5c068d99⟩
+private theorem c67 : r67.HasChecks := ⟨[(1,4),(2,0),(2,1),(2,7),(3,0),(3,1),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r68 : Entry := ⟨0xc0681020000001000800300c,0x4751,0,0x12e28911d285500⟩
+private theorem c68 : r68.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,3),(2,7),(4,0),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r69 : Entry := ⟨0xc0681020000001000800500c,0x7531,0,0x316a89126a09103⟩
+private theorem c69 : r69.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,4),(2,7),(4,0),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r70 : Entry := ⟨0xc0681020000001000800600c,0x1725,0,0xd6a0f152e2c202e⟩
+private theorem c70 : r70.HasChecks := ⟨[(0,2),(0,3),(1,3),(1,4),(2,7),(4,0),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r71 : Entry := ⟨0xc06810200000010008007004,0x7530,0,0x316ac9c26a0d118⟩
+private theorem c71 : r71.HasChecks := ⟨[(0,2),(1,2),(1,3),(1,4),(2,7),(4,0),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r72 : Entry := ⟨0xc06810200000010008007008,0x725,0,0x76a17189d28401d⟩
+private theorem c72 : r72.HasChecks := ⟨[(0,3),(1,2),(1,3),(1,4),(2,7),(4,0),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r73 : Entry := ⟨0xc06810200000010048304000,0x3157,0,0xc04213b33103b88⟩
+private theorem c73 : r73.HasChecks := ⟨[(1,4),(2,0),(2,1),(2,7),(3,0),(4,0),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r74 : Entry := ⟨0xc06810200000010088304000,0x7530,0,0x316acd426a0d0e0⟩
+private theorem c74 : r74.HasChecks := ⟨[(1,4),(2,0),(2,1),(2,7),(3,1),(4,0),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r75 : Entry := ⟨0xc068102000000100c8104000,0x5721,0,0x16e4710e12a9a02⟩
+private theorem c75 : r75.HasChecks := ⟨[(1,4),(2,0),(2,7),(3,0),(3,1),(4,0),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r76 : Entry := ⟨0xc068102000000100c8204000,0x5720,0,0x3685716192ad620⟩
+private theorem c76 : r76.HasChecks := ⟨[(1,4),(2,1),(2,7),(3,0),(3,1),(4,0),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r77 : Entry := ⟨0xc068102000000100c8300000,0x7154,0,0xc14209a9da80d09⟩
+private theorem c77 : r77.HasChecks := ⟨[(2,0),(2,1),(2,7),(3,0),(3,1),(4,0),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r78 : Entry := ⟨0xc0681020000002000800101c,0x7531,0,0x316ac91a6a0d103⟩
+private theorem c78 : r78.HasChecks := ⟨[(0,2),(0,3),(0,4),(1,2),(2,7),(4,1),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r79 : Entry := ⟨0xc0681020000002000800201c,0x1725,0,0x76a17151d28402b⟩
+private theorem c79 : r79.HasChecks := ⟨[(0,2),(0,3),(0,4),(1,3),(2,7),(4,1),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r80 : Entry := ⟨0xc0681020000002000800300c,0x4750,0,0x12e28981d285500⟩
+private theorem c80 : r80.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,3),(2,7),(4,1),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r81 : Entry := ⟨0xc06810200000020008003014,0x7530,0,0x316a89826a09118⟩
+private theorem c81 : r81.HasChecks := ⟨[(0,2),(0,4),(1,2),(1,3),(2,7),(4,1),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r82 : Entry := ⟨0xc06810200000020008003018,0x725,0,0xd6a0f18ae2c2035⟩
+private theorem c82 : r82.HasChecks := ⟨[(0,3),(0,4),(1,2),(1,3),(2,7),(4,1),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r83 : Entry := ⟨0xc06810200000020048300010,0x7531,0,0x316acd0a6a0d0c4⟩
+private theorem c83 : r83.HasChecks := ⟨[(0,4),(2,0),(2,1),(2,7),(3,0),(4,1),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r84 : Entry := ⟨0xc06810200000020088300010,0x3057,0,0xc04213973103b81⟩
+private theorem c84 : r84.HasChecks := ⟨[(0,4),(2,0),(2,1),(2,7),(3,1),(4,1),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r85 : Entry := ⟨0xc068102000000200c8100010,0x5721,0,0x3685710d92ad604⟩
+private theorem c85 : r85.HasChecks := ⟨[(0,4),(2,0),(2,7),(3,0),(3,1),(4,1),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r86 : Entry := ⟨0xc068102000000200c8200010,0x5720,0,0x16e4716212a9a10⟩
+private theorem c86 : r86.HasChecks := ⟨[(0,4),(2,1),(2,7),(3,0),(3,1),(4,1),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r87 : Entry := ⟨0xc068102000000200c8300000,0x7054,0,0xc1420955da80d09⟩
+private theorem c87 : r87.HasChecks := ⟨[(2,0),(2,1),(2,7),(3,0),(3,1),(4,1),(6,9),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r88 : Entry := ⟨0xc0681800000000000800301c,0x6491,0,0x20a5640c1351500⟩
+private theorem c88 : r88.HasChecks := ⟨[(0,2),(0,3),(0,4),(1,2),(1,3),(2,7),(7,5),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r89 : Entry := ⟨0xc0681800000000000800700c,0x6490,0,0x20a564601351500⟩
+private theorem c89 : r89.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,3),(1,4),(2,7),(7,5),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r90 : Entry := ⟨0xc068180000000000c8300010,0x6491,0,0x342576041351780⟩
+private theorem c90 : r90.HasChecks := ⟨[(0,4),(2,0),(2,1),(2,7),(3,0),(3,1),(7,5),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r91 : Entry := ⟨0xc068180000000000c8304000,0x6490,0,0x342576201351780⟩
+private theorem c91 : r91.HasChecks := ⟨[(1,4),(2,0),(2,1),(2,7),(3,0),(3,1),(7,5),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r92 : Entry := ⟨0xc0681800000001000800300c,0x4916,0,0xba809b38b62d840⟩
+private theorem c92 : r92.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,3),(2,7),(4,0),(7,5),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r93 : Entry := ⟨0xc0681800000001000800500c,0x6931,0,0xa2a48910b36a103⟩
+private theorem c93 : r93.HasChecks := ⟨[(0,2),(0,3),(1,2),(1,4),(2,7),(4,0),(7,5),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r94 : Entry := ⟨0xc0681800000001000800600c,0x6921,0,0xa2a48910b36a803⟩
+private theorem c94 : r94.HasChecks := ⟨[(0,2),(0,3),(1,3),(1,4),(2,7),(4,0),(7,5),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+private def r95 : Entry := ⟨0xc06818000000010008007004,0x6930,0,0xa2a58980b36d118⟩
+private theorem c95 : r95.HasChecks := ⟨[(0,2),(1,2),(1,3),(1,4),(2,7),(4,0),(7,5),(7,6),(8,3),(8,5),(8,6),(9,4),(9,5)],by decide +kernel⟩
+
+def block19 : List Entry := [r0,r1,r2,r3,r4,r5,r6,r7,r8,r9,r10,r11,r12,r13,r14,r15,r16,r17,r18,r19,r20,r21,r22,r23,r24,r25,r26,r27,r28,r29,r30,r31,r32,r33,r34,r35,r36,r37,r38,r39,r40,r41,r42,r43,r44,r45,r46,r47,r48,r49,r50,r51,r52,r53,r54,r55,r56,r57,r58,r59,r60,r61,r62,r63,r64,r65,r66,r67,r68,r69,r70,r71,r72,r73,r74,r75,r76,r77,r78,r79,r80,r81,r82,r83,r84,r85,r86,r87,r88,r89,r90,r91,r92,r93,r94,r95]
+
+private theorem checked : allChecked block19 := ⟨c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20,c21,c22,c23,c24,c25,c26,c27,c28,c29,c30,c31,c32,c33,c34,c35,c36,c37,c38,c39,c40,c41,c42,c43,c44,c45,c46,c47,c48,c49,c50,c51,c52,c53,c54,c55,c56,c57,c58,c59,c60,c61,c62,c63,c64,c65,c66,c67,c68,c69,c70,c71,c72,c73,c74,c75,c76,c77,c78,c79,c80,c81,c82,c83,c84,c85,c86,c87,c88,c89,c90,c91,c92,c93,c94,c95,True.intro⟩
+
+theorem block19_checked (r : Entry) (h : r ∈ block19) : r.HasChecks :=
+  allChecked_mem checked h
+
+end Seven.Bounded

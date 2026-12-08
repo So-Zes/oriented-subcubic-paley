@@ -1,0 +1,13 @@
+import Draft.Core.GateRowsData.Hubs542FCoefficients
+
+/-! # Compare each stored hub entry with its three coefficient arrays -/
+
+namespace Seven.GateStar.Hubs542F
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+theorem span2 : chart.Span projected 98 147 :=
+  HubTable.verified (lo := 98) (count := 49) (by decide +kernel)
+
+end Seven.GateStar.Hubs542F

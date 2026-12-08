@@ -1,0 +1,2 @@
+import Draft.Core.GateRowsData.GammaIrreducible4Part0
+import Draft.Core.GateRowsData.GammaIrreducible4Part1

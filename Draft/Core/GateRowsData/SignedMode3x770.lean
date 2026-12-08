@@ -1,0 +1,17 @@
+import Draft.Core.GatePackedExceptions
+import Draft.Core.GateRowsData.beta1betaModesPart4
+
+/-! # The original signed boundary words at their published positions -/
+
+namespace Seven.GateSheet.SignedMode3x770
+
+open GateBits
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+def values : ExceptionBlocks := ⟨26,#[0x858d50e12b3a984ac88612ac0184aa9e60fe4bc829fafe0a77177f6c051fd843e7dcf39deaed9779daed5e0c87e7831ee9e0c4aa7830f99dcae09772a8d5d8cb787632925d894b1758e975d12cb57278b49c9dfc272778e9c9db2a7181c79c606ec7171a71c02a886fbec69b9790c6e5d1d1b432606ae9c75a8207c68462758d73ba59fbb99399e551dfe5d84c8ee509a4abc12c754048ca84122ed3048bb340b2c4a02c9ed40b27b20258f6c07a66d01e909807a421012d404025d94004bbec009a91],18,0xb90382ecf89dbab880f695819da1b68de7a8ae795fd4364c3c6593095923f566d8f3fa9e3cc5ed8dedeae23337b87c89421f1f8987bfd861b99a0⟩
+
+theorem physical : values.words = beta1betaModes.m770.bad := rfl
+
+end Seven.GateSheet.SignedMode3x770

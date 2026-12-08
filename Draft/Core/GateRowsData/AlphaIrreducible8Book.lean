@@ -1,0 +1,2 @@
+import Draft.Core.GateRowsData.AlphaIrreducible8Part0
+import Draft.Core.GateRowsData.AlphaIrreducible8Part1

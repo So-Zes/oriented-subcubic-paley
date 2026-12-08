@@ -1,0 +1,180 @@
+import Draft.Core.GatePointBits
+import Draft.Core.GateChunkBits
+
+/-! # Single-request tests for the signed exterior colours -/
+
+namespace Seven.GateBits.Sparsebeta1betaPlan113
+
+open GateTable PointBits
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+def codes2288 : Array Nat := (wordBlock 8 60 0xc1000000c1000000c1000000c1000000e3000000e3000000e3000000e3000000c1000000c1000000c1000000c10000 ++
+      wordBlock 8 4 0x0).toArray
+def d2288 : Chart :=
+  let commands : Array Action := #[.empty, .directed .zero (.low 4), .directed (.low 1) (.low 5)]
+  ⟨[.tip,.tip,.run,.run,.mark,.mark],[2,14,49,49,14,14],(wordBlock 2 60 0x101010102020202010101010 ++
+      wordBlock 2 4 0x0).toArray.map (fun i => commands[i]!)⟩
+
+def b2288_0 : List Nat := wordBlock 23 18 0x304b91de6121bba5c1728326c1d10d71843ac435d5194ba88115cd8ad297d9072287423b77ac54ffb88912efd8379e776e3c501c
+theorem h2288_0 : d2288.checked b2288_0=true := by decide +kernel
+
+def bad2288 : List Nat := b2288_0
+theorem ok2288 : d2288.checked bad2288=true :=
+  h2288_0
+
+def codes2290 : Array Nat := (wordBlock 8 60 0xe3000000e30000c1e300000000000000e3000000e3000000c100000000000000c100000000000000c100000000000000c1000000000000 ++
+      wordBlock 8 60 0xa900000000000000000000008b000000a90000000000000000000000000000000000000000000000000000000000000000000000000000c1e30000 ++
+      wordBlock 8 8 0x8b0000).toArray
+def d2290 : Chart :=
+  let commands : Array Action := #[.empty, .directed .zero (.low 5), .directed (.low 1) (.low 6), .directed (.high 4) (.low 4), .directed (.low 4) (.high 4)]
+  ⟨[.tip,.tip,.mark,.mark,.run,.mark,.mark],[2,14,14,14,49,14,14],(wordBlock 3 60 0x80080280000080080040000040000040000040000 ++
+      wordBlock 3 60 0xc00000001000c0000000000000000000000000000280 ++
+      wordBlock 3 8 0x100).toArray.map (fun i => commands[i]!)⟩
+
+def b2290_0 : List Nat := wordBlock 26 60 0xc6ddfe71b75adc5ca657171ec1c1bc5ef034a0dc0d252702d957c0b624efa9c35bea2fdecbe528b0ebe12c3adfcb0e27cac3886ab05daa2c1713e62abd8187103461aa995869e205cf5a716c98445aee5e16ba71b55f9ea9568f315497ad9525e6254411b94df23f537c7e54a6cd5519dd3941baa74e3537d3788974db499536cc3f47b08751d1d4747472ed1bff9746be7451af97d46318fd10ff5d43e2b0d05e88e40824a10208e24059e38ffcae23f0cdf0fa3c943e8f020f4385c3bd0da8ec4d4e ++
+      wordBlock 26 3 0x31dcf91c6f0c771bc0d1
+theorem h2290_0 : d2290.checked b2290_0=true := by decide +kernel
+
+def bad2290 : List Nat := b2290_0
+theorem ok2290 : d2290.checked bad2290=true :=
+  h2290_0
+
+def codes2292 : Array Nat := (wordBlock 8 60 0x65000000650000006500000000000000000000000000000000000000e3000000e3000000e3000000e3000000c1000000c1000000c1000000c10000 ++
+      wordBlock 8 4 0x650000).toArray
+def d2292 : Chart :=
+  let commands : Array Action := #[.empty, .directed .zero (.low 4), .directed (.low 1) (.low 5), .directed (.high 2) (.low 2)]
+  ⟨[.tip,.tip,.run,.run,.mark,.mark],[2,14,49,49,14,14],(wordBlock 2 60 0x303030000000002020202010101010 ++
+      wordBlock 2 4 0x30).toArray.map (fun i => commands[i]!)⟩
+
+def b2292_0 : List Nat := wordBlock 23 30 0x2f2c0c5e4f10bc97cf7923c2f222c5e42d0ae13595c2446b7eb656fbefaded115bd0f2ad526d0db1ea16ae13e0abe431e6485f1790bb0d2166ee42c7bc846978b7f7f14a5a6246acc1798a7f31c0f00809ddb533a77da
+theorem h2292_0 : d2292.checked b2292_0=true := by decide +kernel
+
+def bad2292 : List Nat := b2292_0
+theorem ok2292 : d2292.checked bad2292=true :=
+  h2292_0
+
+def codes2300 : Array Nat := (wordBlock 8 60 0xe300000000000000000000000000000000000000e3006500e30065000000000000000000c1000000c1000000000000000000000000000000000000 ++
+      wordBlock 8 60 0xe30000 ++
+      wordBlock 8 8 0x0).toArray
+def d2300 : Chart :=
+  let commands : Array Action := #[.empty, .directed .zero (.low 5), .directed (.high 2) (.low 2), .directed (.low 1) (.low 6)]
+  ⟨[.tip,.tip,.run,.mark,.mark,.mark,.mark],[2,14,49,14,14,14,14],(wordBlock 2 60 0x300000000032320000101000000000 ++
+      wordBlock 2 60 0x30 ++
+      wordBlock 2 8 0x0).toArray.map (fun i => commands[i]!)⟩
+
+def b2300_0 : List Nat := wordBlock 25 21 0x177428aae3037d48822687a46d3efc86911b334707e6629eb7d0613647a66aa3c45571cf73fcdc0b7c695aecb378b64ecec3475e0091e92ea0ed8e843f83d61e95c9
+theorem h2300_0 : d2300.checked b2300_0=true := by decide +kernel
+
+def bad2300 : List Nat := b2300_0
+theorem ok2300 : d2300.checked bad2300=true :=
+  h2300_0
+
+def codes2302 : Array Nat := (wordBlock 8 60 0xe30000c1e3c10000e30000c100c16900e3c10dc100c16900e3c10d00c100c1c1c1000000c100c1c1c1000087c187c10000000087c187c100000000 ++
+      wordBlock 8 60 0x870087c1c1c1c187870000c1c1c1c18787000000c1000000c1000000c1000000c1000087c100c100c1000087c100c100c10000c1e3c100 ++
+      wordBlock 8 8 0x870087).toArray
+def d2302 : Chart :=
+  let commands : Array Action := #[.empty, .directed .zero (.low 5), .directed (.high 3) (.low 3), .directed (.low 5) .zero, .directed (.low 1) (.low 6), .directed (.low 3) (.high 3)]
+  ⟨[.tip,.tip,.mark,.run,.mark,.mark,.mark],[2,14,14,49,14,14,14],(wordBlock 3 60 0x10030810020d10b20d10b041240041240451000451000 ++
+      wordBlock 3 60 0x82249480249480040040040040441040441040308 ++
+      wordBlock 3 8 0x82).toArray.map (fun i => commands[i]!)⟩
+
+def b2302_0 : List Nat := wordBlock 25 60 0x68c053b45aff99f9656cf8c6067c5e2b3e2e6d9f1422cd732366b99033598859aa2e4cb65dd65ac6db2d10b196884eb44ffe4ebec7a3e5cd919d0008be49b45e03a22b404110d922886c8e443625a21b12104e0a08078b23fcaa59dd2becea3202617c292aac2a153d830a8cf4453c20429e0ff94f06c0a783564ef9df264b2612199b083c6b840d424201e450f2bbf072d982396cbb1cb61a8e5b0bc6e109232005418d4bd8c59e885af3362b61ab13df1e09dc9bc4b0c48211cc6 ++
+      wordBlock 25 40 0x836d46413351a08d1a3014c76805f014006192003020ff844d7e46233ed4115f6a07ef3618a79a9163cb0af1e58264f2be1e795ba23c7fcb1e2808cee453a76497a3b20ad9d8dc0eec44b07602403a8aab9d03ad0e6e1d96b185eb57fbd1abfc5ed5fcf96afe52b529441a91078d487f66a4398b52169da31b5ed180ad
+theorem h2302_0 : d2302.checked b2302_0=true := by decide +kernel
+
+def b2302_1 : List Nat := wordBlock 25 60 0xa87213d42890a9d0d6d494029a4719d51e22468f01c9476c3ca3568dd19acda889eff42de6ca162e150a64c68530d94296e2a13853500d3ce7c4f5b3daf2e9619aacab4d3a55a0752acf7595620249ee6964f347927972893cb31c97dc86473e33237fb091be4e48def5e4323a721726a90b7ab485ba463e69171f34868e42ab46d771231de9b1809e18c04cdc4bfb92202c110fa52887bde8c3dbb3e1ddced0e0ec18705d6c382ba21befa30d441f8692b1c2bd4621467f308fc3b ++
+      wordBlock 25 40 0xc077f9df7933efbc8157de280beec495f0892ef8430d7c1ffcbe04865e7290ef392fd79c7f4bcdf035def3f6ef787177baaebbd860597414acb9f1b65ce03b2d135d9115c6c24085611f7db08ef9d84317ebea3035d05b6ae8278d740d9eb9e3a75af870ad7bd5d6bd886b5c91b58a761ac536ad617e7aac85d95642e9
+theorem h2302_1 : d2302.checked b2302_1=true := by decide +kernel
+
+def b2302_2 : List Nat := wordBlock 26 60 0xa5010da9327b6a35bec28b0bf8a2c2fba8b0ba4a2c2e6a87bf50a1de05a869020a19115280c72c9f61ffa5b2844966b77658c52796314765795ed95d2886536c1194da7164f362d93cd6864deb6f936f4e64cd23691f0f1e405cc28f51e323d42f48f02e163b288e8dd120237447a8dbe2ba3661168d382fa34e06a8c800ea31e4808c0649225b0ea88de0de04fdbf813f6ea04662280cdbca0251348093582003642800d669fe1e527f7481df8629f7e0973df6a7077b8821de963b7681ef298288a2 ++
+      wordBlock 26 32 0xc5d81befa1399ba189dee3ea7ab8d5adae3521eb7b4e26ded37db7b4bf6ded2f1b78d93add9eb6b743af2dc6f86b4aab66d21216b060742b1541fab84606adca4dab70a96ac8ca8ab2328aac8c00ab22feaa3e0cba8e53fea35257a8bf59e9dceafa5fe30694080a
+theorem h2302_2 : d2302.checked b2302_2=true := by decide +kernel
+
+def bad2302 : List Nat := (b2302_0 ++ (b2302_1 ++ b2302_2))
+theorem ok2302 : d2302.checked bad2302=true :=
+  (PointBits.Chart.checked_append _ h2302_0 (PointBits.Chart.checked_append _ h2302_1 h2302_2))
+
+def codes2306 : Array Nat := (wordBlock 8 60 0xe30000000000000000000000e3000000e3000000e3004700e3004700c1000000c10000000000000000000000000000000000000000000000000000 ++
+      wordBlock 8 60 0x6500000065000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000e30000 ++
+      wordBlock 8 8 0x0).toArray
+def d2306 : Chart :=
+  let commands : Array Action := #[.empty, .directed .zero (.low 5), .directed (.low 2) (.high 2), .directed (.low 1) (.low 6), .directed (.high 2) (.low 2)]
+  ⟨[.tip,.tip,.run,.mark,.mark,.mark,.mark],[2,14,49,14,14,14,14],(wordBlock 3 60 0xc00000000c00c00c20c2040040000000000000000000 ++
+      wordBlock 3 60 0x1001000000000000000000000000000000000000000c0 ++
+      wordBlock 3 8 0x0).toArray.map (fun i => commands[i]!)⟩
+
+def b2306_0 : List Nat := wordBlock 25 42 0x2f3e2297785dcbbc1c85de0512eefdf1617282ae4e05d725dceb9273f5c92dbaa2c5ed49e26a8c30b9455044a1d56ccfd058260556322a8a491526848a8a124541f91e562f8eb09bc52f23e13485d0968238343333e719b9efcc78f5c31b7ab6f93c46e79cfe69ce5771771da73b854205c174e2d872466ba313219b0f88a877222a4bf
+theorem h2306_0 : d2306.checked b2306_0=true := by decide +kernel
+
+def bad2306 : List Nat := b2306_0
+theorem ok2306 : d2306.checked bad2306=true :=
+  h2306_0
+
+def codes2307 : Array Nat := (wordBlock 4 60 0x0 ++
+      wordBlock 4 60 0xb000000000000000000000000000000000000000000 ++
+      wordBlock 4 8 0x0).toArray
+def d2307 : Chart :=
+  let commands : Array Action := #[.empty, .directed (.low 5) .zero]
+  ⟨[.tip,.tip,.mark,.mark,.mark,.mark,.mark],[2,14,14,14,14,14,14],(wordBlock 1 60 0x0 ++
+      wordBlock 1 60 0x40000000000 ++
+      wordBlock 1 8 0x0).toArray.map (fun i => commands[i]!)⟩
+
+def b2307_0 : List Nat := wordBlock 23 3 0x183f0b67a262468e66
+theorem h2307_0 : d2307.checked b2307_0=true := by decide +kernel
+
+def bad2307 : List Nat := b2307_0
+theorem ok2307 : d2307.checked bad2307=true :=
+  h2307_0
+
+def codes2308 : Array Nat := (wordBlock 8 60 0xc100000000000000c100c100000000000000000000000000c1000000000000000000000000000000c100c100000000000000000000000000000000 ++
+      wordBlock 8 60 0xd00000000c1000000000000000000000000e3000000000000c100c100000000000000c10d0000000000e30000000d000de3e30000 ++
+      wordBlock 8 60 0xc100000000000000000000000000000000000000000000000000000000000000000000c1e3000000000000 ++
+      wordBlock 8 60 0xc10d0000c10d000000000000000d000000000000000000000000000000000000000000000000000000000000000d000d0000000000c1000000000000 ++
+      wordBlock 8 16 0xd00000000000000000000).toArray
+def d2308 : Chart :=
+  let commands : Array Action := #[.empty, .directed .zero (.low 6), .directed (.low 1) (.low 7), .directed (.low 6) .zero]
+  ⟨[.tip,.tip,.mark,.mark,.mark,.mark,.mark,.mark],[2,14,14,14,14,14,14,14],(wordBlock 2 60 0x100011000000100000001100000000 ++
+      wordBlock 2 60 0x3004000002000440007002033a0 ++
+      wordBlock 2 60 0x1000000000000000006000 ++
+      wordBlock 2 60 0x707000300000000000000033001000 ++
+      wordBlock 2 16 0x300000).toArray.map (fun i => commands[i]!)⟩
+
+def b2308_0 : List Nat := wordBlock 26 60 0xcb9df9b2e77e2cb9df87283b45c9e0bbb26623bb93b0e6e3beb9b73ca7ad53ff2b2acd82c5825baee4e9ab56dfb9c48d0a6b8cc49a4c712625bb295f3c82529e1b922bd9a41e85a8b69579fe3f037dca891ef7772793ab95dfb9db7572c99cf8e8362d6b098445de5f24cc974ae695d05f696cd59b58b9b995adcb64d66565187685445869109aef23fc8990f9f15b3c00a98e7ecfa2ee8c3ca59245279f58096cab2230f894870d1b1f4799876296a0cab80c2b992008f99c81959e4050a36c0a3a26 ++
+      wordBlock 26 40 0xeac85ffa15c26e72f79b9a951ce51e7538d666be15592385563ae15580b8555f4e131f3f7b2529dd5fb7f73de5ddcf78cf73de09dcf777f6e0268dabfe1f6aff6bdabfd076afefbd63467756ebc5d3f5b934f8886d2a50b7482432d2090bf48242cd2090a740bffbcf65e9739a143ce19a6f386696ce19a4f386691ccc33532e77e7
+theorem h2308_0 : d2308.checked b2308_0=true := by decide +kernel
+
+def b2308_1 : List Nat := wordBlock 27 60 0x92c88d1259119e4b2233496446592c88c9259118e4b2231496446192c88c12444d6e4889aac911350922269f22f66ee44905c48724a68f98c2b1f2707e3e1e9bc6b539b8d6a71b1ad4d5635a9a3c626f0e8771bf30d67d7a19a6e0c331fcd8613e910b7b2ce16f65942deca785bd94d0b79426142f4dc1e2f1b82fc0ad051019a0866b9c0c363380216b4fc4e589f7cc4d3ef364b7cd7468f9ae829f35cf03e6b9b6793a004f22a6d1e4495d3c5650e77a46e4eec21c9d7f45fbaca42675695b6ead2b61d5a5693ab4ace ++
+      wordBlock 27 40 0x9fda55b3e823a27d04734fa08de9f411b93e7e6527a690ecf3e33c9cd8611392514e6f1507cde2a019bc5393378a6ee6e63e64dcc7be9b98f613731e8a6e63ca4dcc7869b98ef13731daa6e63ae4dcc74e9b98e813731cca6e63924dcc7169939a0f2f6f1a25d79ef4b4985595f31072b96cf6506879496446d92c88d925911ae4b22354964469
+theorem h2308_1 : d2308.checked b2308_1=true := by decide +kernel
+
+def b2308_2 : List Nat := wordBlock 27 60 0xb64d2fd6c9a552d8c83ddb1906db6320bf6c64146d8c821db19035b63204f6c64066d8c805db18ffdb631fdf6c63f86d8c7e9db18fc5b4fdadd690f56ed05314d8e4c2bb1c985563930a6c7261458e4c27b1c984d6393096c7261258e4c23b1c98456393086c7261058e4c1fb1c983d623cfe6c34cb9585af8fb0599835f03392bdb720d76dbdbad9da4d5b3b48eb6769056ced1dac4f0c15679212acc845558825da6d5e4b4dabc269b576fd36ae99a502865464591289da9950928a0a112af342227f2838929d03f79b ++
+      wordBlock 27 40 0xc3c0321878060b0f00ba61e0166c3c02b187185c30e30aa61c612ac38c1c9855227f09c100608454fc108a9d82115370422a6608454bc108a9582115270422a46084547c108a8d82115170422a26084543c108a8581b162f0098305feb0d3bf2fb657e5f6b6fcbed55f97da8bd5e0137a7006ef4a6ea5dfd166baaa86f750f382d934e95b269a8
+theorem h2308_2 : d2308.checked b2308_2=true := by decide +kernel
+
+def b2308_3 : List Nat := wordBlock 28 60 0xba26004ba0fdf9b9dfec3b7f2a19b7ea1a4b78ce20b2f3e88b2d0fe1b26a549b070152b036f5eb02fafaafe4828af57d2fac54195ac4b8c5ac10143ab3ced5ab1555eaaaea8eaa9d8f5a939a47a4986daa48fe42a39b51aa38141aa33bc0aa2f3536a2e1e2ca1ef31f9cdd1829cd43879bdfa7b9bc595f9b67df69b37a7b968dfac96854818edbbfe8eca54687b6dcf870a4d17f774407f546c979fa6f077b7c5a712d7e2701104d631cefa62dd90762d4b0c61e020e61e020061e01f261e01e461e01d661e01c861e01ba61e01ac61e019e ++
+      wordBlock 28 18 0xc765487c75c6a8c64dc64c5f0133c5bfd80c5ba9f6c4e29e9c3c93f0c1dcfb7c1cb898bfae4d4beb1337be921a9be8c4d9be410abbc9afabbaaf3e0ba8ca8e
+theorem h2308_3 : d2308.checked b2308_3=true := by decide +kernel
+
+def bad2308 : List Nat := ((b2308_0 ++ b2308_1) ++ (b2308_2 ++ b2308_3))
+theorem ok2308 : d2308.checked bad2308=true :=
+  (PointBits.Chart.checked_append _ (PointBits.Chart.checked_append _ h2308_0 h2308_1) (PointBits.Chart.checked_append _ h2308_2 h2308_3))
+
+def codes2310 : Array Nat := (wordBlock 8 60 0xe30000c1e30000c1e3000000e3006500e30065000000000000000000c1000000c10000000000000000000000000000000000000000000000000000 ++
+      wordBlock 8 60 0x6500000065000000000000000000000047000000470000000000000000000000000000000000000000000000000000000000000000000000e30000 ++
+      wordBlock 8 8 0x0).toArray
+def d2310 : Chart :=
+  let commands : Array Action := #[.empty, .directed .zero (.low 5), .directed (.high 2) (.low 2), .directed (.low 1) (.low 6), .directed (.low 2) (.high 2)]
+  ⟨[.tip,.tip,.run,.mark,.mark,.mark,.mark],[2,14,49,14,14,14,14],(wordBlock 3 60 0xc02c02c00c20c2000000040040000000000000000000 ++
+      wordBlock 3 60 0x800800000001001000000000000000000000000000c0 ++
+      wordBlock 3 8 0x0).toArray.map (fun i => commands[i]!)⟩
+
+def b2310_0 : List Nat := wordBlock 26 42 0xb629a2299eff9a23bb01900155626c1b1817b8c605dee1795f135e51dc170d9ed5b1b2816c6a5458075415c2ead57011a152789a5167dd142ee2c4f5aa492ebb534a6c20d25961349645ed2187da485e55d1e562f452a4f5075a5140cff80f8c9e63d70c6cef073a3a18088db76db367869cd478c43468dbcd0d469336a820afaa3024766e85a0836
+theorem h2310_0 : d2310.checked b2310_0=true := by decide +kernel
+
+def bad2310 : List Nat := b2310_0
+theorem ok2310 : d2310.checked bad2310=true :=
+  h2310_0
+
+end Seven.GateBits.Sparsebeta1betaPlan113

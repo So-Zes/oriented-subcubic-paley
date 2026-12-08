@@ -1,0 +1,53 @@
+import Draft.Core.GatePointBits
+import Draft.Core.GateChunkBits
+
+/-! # Single-request tests for the signed exterior colours -/
+
+namespace Seven.GateBits.Sparsealpha1betaPlan15
+
+open GateTable PointBits
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+def codes1092 : Array Nat := (wordBlock 8 60 0xa10b0000a10ba10ba10bc10ba10ba10ba10ba10ba10ba10ba10ba10b0000000000000000000000000000a100a100000000000000a10000000000a100 ++
+      wordBlock 8 60 0xb000b00000000000000000000000000000000000000000000000000000000000000a100000000000000000000000000000000a10ba10b ++
+      wordBlock 8 8 0xb0000000b0000).toArray
+def d1092 : Chart :=
+  let commands : Array Action := #[.empty, .directed .zero (.low 5), .directed (.low 5) .zero, .directed .zero (.low 6)]
+  ⟨[.tip,.mark,.mark,.mark,.mark,.mark,.mark],[2,14,14,14,14,14,14],(wordBlock 2 60 0x60666e666666660000000440004004 ++
+      wordBlock 2 60 0x2200000000000000010000000066 ++
+      wordBlock 2 8 0x2020).toArray.map (fun i => commands[i]!)⟩
+
+def b1092_0 : List Nat := wordBlock 22 60 0x50356d408c34c26992dd494b75192dd454b75112dd414b75012dd3f4b74f12481b3cc4dcf06573c164cf02833c06fcef0e73b181cd45863506c8d3f6634f778b36d628cd28a0c3e281258987e325c6e8971b925c6e0971b625c6d0971b325c6c0971ae1af01c56e1e13b2a84964f1249ec4919e12031847e6a11f0b8475fe11cec8472531170184522b11234843e1a10c80c4266e1053083ac070dcd183377e08c11c1fe6a ++
+      wordBlock 22 40 0x9a4b1a6419e98b0ba48a16902bfa3f4ca8fc3da1a81686695e19a5686695619a5386694219a4d86692e19a4a7e161df84c37e06cdf80ef7b8f49edf3a7ab8e9c11e66ecee9b1e6e6c7881b1a9a5869e96182e585789613965630095851e56052957efe55f5d95566a552ec9415c7
+theorem h1092_0 : d1092.checked b1092_0=true := by decide +kernel
+
+def b1092_1 : List Nat := wordBlock 23 60 0x8f842d1f054a3df2147bd7e8f6d351e9a1a3b87f476af78c7c2717f97a2e02d45bbc28b518f14f65e2939d4514168951cd119c3a20d43441a7c869f870cf4ea15dffc2111a840fd500d765f84cdbe737c72b8dce54cf9c789f36837e6cff54d9f579b3deb336d87668e7ec8729d90e36b214ff60e156c1a40d8182daed9425dadecbb52a97692f2d1d2259966ca9c2a9538452a6c124f8a3e9f116d3e0a5a7c0874d599c9a66a934baf269512 ++
+      wordBlock 23 40 0xa3e54547c77a8f88d51c01aa34a9d4685ea8cf97519da6a31fbd42fbce856975036929ca6cd387d9a6a97d4d4f269a519d33a1fa659194c9136984c2d2fe9ca5dd114b645295e18d2a8ade551554a59f294a49524676a408db47f6ea8fdcfd1fb6ea3f61947e9e68fcf351f984a3f2a747e48a
+theorem h1092_1 : d1092.checked b1092_1=true := by decide +kernel
+
+def b1092_2 : List Nat := wordBlock 23 60 0xc349778661ef0cb17e193e3c3232f86219f0b6cddf85bebeba757b25daf538dde3e37bc63ef77f17ee82df5c7d8fb8ebcf71bbaae1ca95bce3bb704f56e09bada28b5b3bffb54bdf6a6feec6f93d8dcdbaefdbd5bf5aab5387d6a33bad3cf55a3caab3471565992ac574558960aae3ab55bcc7aa907d53f21ea7e3c549084a8977f50bdaea15cbd40b6fa7d68f4de42a9b1e6d30287a59fd74841fa9003551fb0ea3f49547e30a8fb3b51f42a ++
+      wordBlock 23 40 0xd7a153af422f5c759e93687d079ada0e40b3b395671f5bcdf68d9bdabb37669e6df0bcd59079a562f31343e5e7a6cbc61d97367b2d6bb6577deca9d0d943ed325563e478eac8b1b7906e9720dbc63e2fdc6b3cf8d3c6f1225fe1d8cbc37bff86babf0d6f5e1ac63c3542f869f2f0d321e1a57f
+theorem h1092_2 : d1092.checked b1092_2=true := by decide +kernel
+
+def b1092_3 : List Nat := wordBlock 24 60 0x85289a828161827e51827cc98279b9801b768016de7fe5de7e23b97e1b4d7e16b57c560d7ae3727ad8ba7ad7327ad1127acf8a7aadda7aa3227a57397a41c97a3eb97a3d317a3a217a37117a21a1793f29791449791385791075790fb178fed978d3f9754d2574414a7395d5716b67701d7e6fc6266fc18e6f5f9e6f40fe6f255e6f23126ef46e6ed5ce6eca526e9b8e6e99426e8e8a6e63aa6e58f26e22a66de6de6db1566d4f4c6d2f2e6cadca6c41c66c2295 ++
+      wordBlock 24 40 0x9a3e4d976e75976c29974fd5947e9d92d5b191e85991e3c191d31191d24d91cf3d91ce7991ae29918e019178918f1af58e97fc8e97d28e97c38e95868e95778e54c68e02e78e02da8c70058badaa8bad718bad568bad478ba3b68993798992b5898fa5898ee188e70d88e33988c6e585c1ba8542a2852c6e
+theorem h1092_3 : d1092.checked b1092_3=true := by decide +kernel
+
+def b1092_4 : List Nat := wordBlock 24 60 0xad5db5acec5aace0c1acc9f1ac564aac54c2ac4ea2ac4d1aac362dac2cfdac0cd5abecadabcc85aa3c19a72c19a62b83a62b2fa62b11a62697a62679a5b059a50ea5a500f7a500dda46b91a46b81a46b4ba46b2da46261a3b63aa38a96a382eea37fc1a37cb1a37b29a37819a3429ea30d06a3024e9faf779faf5e9faf319fab8a9fab5d9ebe869de1429d7b799d55319d550a9c2a999c2a809c2a3a9c2a0d9c22f19bd71a9bd5929bcf729bcdea9a7e9d9a76f5 ++
+      wordBlock 24 40 0xbd0a31bc54dabbf08ebbe741bbe36dbbe13ebbce1abbbaf6bbaba6baf0b9baec21bacce5ba5fceb9f49eb9f48fb82355b75d26b6fefab67fe2b5a345b57245b56dadb54d85b53815b4de81b4b60ab46675b3f082b352adb2b98db22fdab178e9b0645dafe3bdafb6b9af4b89af352daeab7aae2022ae13e2
+theorem h1092_4 : d1092.checked b1092_4=true := by decide +kernel
+
+def b1092_5 : List Nat := wordBlock 24 60 0xcfd0e6cf9b4ecf9096cf1e82ceb8b9ce66cdcd7ec6cd67d9cccf7dccbe9acc52b1cbe6bdcbcbf1cbbd65cbbca1cbbbddcbba55cbb809cbb5bdcbb435cbb371cba66dcba421cba1d5cb9f89cb9659cb7b8dc8ce51c8c9b9c84c29c83fe9c80a51c68b81c683d9c5dc2dc549f1c4d7d2c4d4cdc4cb9dc412f1c3b853c37803c377e5c304adc2f275c2eb69c2eacdc2e485c2cb41c2bfc5c05835bfcab9be59b1be3d5dbe3989be1961bdf939bdad45bd86fdbd15d5 ++
+      wordBlock 24 40 0xdafadddaf891daf7cddaf709daf4bddaf3f9daf335daf0e9daee9ddaed15daeac9dae6f5dad7a5dabcd9d96205d942a1d921b5d807f5d7767dd76ed5d65515d64be5d5b44dd547bdd51d96d518fed51535d50e51d5076dd4d4e5d4c7d6d4c02ed48d89d34479d24991d21426d213f9d03479d01136cfd332
+theorem h1092_5 : d1092.checked b1092_5=true := by decide +kernel
+
+def b1092_6 : List Nat := wordBlock 24 33 0xe4e671e4c292e3c39ee2bb7ae2a0aee29906e29842e2977ee295f6e2946ee293aae2915ee28fd6e26bdae26b16e26806e26742e2605ee2504ae0d54ee0d17ae06a1ee06586dfd65adfbddadf9db2df10d2dde6fedd531ddb819ddb7959db0d3ddafd29
+theorem h1092_6 : d1092.checked b1092_6=true := by decide +kernel
+
+def bad1092 : List Nat := ((b1092_0 ++ (b1092_1 ++ b1092_2)) ++ ((b1092_3 ++ b1092_4) ++ (b1092_5 ++ b1092_6)))
+theorem ok1092 : d1092.checked bad1092=true :=
+  (PointBits.Chart.checked_append _ (PointBits.Chart.checked_append _ h1092_0 (PointBits.Chart.checked_append _ h1092_1 h1092_2)) (PointBits.Chart.checked_append _ (PointBits.Chart.checked_append _ h1092_3 h1092_4) (PointBits.Chart.checked_append _ h1092_5 h1092_6)))
+
+end Seven.GateBits.Sparsealpha1betaPlan15

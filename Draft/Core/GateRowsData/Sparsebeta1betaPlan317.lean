@@ -1,0 +1,48 @@
+import Draft.Core.GatePointBits
+import Draft.Core.GateChunkBits
+
+/-! # Single-request tests for the signed exterior colours -/
+
+namespace Seven.GateBits.Sparsebeta1betaPlan317
+
+open GateTable PointBits
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+def codes5348 : Array Nat := (wordBlock 8 60 0xa3006581a3810981a38109000000000000000081a3000081a3000000a3006500a3006581a3810981a38109000000000000000081a3000081a30000 ++
+      wordBlock 8 4 0xa30065).toArray
+def d5348 : Chart :=
+  let commands : Array Action := #[.empty, .directed (.low 1) (.low 4), .directed .zero (.low 3), .directed (.low 3) .zero, .directed (.high 2) (.low 2)]
+  ⟨[.tip,.tip,.run,.mark,.mark,.run],[2,14,49,14,14,49],(wordBlock 3 60 0x44453453000000440440044044453453000000440440 ++
+      wordBlock 3 4 0x44).toArray.map (fun i => commands[i]!)⟩
+
+def b5348_0 : List Nat := wordBlock 23 60 0x78803ce7e685cfcbf3664d468a8b0cd58a96f1432de27150f226a1e4310f39da1e72d42979e852f0509334a1266241b50a8369c0f654f9eca8a3b9836773034ee5fc1dcbf12efd5e5dfa84a4617948c2824fd2249fa2893f41927e7522554a44aa78849fe1093e020dd5641ba747b80c8f700b169fb42d3f4c5236f8a46c312801224ffd049ff6893fe6124592248ab446c0208d7f61082c421056c07d7180face01b5ce036b800442100881f ++
+      wordBlock 23 40 0xb286cf650d2ec7bb1d83d4eb07a73607d46c0f9ad73ecaae7d795cfa9eb9f5051342ea2682543c57a878a84fd76f9faed137f63a6fec3ccfbad98c0832fc0325f802ca9c049537fb2780ee4f01349e01f93c031238652470c6c533168a661f09258e124aac19b15833600f77c71eef8abc4033
+theorem h5348_0 : d5348.checked b5348_0=true := by decide +kernel
+
+def b5348_1 : List Nat := wordBlock 23 60 0xd1b3c7a3668346cc26787fccf0fc19cd38f39a6e6734bece69619c3d7f387ac6658fbccb1cd98227b3044865e8f3cbd1d997a1bf2f42d652fbcca5f41949eaf293d2652786ca4ef193895f2712864e1d3c9c37d9371fb26e3864bf96c97ee792fcc325f8a64bcd3c9799992684b24cf7e496cbc92d6d92466f248ca62876dc50ebf87b0070f5f9e17b19c2f62585ec2f0bd7ee0711abed6677dac96fa6825e6ca1bcd9277163b6d269a5a4d1f ++
+      wordBlock 23 40 0xec5f43d6f41fade7cf54be9ea97c5d49997a932f750114ea01ffd08affa115c73fd3be7fa69c5de338bbc2f17708e2ede7c1c1b38382befda5cdfb48fbe538f7ca63ef6f5fdede87bc0767780deedafd6db5f9fb594b76b288ecf4a1d9e90bb33a2f6673469959ad32aefa5b54f4b6a668da06
+theorem h5348_1 : d5348.checked b5348_1=true := by decide +kernel
+
+def b5348_2 : List Nat := wordBlock 24 60 0x87c37f87c36a87c28e87c28087556787555987029687028886bf5786bf4985fbfa85fbec85d64a85d62e85b0f285b0e48564f98564cf83a81e83a810835d16835d088095098094fb8094c47fd4147fd3e67fd3df7ecd4a7ecd437e82427e823b7e19097e19027dcebf7dcea37d83b77d839b7d5e477d5e337d5e177d38af7d38937cbf597c7a997c7a8b7c55157c55077ab2217a41977a419079872179871a796659796652793c19793c12762ff7762ff0762fc4 ++
+      wordBlock 24 40 0x93eed692e8b192e87192e84e914bc5914ba290db3990db168ff9e78ff9d98fd4668ef1ae8ef1048ef0ef8e30cd8e301b8e300d8e0a318e0a1c8de5138de5058dbf8f8dbf818d9a0b8d99fd8bbb1f8bbb188bba3c8ad6948ad67f8ab1108ab0fb8a1e738a1e6c89cf8389ade789ade08914058913f088c8e7
+theorem h5348_2 : d5348.checked b5348_2=true := by decide +kernel
+
+def b5348_3 : List Nat := wordBlock 24 60 0xa14539a14508a144d7a14444a14413a143e2a1434f9f5a529f5a4b9f379f9f36aa9e57949e57869e53b69e53af9e30f59e30d29e2e329e2e2b9e0b719e0b4e9d4dbc9d4dae9c8d649c8d4f9b86c89b86b39b3bc09b3bab9aef089a177c9a177599334c99333e990dc8990dba98e75e987ad0987ac9980a44980a3d97e2da968f6d968f5f966a0e966a07961f5f961f06961eff95f98295f97b95d3fe95d3f7955e8a955e75955e1c9457ee9457d9940ce6940cd1 ++
+      wordBlock 24 40 0xa7d4e2a78f8aa78ef7a6f92da6f918a6d68ca6d670a6a8d0a6a8c2a688a1a6888ca66600a665e4a5ce08a5cdf3a5c7b8a5c7aaa58205a581f0a57cb0a57ca2a536fda536e8a4ed1aa4ed0ca47c32a47c1da3bb49a3bb3ba306f9a306d6a2deb2a2deaba2b4ada2b49fa269a5a26997a24b65a24b42a145cc
+theorem h5348_3 : d5348.checked b5348_3=true := by decide +kernel
+
+def b5348_4 : List Nat := wordBlock 24 60 0xb3240ab2f880b2f879b2d909b2d902b2d845b2d71fb2d68cb2b385b2b37eb2ad78b2ad71b28e01b28dfab269d9b21787b2173ab21725b21692b2159db1f07bb1d3c9b13a11b1109eb11089b10ff6b07a8eb07a79afa274afa251af2e66af2e58aebdd5ae05c8ae05a5adb6d7adb5b1ad953cad9519ad6ebdad6e9aacfa4facb03bacaf15ac8991abaabeabaa8dabaa5caba9faaba967aba8d4aba872aba841aae8ebaae8e4aac434aac41fa87338a8731ca7d4f0 ++
+      wordBlock 24 40 0xbae96bba068bba0684b94634b94603b945d2b94570b9450eb944ddb9444ab943e8b83f67b83e41b7d628b7d60cb78bb8b78bb1b6cff6b6cfd3b68484b68468b6316bb63164b60be7b60be0b5ec1bb5ec14b5c697b5c690b42c44b42c28b42433b4242cb3bbb8b3bb9cb3b446b3b43fb38e23b38e1cb32411
+theorem h5348_4 : d5348.checked b5348_4=true := by decide +kernel
+
+def b5348_5 : List Nat := wordBlock 24 60 0xc4492ec423bfc423aac3fd9cc3fd87c360ecc31f47c31f40c31e21c2f9c3c2f9bcc280c9c27fd4c234ccc20facc1a3dfc153dfc1356ec1353dc1352fc13448c13322c108d7c07418c07411bf6d7cbf6d75bf2274bf226dbf046ebf03dbbed7a8bed77ebe916bbe914fbe6ef1be6ed5be6be7be6bcbbe23e9be23cdbdfe65bdfe49bdfe03bdfd70bdfc7bbdd8e1bdd8c5bdb237bd1acdbd1abfbd19d8bccfc5bccfb7bcac5ebcac57bbf0cbbb59f7bb0e59bae9fe ++
+      wordBlock 24 31 0xc863b3c8639ec7f599c7f58bc7a2cac7a2bcc7a299c7a1a4c7a07ec75f89c75f7bc757c2c757b4c7323ec73230c70cbac70cacc69bfdc6767cc67660c5e71ec5bf1ec5999ac52d43c52c7fc52c78c52b59c52ac6c48e01c48d0cc44943
+theorem h5348_5 : d5348.checked b5348_5=true := by decide +kernel
+
+def bad5348 : List Nat := ((b5348_0 ++ (b5348_1 ++ b5348_2)) ++ (b5348_3 ++ (b5348_4 ++ b5348_5)))
+theorem ok5348 : d5348.checked bad5348=true :=
+  (PointBits.Chart.checked_append _ (PointBits.Chart.checked_append _ h5348_0 (PointBits.Chart.checked_append _ h5348_1 h5348_2)) (PointBits.Chart.checked_append _ h5348_3 (PointBits.Chart.checked_append _ h5348_4 h5348_5)))
+
+end Seven.GateBits.Sparsebeta1betaPlan317

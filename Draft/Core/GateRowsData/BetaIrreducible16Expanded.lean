@@ -1,0 +1,11 @@
+import Draft.Core.GatePrintedModels
+
+/-! # Exceptional assignments in scalar-orbit order -/
+
+namespace Seven.GateBits.BetaIrreducible16Expanded
+
+def m996 : ModeRow := ⟨996,2,wordBlock 24 42 0xb7d7718c6fc38c30dd8ef9a989cc7b8a3d07891d09849c318489d08488fe8499e48496d4847d901fd323a7eaa69537b095183d92e58193e60c94a1a08ff73178ac6878a33b78a5b178be0778bc7f789d1b1396279f70c5810ced8069ff7fd3ef7cccf97ca7757a42577246da72424072409c723ce4723c207229c00d626a⟩
+def m2292 : ModeRow := ⟨2292,2,wordBlock 23 30 0x2b7df7d709acae12235bd0f2b7b4456fd6cab549b436c7a85ab84f82afbcb031793c42f25f3de4458bc85a17923c2246acc5bfbf8a52d305e62a431e6485f1790bb0d2166ee42c7bc846977f31c0f00809ddb533a77da⟩
+def m834 : ModeRow := ⟨834,2,wordBlock 22 36 0xa41aee87065a384dddaeb276a249db7e67689c9da3fa765bec3ecfb1ab598626c3b69602d5a24b85830eed013b5204ef19b3b9b84ee7a53d3c00626c30fb3ec6ad665da4217435a5c780080cc52002147fefe1fe6847f7551ef4a06ad66189b0c3ecfb⟩
+
+end Seven.GateBits.BetaIrreducible16Expanded

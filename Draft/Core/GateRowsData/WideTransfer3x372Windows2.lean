@@ -1,0 +1,39 @@
+import Draft.Core.GateRowsData.SignedMode1x1091
+import Draft.Core.GateRowsData.SignedMode3x372
+import Draft.Core.GateRowsData.WideTransfer3x372Data
+import Draft.Core.GateRowsData.WideTransfer3x372Locations
+
+/-! # Consecutive windows of the physical exceptional boundary -/
+
+namespace Seven.GateSheet.WideTransfer3x372
+
+open GateBits
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+theorem w2048 : ExceptionBlocks.window image SignedMode1x1091.values SignedMode3x372.values locations 2048 128=true := by
+  decide +kernel
+
+theorem w2176 : ExceptionBlocks.window image SignedMode1x1091.values SignedMode3x372.values locations 2176 128=true := by
+  decide +kernel
+
+theorem w2304 : ExceptionBlocks.window image SignedMode1x1091.values SignedMode3x372.values locations 2304 128=true := by
+  decide +kernel
+
+theorem w2432 : ExceptionBlocks.window image SignedMode1x1091.values SignedMode3x372.values locations 2432 128=true := by
+  decide +kernel
+
+theorem w2560 : ExceptionBlocks.window image SignedMode1x1091.values SignedMode3x372.values locations 2560 128=true := by
+  decide +kernel
+
+theorem w2688 : ExceptionBlocks.window image SignedMode1x1091.values SignedMode3x372.values locations 2688 128=true := by
+  decide +kernel
+
+theorem w2816 : ExceptionBlocks.window image SignedMode1x1091.values SignedMode3x372.values locations 2816 128=true := by
+  decide +kernel
+
+theorem w2944 : ExceptionBlocks.window image SignedMode1x1091.values SignedMode3x372.values locations 2944 128=true := by
+  decide +kernel
+
+end Seven.GateSheet.WideTransfer3x372

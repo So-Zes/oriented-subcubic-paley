@@ -1,0 +1,28 @@
+import Draft.Core.GateStarPaletteCover
+import Draft.Core.GateRowsData.BicliqueRectangle1754Joint0
+import Draft.Core.GateRowsData.BicliqueRectangle1754Joint1
+import Draft.Core.GateRowsData.Hubs013NSound
+import Draft.Core.GateRowsData.Hubs112FSound
+import Draft.Core.GateRowsData.Hubs141FSound
+
+/-! # All three exterior stars of this biclique have compatible hub colours -/
+
+namespace Seven.GateStar.Joint.F1754
+
+def exteriorArea : Nat := ((((area0 ||| area1) ||| (area2 ||| area3)) ||| ((area4 ||| area5) ||| (area6 ||| area7))) ||| (((area8 ||| area9) ||| (area10 ||| area11)) ||| ((area12 ||| area13) ||| (area14 ||| area15))))
+
+theorem complete : Covered exteriorArea :=
+  ((((checked0.join checked1).join (checked2.join checked3)).join ((checked4.join checked5).join (checked6.join checked7))).join (((checked8.join checked9).join (checked10.join checked11)).join ((checked12.join checked13).join (checked14.join checked15))))
+
+set_option maxRecDepth 30000 in
+theorem selected : Palette.area ⟨0,1,3⟩ ⟨1,4,1⟩ true 1 &&& exteriorArea = Palette.area ⟨0,1,3⟩ ⟨1,4,1⟩ true 1 := by decide +kernel
+
+end Seven.GateStar.Joint.F1754
+
+namespace Seven.GateStar.Bank
+
+theorem r013141112 : AllLabels ⟨0,1,3⟩ ⟨1,4,1⟩ ⟨1,1,2⟩ :=
+  Palette.labels (by unfold Palette.signed; decide +kernel) (by unfold Palette.signed; decide +kernel) (by unfold Palette.signed; decide +kernel)
+    Hubs013N.fits Hubs141F.fits Hubs112F.fits Hubs013N.sound Hubs141F.sound Hubs112F.sound true 1 Joint.F1754.selected Joint.F1754.complete
+
+end Seven.GateStar.Bank

@@ -1,0 +1,140 @@
+import Draft.Core.GatePointBits
+import Draft.Core.GateChunkBits
+
+/-! # Single-request tests for the signed exterior colours -/
+
+namespace Seven.GateBits.Sparsealpha1betaRevPlan5
+
+open GateTable PointBits
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+def codes604 : Array Nat := (wordBlock 8 60 0xc100000000c10000c100c100c10dc100c1000000c1c1c100c1c1c1c100000000c100000000c10000c100c100c10dc100c1000000c1c1c100c1c1c1c1 ++
+      wordBlock 8 4 0x0).toArray
+def d604 : Chart :=
+  let commands : Array Action := #[.directed .zero (.low 5), .empty, .directed (.low 5) .zero]
+  ⟨[.tip,.mark,.mark,.mark,.mark,.run],[2,14,14,14,14,49],(wordBlock 2 60 0x154511211501005515451121150100 ++
+      wordBlock 2 4 0x55).toArray.map (fun i => commands[i]!)⟩
+
+def b604_0 : List Nat := wordBlock 22 60 0x69bd39a76c76cb721ca4f072c588f647b7c7345f67d9824fe60c8f57f3f19fd86583ef9a16c7289362a2b8af8773fa1dfe08c4b8e5193894faf26855a9b6da25fa50980036798e6a5625af07ffc31dcb1d914c7682724f5dd534975a59ad69b0366410de57b779680e1b99ab5b47ad764eb4e12adedcab7d5cadcf2abce83af4402bbf33b175fec8aaab34e56c1f16b087e2c27b5b0dcdec37c9b0f312c3d23b0fcfac3f71 ++
+      wordBlock 22 7 0x7f1103338c0e9d85521d96040a58514d98e36
+theorem h604_0 : d604.checked b604_0=true := by decide +kernel
+
+def bad604 : List Nat := b604_0
+theorem ok604 : d604.checked bad604=true :=
+  h604_0
+
+def codes605 : Array Nat := (wordBlock 8 60 0xed43ed43e100e100e100e100e100e100e100e100e143e143e100e100000f000fed43ed43e100e100e100e100e100e100e100e100e143e143e100e100 ++
+      wordBlock 8 4 0xf000f).toArray
+def d605 : Chart :=
+  let commands : Array Action := #[.empty, .directed .zero (.low 5), .directed (.high 1) (.low 1), .directed (.high 5) (.low 5), .directed (.low 5) .zero]
+  ⟨[.tip,.run,.mark,.mark,.mark,.run],[2,49,14,14,14,49],(wordBlock 3 60 0x69a20820820820828a20810469a20820820820828a208 ++
+      wordBlock 3 4 0x104).toArray.map (fun i => commands[i]!)⟩
+
+def b605_0 : List Nat := wordBlock 24 60 0xc35b44c36ac8c3a767c2eadec3066ec30763c46206c463f0c47d65c47d96c4727cc4887fc4e1e2c3f26f6d99806d9aa66d9b9b6dc5236de3617e73cc8c3b7b9a4d7da8ecd2a8eebca98964b6e944b7495ab74b44c53aafc53cfbc52d7ac545ccc55148c63ce7c64274c601607017446ff1187fa40f8dfb4b8dfd978f50309c15069c1ac49ca58b9ca8089c963b9daa9d9dacb89cf61eac0940b8e6c7c72a9ec76d6bc76fb77297207200bc73347681de869e2c03 ++
+      wordBlock 24 40 0x7954477956c47a795288d5da960d57960fd4966689a463e8b2e3e2b2e5ccb2dc3ab31f99b32278b3eb72b3f31ab39025c1912f6c1cca6bd1987b670a7b68307ca3d489bb5989ae248af47e8b005c984ed0995ce498e44da660e3a66734a6ab58a70ba0b4e788b595e6b5aac3b5b050c3102ec31157c34410
+theorem h605_0 : d605.checked b605_0=true := by decide +kernel
+
+def b605_1 : List Nat := wordBlock 24 60 0xaf5421ae69bdae7a02ae7a95af9670b0351db05171b05297b06154b061b6b05e44af70ecbda540bebaccbdc99e6721426722376726cf679e0c67b65b77b79c77a84c78c60e78d40785f8f68604d4861d85865fbc93e5e49459519459e2947de5947edc94a4ea93c2ac93d07493d19a9515769539729584dc9587289592a4959337958d1794ca6ea2454da245e0a3e99fb1331db24627b17d30befb7cbfe009bfe9ccbfed3e699f0469a6ac69a89669ab1669cba0 ++
+      wordBlock 24 32 0x1fbe76204be4207a0a3e62063ed2923f7d0c5e5a4c1721981802b01864f736e8c855f7457541ae754fa7757dca75d69883e9d483eac98548ac924ef892b7da92c72a92ced2a06ce7a0653fa1fb6ba201bcaeb464aeb558aedadcaf0808af4a90
+theorem h605_1 : d605.checked b605_1=true := by decide +kernel
+
+def bad605 : List Nat := (b605_0 ++ b605_1)
+theorem ok605 : d605.checked bad605=true :=
+  (PointBits.Chart.checked_append _ h605_0 h605_1)
+
+def codes606 : Array Nat := (wordBlock 8 60 0xc1000000000000000000c100c1000000c10d0000000000000000c10000000000c1000000000000000000c100c1000000c10d0000000000000000 ++
+      wordBlock 8 4 0xc1000000).toArray
+def d606 : Chart :=
+  let commands : Array Action := #[.empty, .directed (.low 5) .zero, .directed .zero (.low 5)]
+  ⟨[.tip,.mark,.mark,.mark,.mark,.run],[2,14,14,14,14,49],(wordBlock 2 60 0x80000880900008008000088090000 ++
+      wordBlock 2 4 0x80).toArray.map (fun i => commands[i]!)⟩
+
+def b606_0 : List Nat := wordBlock 22 30 0x250800d76e040a2df24777dc1da09b9f7fa1de10d2085f47225e3487f4a65266c95345e6e89c98546f28ccfcaaa3b6a483dc40838d7dfe49322ca049b28132ca172b3abbeceaf1b3b366d1044b44116d1290
+theorem h606_0 : d606.checked b606_0=true := by decide +kernel
+
+def bad606 : List Nat := b606_0
+theorem ok606 : d606.checked bad606=true :=
+  h606_0
+
+def codes607 : Array Nat := (wordBlock 8 60 0xede100e100e100e100e1000000e1000000e100e100e100e100e100e10fe10000ede10f000fe100e100e10fe10fe100e10fe10fe100e10000ede100 ++
+      wordBlock 8 60 0xe100e100e100e1000000e1000000e100e100e100e100e100e10fe10000ede10f000fe100e100e10fe10fe100e10fe10fe100e10000ede100e1ede10f ++
+      wordBlock 8 8 0xe1ede10f00ede100).toArray
+def d607 : Chart :=
+  let commands : Array Action := #[.empty, .directed .zero (.low 6), .directed (.high 6) (.low 6), .directed (.low 6) .zero]
+  ⟨[.tip,.mark,.mark,.mark,.mark,.mark,.run],[2,14,14,14,14,14,49],(wordBlock 2 60 0x244444040444447427344774774424 ++
+      wordBlock 2 60 0x444404044444742734477477442467 ++
+      wordBlock 2 8 0x6724).toArray.map (fun i => commands[i]!)⟩
+
+def b607_0 : List Nat := wordBlock 26 60 0x9b286466ca43f9b29bb66ca99b9b2b1266caef79b27b8e6cb4539b2dc066cb9af9b2f1766cbf0b9b306e66cb1a59b780426e046f9b921866eaef99bac69e6eb4559badc0e6eb9b19baf17e6eac4b9bb06ee6ec4699bb1c5e6ec9c59bb31ce6ecf219bafc3670bc319c2e60e70d9ab9c3716671e9d79c87f467269e69cb272672cc779cb3c9672d1d39cb520672d72f9cb1c6e72dc8b9cb7ce672e1e79cb925672e7439cba7c672d9dd9d379ee74d3c39d3ba3e74f6999db9b9e76e18b9dbf15e7701b3 ++
+      wordBlock 26 40 0xc5f74ef17dd6cc5f767717ddcec5f77ff17de30c5f742a5d67f39764b5a5de52397796da5e48479790bae5f813a97e09825fa03f97f8cf2605a4b9813e4e6182c5987fe4e6262b7989756e63902e98f058a63c25798ff83a646ce1991a8ce65ce9a9982dde667a19999ddae67b61a99f578e688f2b9a211ce6bd1b09afabde6c42d2
+theorem h607_0 : d607.checked b607_0=true := by decide +kernel
+
+def b607_1 : List Nat := wordBlock 26 60 0xbe6094af98a5cbe6499af987dfbebb426faefb7bebc996faf513bebdf06fafa6fbeba96efaffcbbec09e6fb0527bec1f56fb0a83bec34c6fafd4ebebf5fefafdb0bebf786fafe12bebf90efafd1dbebfa96fafed6bebfc1efaff38bebfda6faff9abebf9d30ff332c4062df1bfe2dc72a9c7160af7c586177162067c58970f161bcfc5f2e7f17ce4dc5f43ef17d3a9c5f595f17d905c5f23c717de61c5f843f17e3bdc5f99af17e919c5faf1f17dbe4c5f705717dc46c5f71df17dca8c5f736717dbb3 ++
+      wordBlock 26 40 0xba170eae85ee8ba13b52e86444ba19bcae869a0ba1b13ae86efcba1c6aae86196ba71296dd3ec8b75557add6541b759132ddae5fb775116ddf967b77e972de1ebab787baede1f1cb787d36de1f7eb787ebede1e89b788046de2042b7881cede20a4b788356de2106b787f82de446fb7604ceed37fcbb60c1b034211c167f7af97a48
+theorem h607_1 : d607.checked b607_1=true := by decide +kernel
+
+def b607_2 : List Nat := wordBlock 26 60 0xa918f82a462baa92b272a4d220a934d1aa4f7a4a90255eb5ad90ad8787ec35a96b2923b2c05643b0163c6c063a9b01995ec0615db04bf92c13292b04d502c137eeb04ea72c13d4ab04b4dac142a6b051552c14802b052ac2c14d5eb054032c14029b05016ac1408bb0502f2c140edb05047ac13ff8b050602c141b1b05078ac14213b050912c14275b05053ed07df7b4498dad11407b4451a6d115f1b4453f2d131e3b499a82d6a697b5cb6dad7e705b5fa6cee33851ba1460ae85430ba15b7ae8598c ++
+      wordBlock 26 40 0xa7437329d6297a7563529d5905a756c829d59faa7786bea9b27aab63f72b0a1c5ac291ceb0a721ac2a73eb0ac7dac2bcaeb09f17ac2d21eb0b735ac2e78eb0bc91ac2fcfeb0c1edac2c766a37a2ba8e0b22a381a2a8fc8baa43c41a918652a461c5a9187daa46227a918962a46289a91858ea462eba918c72a4634da918dfaa463af
+theorem h607_2 : d607.checked b607_2=true := by decide +kernel
+
+def b607_3 : List Nat := wordBlock 26 60 0x68a0d25a27614689e1827a9ec69eadf6a7b268a9ecaf9a7cab6c9f37f7a7cd05d9f343c27cd2169f3460e7d0b51a01ed9e8d9af7a3676968da053a368c068da5afa36a1768d9849a36b6e68db067a36cc568db5c3a36e1c68dbb1fa36ac2e9163aca4aee7a86c893a1c1caa87142ea1c4e6e878301a1e0cca878363a1e0e528783c5a1e0fda8782d0a1e1162878489a1e12ea8784eba1e147287854da1e109e87a918a1f3a7287f38da20fca2883fbba1d35a69757d6a63d202993813a68405e9a1821 ++
+      wordBlock 26 40 0x9663be65991459650fc659463d96a503e5abb1996af5965ae2d796c18865b086d933e8ba4d21fe934bfde4d30ec935ec064d928a93393be4ce5e49380c5a4e5c1793974324e71b8939ce8a4e746693a47824e816a93a07324e835493a0eda4ea71f93aa0519626ec6603b359bde8868855b1a2061c6881d09a2586768942fda252a9
+theorem h607_3 : d607.checked b607_3=true := by decide +kernel
+
+def b607_4 : List Nat := wordBlock 26 60 0x8e9f3a23ba8ac8efc89a3bf4108f04d023c62b28f192723d05c68c147163069848c243ca30b6768c3095230c2e78c0b112302cd78c52d82314c868c542f231662c8c5600a3158c68c564a23159ec8c5c82a31a36c8c68ffe3213f88c8522e40aade9032c1a40d2ae903cb5a40e0a79038672412ca6905130a40a7ce9025a5241e8099087bda420dbc908976a4269fe909631242b81690af75242c0b390b22f642c9509113f2246fa5691ed9fe5349a696525fa596baf965bb4659711d965b9be598e97 ++
+      wordBlock 26 40 0x872e7ee1df28c883449e13b4db84ede2613c24184f13be2467268936e0e2610408989db22642388994d0626745e89a3caa26803c89a033e25f91a897aafe270ed589dc10a2761e789e1c1a27e0ce89f49ce2a3efd8a907722a4d588a93c462a50378acfa123aab9c8eb1e523af6428ebe0b23af2d08ec36723b110e8ec4be23a7afe
+theorem h607_4 : d607.checked b607_4=true := by decide +kernel
+
+def b607_5 : List Nat := wordBlock 26 60 0x7fb4d0a011adb7db630df6df147db80e9f704997dd20a5f794577dae641f6bab67dfef91f803ee7e0138df814027e02f1df80bf87e032f1f80ced7e13fadf87bc07e1f399f8a1447e289aa0748d481eea1a081cb782089d6082554820ca1e082a1d820ac4a0957308264a2209f4eb8280c520930ba829ce820a9c6682a870a0aa5f882a52fa0ab60c82adcca0aa7e282aa7320ae42c83133de0dad5a83b0ad20fbac385910ee19afb886f638e1bf4a186fcebe1c1ef087253621d0564874acba1cb6b7 ++
+      wordBlock 26 40 0x768c909eaf31b7abe365eafbb87ac0205eb01767af12c9ec96ab7b5b805f0b11b7c304bdf0b76c7c2e249f0de177c48205f130957c59049f09bab7c24c39f1be6b7c75279f25ddb7c954f9f2835f7c9eb09fcfe817f403f9fcf6467f43a55fd11127f46471fd6fd17f60399fce9117f3ae39fe1dcf7f8f1e9feab417fab6f9fed0c5
+theorem h607_5 : d607.checked b607_5=true := by decide +kernel
+
+def b607_6 : List Nat := wordBlock 25 60 0xdfd1c26ffb1cb7fd7bdc014d2e02130703d7ab8282fdc05f18e035acf078b8b87fb63c8a039e4ea48ef73b0f7bb853bde433def4c7f386c2b9c90cdce6612e75050f36c4bb9dad3dcf6596e7b42273da4239ec0d7cf83d4e7c2df73dcd7b9eeb55cf9232e839bdf46031fa84a0fd46f7cea67b0f534903a9bb79d4ed0bea6fbaf53826fadf487d8a91fef21607790663bd2461deb780ef6d4577d3713bfc977df280cef9791f84f16fc649a3e4d132f3329f7686893b4445dda2a38 ++
+      wordBlock 25 40 0xb67b41db3fa36d9f2636f01d3ba2e9ee06600b07660787bcfcc3dfd561f34430f94c58a767bc7fe7bec7349f65bfa9b32c00d9a847ecfef7b680339b4047bda0e04ed03217681a31b5e7f9dbb5fbede832b6f9fbdb7f562db902dee22dcb7161edb8f921dc8095ee40b9371e913b9104adc889fee4203f72126bbc50e9
+theorem h607_6 : d607.checked b607_6=true := by decide +kernel
+
+def b607_7 : List Nat := wordBlock 25 60 0x8e4145c7248f63924dd1c92838e494fc724b423926031c93328e49064724e5239278b1c93f68e4a13c7251623929131c93638e23b34711dee4defeb2d0f5b9ba35dcdd45ce6ec30f3756cf9c5b1cced9ad68bc23b45e212a2f1105210c7a7b5ac750b90da85c8a5453c76a29e49522338a917d4d48bf6aa46017523035a9181e548c1b6a4613d522f78a91880548c4c6a462c5523193a918e2548c7d6a4619f519a25a8cd1656100a2b07af5585da2ac30285829ccec994e76cf127 ++
+      wordBlock 25 40 0x738c833fe6665ff287affaf097fda32c0389be01c5250107f380840b406a5fe03870f01c3aa80e1dc4070fa603883501c44b80e23e4070d5a0389bd01c50f80e2a040715c6038b4501c5d380e256c06780e033c4d080f0284081442040be11528f03f5258c315fc61601e30e5a7187add8deb6d46f5bbe3843c51c21f7
+theorem h607_7 : d607.checked b607_7=true := by decide +kernel
+
+def b607_8 : List Nat := wordBlock 24 19 0x26651c2ed72432f6f33d670d4d2ee7556e7e5fcd5678c0e28ae6918cf675950473b0236806bbc80b19860d51dbe92549e92733e9274ff00aa3
+theorem h607_8 : d607.checked b607_8=true := by decide +kernel
+
+def bad607 : List Nat := (((b607_0 ++ b607_1) ++ (b607_2 ++ b607_3)) ++ ((b607_4 ++ b607_5) ++ (b607_6 ++ (b607_7 ++ b607_8))))
+theorem ok607 : d607.checked bad607=true :=
+  (PointBits.Chart.checked_append _ (PointBits.Chart.checked_append _ (PointBits.Chart.checked_append _ h607_0 h607_1) (PointBits.Chart.checked_append _ h607_2 h607_3)) (PointBits.Chart.checked_append _ (PointBits.Chart.checked_append _ h607_4 h607_5) (PointBits.Chart.checked_append _ h607_6 (PointBits.Chart.checked_append _ h607_7 h607_8))))
+
+def codes609 : Array Nat := (wordBlock 8 60 0xe100e100e143e143e143e143e143e143e143e143e100e100e143e143e143e143e100e100e143e143e143e143e143e143e143e143e100e100e143e143 ++
+      wordBlock 8 4 0xe143e143).toArray
+def d609 : Chart :=
+  let commands : Array Action := #[.directed (.high 1) (.low 1), .directed .zero (.low 5), .empty]
+  ⟨[.tip,.run,.mark,.mark,.mark,.run],[2,49,14,14,14,49],(wordBlock 2 60 0x664444444466444466444444446644 ++
+      wordBlock 2 4 0x44).toArray.map (fun i => commands[i]!)⟩
+
+def b609_0 : List Nat := wordBlock 24 60 0x99a973a79404b4c3bcb615f4b62f8cb63af3b63b08b63cf2c31030c310f4c3121ac31156c39164c3b719c3cd61c45abfc4727cc3f1496d67ed6cd1dd6e21d66e21e46e39226e46886e49056e93db6eb9918d52198d622dc55332c5da0dc5db02c667f7c68f04c6bc59c6bc2fc6c439c6d079c6d44dc6ca59c6cc43c61c2b812323813def9c251a9c688b9c69b19d3c2f9dc99f9ddc339de1a49de18f9dea5d9df6ff9de74d9de9999d16498fc5b6acf7f1bb03b4 ++
+      wordBlock 24 40 0xb2192cb22136b265bfb26dc9bf76f4c02390c0328cc032afc033a4c0a2af6901df68b6d769e17669e17d6a2dff6a67096a771d6a79076a9f21a59d43a5bd6bb327a3b33ff7b3408ab3f9cbb3fc9cb3fc79b413a2b419f3b408b9b409dfb43678b485e9b3a0377b46837bdb0b7c279b9901979911ab99995f
+theorem h609_0 : d609.checked b609_0=true := by decide +kernel
+
+def b609_1 : List Nat := wordBlock 24 60 0x16c5ad1793f318386718487b28ca6028d82828da741c9b671cb3b61cb6330eb5631d57fd39a80776a12383a61183c9dc8461a59208b792e30292e9e692e9ed92eb0c93a534ae9c14aeb461aeb492aeb587aeb556aee77eaf26d0b01c08b05e44af6ff7be184bbe25b1be3e91be4bf766cf8766aa036820c768449b6844b0686c33688761688f6b6891b7869a8d9415ef9434b59459529459b4945a479459e594acc395074f958d1794c9dba2aef3a2f937a31f7f ++
+      wordBlock 24 11 0x1f1ab21f9db620042820118e3e20b03e340d3eed6a3ef5744115894133c74135b1
+theorem h609_1 : d609.checked b609_1=true := by decide +kernel
+
+def bad609 : List Nat := (b609_0 ++ b609_1)
+theorem ok609 : d609.checked bad609=true :=
+  (PointBits.Chart.checked_append _ h609_0 h609_1)
+
+def codes612 : Array Nat := (wordBlock 8 32 0xc100c100c100c1000000000000000000c100c100c100c10000000000).toArray
+def d612 : Chart :=
+  let commands : Array Action := #[.empty, .directed .zero (.low 4)]
+  ⟨[.tip,.run,.mark,.mark,.run],[2,49,14,14,49],(wordBlock 1 32 0xaa00aa0).toArray.map (fun i => commands[i]!)⟩
+
+def b612_0 : List Nat := wordBlock 20 6 0xa8a75dc122ccc83d0031e192eb285e
+theorem h612_0 : d612.checked b612_0=true := by decide +kernel
+
+def bad612 : List Nat := b612_0
+theorem ok612 : d612.checked bad612=true :=
+  h612_0
+
+end Seven.GateBits.Sparsealpha1betaRevPlan5

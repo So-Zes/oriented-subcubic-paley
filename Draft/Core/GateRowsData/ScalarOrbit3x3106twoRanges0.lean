@@ -1,0 +1,25 @@
+import Draft.Core.GateRowsData.BetaIrreducible18ModesScalarFields3106
+import Draft.Core.GateRowsData.ScalarOrbit3x3106Data
+import Draft.Core.GateRowsData.ScalarOrbit3x3106Locations
+import Draft.Core.GateRowsData.beta1betaModesScalarFields3106
+
+/-! # Certifying consecutive physical scalar images -/
+
+namespace Seven.GateSheet.ScalarOrbit3x3106
+
+open GateBits Scalars
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+theorem two0 : ExceptionBlocks.window twice BetaIrreducible18ModesScalarFields3106.values beta1betaModesScalarFields3106.values a2 0 128=true := by decide +kernel
+
+theorem two128 : ExceptionBlocks.window twice BetaIrreducible18ModesScalarFields3106.values beta1betaModesScalarFields3106.values a2 128 128=true := by decide +kernel
+
+theorem two256 : ExceptionBlocks.window twice BetaIrreducible18ModesScalarFields3106.values beta1betaModesScalarFields3106.values a2 256 128=true := by decide +kernel
+
+theorem two384 : ExceptionBlocks.window twice BetaIrreducible18ModesScalarFields3106.values beta1betaModesScalarFields3106.values a2 384 128=true := by decide +kernel
+
+theorem two512 : ExceptionBlocks.window twice BetaIrreducible18ModesScalarFields3106.values beta1betaModesScalarFields3106.values a2 512 90=true := by decide +kernel
+
+end Seven.GateSheet.ScalarOrbit3x3106

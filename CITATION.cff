@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this work using the following metadata."
+title: "Homomorphisms of oriented subcubic graphs to the Paley tournament on seven vertices"
+type: software
+authors:
+  - family-names: "Kimura"
+    given-names: "Sosuke"
+version: "1.0.0"
+license: Apache-2.0

@@ -1,0 +1,54 @@
+import Draft.Core.GateRowsData.BicliqueRectangle96Chart
+
+/-! # Independent joint-mask checks on common hub triples -/
+
+namespace Seven.GateStar.Joint.F96
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+def hubs8 : List Nat :=
+  [0x1a9401c6ae3a9502202, 0x199489aeae2a8c03e02, 0x1a3ca9e4a7349503002, 0x1a3bfdecd23b9546004,
+   0x1a8d160ce55e1907a04, 0x1a7c4daacf549c47604, 0x1a64e638e3642f8dc02, 0x197c45dce5522247a06]
+
+def area8 : Nat := 0x1004000200202030020000000000140000000000000000000080000c04000000000
+
+theorem checked8 : Covered area8 :=
+  Masks.Cover.packed hubs8 (by decide +kernel)
+
+def hubs9 : List Nat :=
+  [0x1a2b0958712d1285a02, 0x3478db19548e3b16c7e06, 0x34497c7600ce549cc8a04, 0x3477fb8548762a0400400,
+   0x3558db9528702308c3017, 0x32f83b9526922a0782802, 0x34580bd1babc388c86002, 0x3528331d74b54694c5201]
+
+def area9 : Nat := 0x1004000000021200000d200000000248000020440008400000000000000202000002000000000000602008002000000000
+
+theorem checked9 : Covered area9 :=
+  Masks.Cover.packed hubs9 (by decide +kernel)
+
+def hubs10 : List Nat :=
+  [0x3538f38d527238990b804, 0x35473288ee571f8c44804, 0x34d8639970ac389800c02, 0x3398f3e9c4c0300f80802,
+   0x3558e3ed9ebc389404004, 0x3557fb912a79228c82201, 0x34a92b895873320f06401, 0x3558d35590a943994a204]
+
+def area10 : Nat := 0x4a00000000000000000000000000001000000000000060000068000000000000000000c600080000
+
+theorem checked10 : Covered area10 :=
+  Masks.Cover.packed hubs10 (by decide +kernel)
+
+def hubs11 : List Nat :=
+  [0x34b96459c4ac491c47a02, 0x3558cb9d5c761d8782207, 0x3558db955476230881c0b, 0x3548db955c8c1d8701e0c,
+   0x3558cb64ec4d1d888400c, 0x31b72aa8ec692d8441808, 0x35472b495c851d8882210, 0x3488036548711d88c3c0f]
+
+def area11 : Nat := 0xd2580000001004000200210400000000000000000000000000000000000000000200000000008
+
+theorem checked11 : Covered area11 :=
+  Masks.Cover.packed hubs11 (by decide +kernel)
+
+def hubs12 : List Nat :=
+  [0x3558cbc954a93b0ec4220]
+
+def area12 : Nat := 0x40800000000000000000000000000000000000000000000000000000000000000000000000
+
+theorem checked12 : Covered area12 :=
+  Masks.Cover.packed hubs12 (by decide +kernel)
+
+end Seven.GateStar.Joint.F96

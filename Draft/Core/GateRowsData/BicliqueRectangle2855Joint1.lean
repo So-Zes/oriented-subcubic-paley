@@ -1,0 +1,46 @@
+import Draft.Core.GateRowsData.BicliqueRectangle2855Chart
+
+/-! # Independent joint-mask checks on common hub triples -/
+
+namespace Seven.GateStar.Joint.F2855
+
+set_option maxRecDepth 30000
+set_option maxHeartbeats 0
+
+def hubs4 : List Nat :=
+  [0x6751186b91866a279044607, 0x6a34f8b37170ae390e46008, 0x68b3692c91ccc0450f87215, 0x6833e87b91c6a64d9ccc223,
+   0x6a71667aa510722790c7215, 0x6751c7234d9aad401807223, 0x6ad1b78b3d5a722d1385018, 0x6ad1569ab5468a1c8e02a07]
+
+def area4 : Nat := 0x60800000001b00295000180d0d0100080000000002ca000340008163000010000141018000101010400048
+
+theorem checked4 : Covered area4 :=
+  Masks.Cover.product (Masks.Product.column 343) hubs4 (by decide +kernel)
+
+def hubs5 : List Nat :=
+  [0x6a7468eb7136723813c540e, 0x675208c39180b33e1647207, 0x6ad3e722e15c88390e42a07, 0x6411b722ed5672300e4461c,
+   0x6a116732ad0e76398e42008, 0x67d2575ab53a72270f05010, 0x6a93287b993a7230944460a, 0x6751983391808a350f42a14]
+
+def area5 : Nat := 0x64008004001a00004000000d000000004000000000000023410000000000108004000a000c0c2800100400
+
+theorem checked5 : Covered area5 :=
+  Masks.Cover.product (Masks.Product.column 343) hubs5 (by decide +kernel)
+
+def hubs6 : List Nat :=
+  [0x69f166e3516aaa398e45421, 0x6830d80b9172722c8f8540a, 0x68cfd7a2c9587227124540a, 0x6ad0c80b8546701e08c4216,
+   0x67d167335976a3470e44e14, 0x675257eb9176733591c580a, 0x6750f722ed3a7f39968722a, 0x6a1458eb5980a9400e44e18]
+
+def area6 : Nat := 0x20800004003a802840000a0d80080000008100000018000340008000000811101000051204000200000015
+
+theorem checked6 : Covered area6 :=
+  Masks.Cover.product (Masks.Product.column 343) hubs6 (by decide +kernel)
+
+def hubs7 : List Nat :=
+  [0x6953a92b918071358e45018, 0x6ad0f73b916aac35900782a, 0x69f3a87b91be9d461c88623, 0x69f1666b013a8839118722a,
+   0x6911c80b599aab451d8822a, 0xd56a3168339dc6b83b0e42a07, 0xcea6520722b9588c3a8ec461c, 0xd42751a6b301045a1c8703015]
+
+def area7 : Nat := 0x4000041a80004000020d001004006881001880000827e00001000208000008c2010200000140009100
+
+theorem checked7 : Covered area7 :=
+  Masks.Cover.product (Masks.Product.column 343) hubs7 (by decide +kernel)
+
+end Seven.GateStar.Joint.F2855

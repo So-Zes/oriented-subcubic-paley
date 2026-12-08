@@ -1,0 +1,107 @@
+import Draft.Core.PaletteBridge
+import Draft.Parts.Arcs.Labels
+import Draft.Parts.Arcs.Patch
+
+/-!
+# Effective punctures of an oriented complete bipartite graph on six vertices
+
+One packed colouring certifies each mappable orientation. Changing a single
+orientation bit gives a colouring of the old graph with that arc removed,
+and the two endpoints retain different colours.
+-/
+
+namespace Seven.BicliqueTable
+
+open Finset
+
+abbrev Mask := Fin 512
+abbrev Slot := Fin 9
+
+def row (e : Slot) : Fin 6 := ⟨e.val / 3,by have := e.isLt; omega⟩
+def col (e : Slot) : Fin 6 := ⟨3 + e.val % 3,by omega⟩
+
+def flip (m : Mask) (e : Slot) : Mask :=
+  ⟨m.val ^^^ 2 ^ e.val,Nat.xor_lt_two_pow (n := 9) m.isLt (Nat.pow_lt_pow_right (by decide +kernel) e.isLt)⟩
+
+def sign (m : Mask) (e : Slot) : Bool := m.val.testBit e.val
+
+def edge (m : Mask) (e : Slot) : Fin 6 × Fin 6 :=
+  if sign m e then (row e,col e) else (col e,row e)
+
+def model (m : Mask) : Finset (Fin 6 × Fin 6) := univ.image (edge m)
+
+def live : ℕ := 13395460489141267670360035500932847154743305227221424057585476146913882904007954741037150355154972711788145790864641432592577090495510484588273088632046591
+private def blocks : Fin 16 → ℕ := ![132730770337093169505499633350115256803502117051771054239051373095121985211345511593172789837781346275811398456693388455845953476986559344846538193335906087688969391020553728,
+  141116274825182113565090629878762451883805752593933734077865886504061819333380416023528924633849641014017483234779814565521629633685620925474801410014572226321426247877520392,
+  508170496028550815206622678236041044091531678253801718739821852001072299849836485421419613867797983979389430892104281965223516650541120575042580987223183178263142032960,
+  140150143898507417496724805662602732900915888567733019251232799107741811420049838846986066012161979380612799980643797933554475914933940537058103716405887607790053646491713536,
+  507940152520588883994393111764055071673683657418424022022927136508105062980388041234192385136812279145004351291580060957144562122071467534437935738620956655158275816512,
+  133386927944090332048662207943983493318865772823754612719248315612186405654056341705580069138861138587206760723687377365098815930022638442125687893842456545515927617086160896,
+  132428848505758467975679271859673459763930804452522814752426339823060110419594730002931160849319758944400835212411038313623222607628238780147380023063418393436751264626193984,
+  132420793562138247617049544067322205475929694902287809629755072346571586120133629772909030854844339803680117354042745797765581643003776410672046940327006959105955281229769864,
+  132549295872056553613525706826354187442715076101498778292037399868818668054305116782250425536074761832433271237171397870648248334291263364749102575910990368296042636240874560,
+  79283402620650944884764646196580524012690685141064833661050296344503332147683830196583922845953643719429881659897745939044023469347847186626627483421747287255764804766395464,
+  511164968656714836787157613882643406555783095216839206338245694546695258708649521322334423590962020665408507645210377627624120947006402577766822140200558321147249288768,
+  78317268240979287110291259517254742650121179576691027314332885598638029335897598127167065127497636481106260167019639415318782083215188357056100597120448945503734292858011648,
+  506788540425934960361875707529343362359202914968239244741638984081766770390219774216570826440866200220765745481275718170152024232070532685574088242746370221261575011392,
+  71554598488407738322882376387421758046679497853490414590005314152709086989405307658985475217438967798994810484682745309757190343687895249310909493525735090049551387076853760,
+  132367958088190748984483966096420886675728433973613695512697047264874931935000905256406496580798586990381200600797963870512980213870692402569763701869860232616047657013589568,
+  35264176042751726783227158129724751571793734852902691984105957660859887392996106740694095210144787708124112288687226590622977247978928012788207600788979654494019072200666248]
+
+private def word (m : Mask) : ℕ := ((blocks ⟨m.val / 32,by have := m.isLt; omega⟩)
+  >>> (18 * (m.val % 32))) &&& 262143
+
+private def label (m : Mask) (i : Fin 6) : Fin 7 := Fin.ofNat 7 (((word m) >>> (3*i.val)) &&& 7)
+
+def good (m : Mask) (e : Slot) : Bool := live.testBit m.val || live.testBit (flip m e).val
+
+set_option maxRecDepth 10000 in
+private theorem check_rows : ∀ m : Mask, live.testBit m.val = true → ∀ e : Slot,
+    Slice.arcT.testBit (7 * (label m (edge m e).1).val + (label m (edge m e).2).val) = true := by
+  decide +kernel
+
+set_option maxRecDepth 10000 in
+theorem count_good : ∀ m : Mask, 7 ≤ (univ.filter (fun e : Slot => good m e)).card := by
+  decide +kernel
+
+private theorem colours (m : Mask) (has : live.testBit m.val = true) : QMap (model m) (label m) := by
+  intro k hk
+  obtain ⟨e,_,rfl⟩ := mem_image.1 hk
+  exact (palette_arc_iff _ _).1 (check_rows m has e)
+
+theorem maps_of_live (m : Mask) (has : live.testBit m.val = true) : Maps (model m) :=
+  ⟨_,colours m has⟩
+
+private theorem flip_same (m : Mask) (e k : Slot) (different : k ≠ e) :
+    edge (flip m e) k = edge m k := by
+  have ne : k.val ≠ e.val := fun eq => different (Fin.ext eq)
+  have same : sign (flip m e) k=sign m k := by
+    change (m.val ^^^ 2^e.val).testBit k.val = m.val.testBit k.val
+    rw [Nat.testBit_xor,Nat.testBit_two_pow_of_ne ne.symm,Bool.xor_false]
+  unfold edge
+  rw [same]
+
+/-- A good arc admits a map of the punctured model with distinct endpoints. -/
+theorem puncture (m : Mask) (e : Slot) (ok : good m e = true) :
+    ∃ f : Fin 6 → Fin 7, QMap ((model m).erase (edge m e)) f ∧
+      f (edge m e).1 ≠ f (edge m e).2 := by
+  have present (k : Mask) (i : Slot) : edge k i ∈ model k := mem_image_of_mem _ (mem_univ _)
+  rcases Bool.or_eq_true_iff.1 ok with full | changed
+  · have hf := colours m full
+    exact ⟨_,QMap.mono (erase_subset ..) hf,paley_ne (hf _ (present m e))⟩
+  · have hf := colours (flip m e) changed
+    have ne : label (flip m e) (row e) ≠ label (flip m e) (col e) := by
+      have sep := paley_ne (hf _ (present (flip m e) e))
+      by_cases s : sign (flip m e) e = true
+      · simpa [edge,s] using sep
+      · simpa [edge,s] using sep.symm
+    refine ⟨_,QMap.mono ?_ hf,?_⟩
+    · intro k hk
+      obtain ⟨different,inModel⟩ := mem_erase.1 hk
+      obtain ⟨j,_,rfl⟩ := mem_image.1 inModel
+      exact flip_same m e j (fun eq => different (eq ▸ rfl)) ▸ present (flip m e) j
+    · by_cases s : sign m e = true
+      · simpa [edge,s] using ne
+      · simpa [edge,s] using ne.symm
+
+end Seven.BicliqueTable
