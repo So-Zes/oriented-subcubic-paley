@@ -1,4 +1,8 @@
-import Draft.Core.WindowCheck
+module
+
+public import Draft.Core.WindowCheck
+
+@[expose] public section
 
 /-! Kernel checks for four possible palettes at the first middle origin. -/
 

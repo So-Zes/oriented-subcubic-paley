@@ -1,5 +1,9 @@
-import Draft.Core.ShapeNames
-import Draft.Core.FourPoleDensity
+module
+
+public import Draft.Core.ShapeNames
+public import Draft.Core.FourPoleDensity
+
+@[expose] public section
 
 /-!
 # Finite templates at one requested arc

@@ -1,4 +1,8 @@
-import Draft.Lemmas.L20g_VertexSplit
+module
+
+public import Draft.Lemmas.L20g_VertexSplit
+
+@[expose] public section
 
 namespace Seven
 

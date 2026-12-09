@@ -1,4 +1,8 @@
-import Draft.Core.EndGateLayers
+module
+
+public import Draft.Core.EndGateLayers
+
+@[expose] public section
 
 /-!
 # Verifying a complete end row

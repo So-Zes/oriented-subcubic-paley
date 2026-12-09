@@ -1,4 +1,8 @@
-import Lean
+module
+
+public meta import Lean
+
+@[expose] public section
 
 /-! # Deciding goals about long stored lists
 
@@ -15,7 +19,7 @@ open Lean Meta Elab Tactic
 namespace Seven.FlatDecide
 
 /-- Closed definitions of the project that are, or name, stored lists with appends. -/
-partial def collect (env : Environment) (e : Expr) : StateM (NameSet × NameSet) Unit := do
+meta partial def collect (env : Environment) (e : Expr) : StateM (NameSet × NameSet) Unit := do
   for c in e.getUsedConstants do
     visit c
 where

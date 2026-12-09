@@ -1,5 +1,9 @@
-import Draft.Core.OpenRunPlacement
-import Draft.Core.RunSitePositions
+module
+
+public import Draft.Core.OpenRunPlacement
+public import Draft.Core.RunSitePositions
+
+@[expose] public section
 
 /-! # The unique interior start of a truncated run -/
 

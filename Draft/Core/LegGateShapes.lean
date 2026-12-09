@@ -1,5 +1,9 @@
-import Draft.Core.CapJoinGate
-import Draft.Core.TightGateShapes
+module
+
+public import Draft.Core.CapJoinGate
+public import Draft.Core.TightGateShapes
+
+@[expose] public section
 
 /-! # Reducing every actual gate to the elementary tables or the two end tables
 

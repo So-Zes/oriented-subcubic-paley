@@ -1,7 +1,11 @@
-import Draft.Core.OpenMoveVariables
-import Draft.Core.OpenArmLinks
-import Draft.Core.WordOwnerOrder
-import Draft.Core.WordSiteStars
+module
+
+public import Draft.Core.OpenMoveVariables
+public import Draft.Core.OpenArmLinks
+public import Draft.Core.WordOwnerOrder
+public import Draft.Core.WordSiteStars
+
+@[expose] public section
 
 /-! # Spanning runs and the shared arm occupy incompatible leaf ports
 

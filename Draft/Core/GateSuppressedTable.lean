@@ -1,5 +1,9 @@
-import Draft.Core.GateBetaSuppression
-import Draft.Core.GateSlotTransport
+module
+
+public import Draft.Core.GateBetaSuppression
+public import Draft.Core.GateSlotTransport
+
+@[expose] public section
 
 /-! # The checked row for an elementary gate after suppressing a direct beta tip -/
 

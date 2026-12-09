@@ -1,5 +1,9 @@
-import Draft.Core.GateStarPalette
-import Draft.Core.GateMaskBlocks
+module
+
+public import Draft.Core.GateStarPalette
+public import Draft.Core.GateMaskBlocks
+
+@[expose] public section
 
 /-! # Checking biclique exteriors at one representative of the palette orbit
 

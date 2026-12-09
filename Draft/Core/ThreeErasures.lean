@@ -1,4 +1,8 @@
-import Draft.Core.EndRobust
+module
+
+public import Draft.Core.EndRobust
+
+@[expose] public section
 
 /-!
 # Four arcs are needed to destroy both ends of a long obstruction

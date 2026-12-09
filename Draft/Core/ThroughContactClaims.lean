@@ -1,5 +1,9 @@
-import Draft.Core.ThroughPatternNumeric
-import Draft.Core.ThroughPortCodes
+module
+
+public import Draft.Core.ThroughPatternNumeric
+public import Draft.Core.ThroughPortCodes
+
+@[expose] public section
 
 /-!
 # Contact edges used by one through-pentagon witness

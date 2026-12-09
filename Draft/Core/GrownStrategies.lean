@@ -1,8 +1,12 @@
-import Draft.Core.SquareRequestKeys
-import Draft.Core.GrownRows0
-import Draft.Core.GrownRows1
-import Draft.Core.GrownRows2
-import Draft.Core.GrownRows3
+module
+
+public import Draft.Core.SquareRequestKeys
+public import Draft.Core.GrownRows0
+public import Draft.Core.GrownRows1
+public import Draft.Core.GrownRows2
+public import Draft.Core.GrownRows3
+
+@[expose] public section
 
 /-!
 # The secondary strategies for all reversed arcs

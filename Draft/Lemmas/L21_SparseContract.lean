@@ -1,6 +1,10 @@
-import Draft.Lemmas.L16_PaleySpokes
-import Draft.Lemmas.L20a_RestrictSparse
-import Draft.Lemmas.L20e_SparseQuotient
+module
+
+public import Draft.Lemmas.L16_PaleySpokes
+public import Draft.Lemmas.L20a_RestrictSparse
+public import Draft.Lemmas.L20e_SparseQuotient
+
+@[expose] public section
 
 namespace Seven
 

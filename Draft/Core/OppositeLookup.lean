@@ -1,4 +1,8 @@
-import Draft.Core.OppositeCycle
+module
+
+public import Draft.Core.OppositeCycle
+
+@[expose] public section
 
 /-!
 # Packed external colour sets for the local pentagon and hexagon

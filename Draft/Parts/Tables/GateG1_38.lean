@@ -1,5 +1,9 @@
-import Draft.Parts.Kernel.RowSplit
-import Draft.Parts.Tables.GateG1_37
+module
+
+public import Draft.Parts.Kernel.RowSplit
+public import Draft.Parts.Tables.GateG1_37
+
+@[expose] public section
 
 /-!
 # Gate tables of the single clusters, part 38

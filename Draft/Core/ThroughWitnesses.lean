@@ -1,13 +1,17 @@
-import Draft.Core.ThroughMaskIndex
-import Draft.Core.ThroughWitness0
-import Draft.Core.ThroughWitness1
-import Draft.Core.ThroughWitness2
-import Draft.Core.ThroughWitness3
-import Draft.Core.ThroughWitness4
-import Draft.Core.ThroughWitness5
-import Draft.Core.ThroughWitness6
-import Draft.Core.ThroughWitness7
-import Draft.Core.ThroughWitness8
+module
+
+public import Draft.Core.ThroughMaskIndex
+public import Draft.Core.ThroughWitness0
+public import Draft.Core.ThroughWitness1
+public import Draft.Core.ThroughWitness2
+public import Draft.Core.ThroughWitness3
+public import Draft.Core.ThroughWitness4
+public import Draft.Core.ThroughWitness5
+public import Draft.Core.ThroughWitness6
+public import Draft.Core.ThroughWitness7
+public import Draft.Core.ThroughWitness8
+
+@[expose] public section
 
 namespace Seven.Through.Frame
 

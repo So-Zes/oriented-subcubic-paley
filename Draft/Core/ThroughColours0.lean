@@ -1,5 +1,9 @@
-import Draft.Core.ThroughPalette
-import Draft.Core.LimbTable
+module
+
+public import Draft.Core.ThroughPalette
+public import Draft.Core.LimbTable
+
+@[expose] public section
 
 /-! Boundary certificates for sixteen through-pentagon orientations. -/
 

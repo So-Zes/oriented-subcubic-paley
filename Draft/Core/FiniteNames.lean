@@ -1,6 +1,10 @@
-import Draft.Core.FiniteFourPole
-import Draft.Core.SmallTemplate
-import Draft.Core.BetaChart
+module
+
+public import Draft.Core.FiniteFourPole
+public import Draft.Core.SmallTemplate
+public import Draft.Core.BetaChart
+
+@[expose] public section
 
 /-!
 # Transporting a cubic completion to its ten-site template

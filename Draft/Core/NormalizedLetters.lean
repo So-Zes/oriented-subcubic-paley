@@ -1,6 +1,10 @@
-import Draft.Core.ChoicePalettes
-import Draft.Core.OneOpenMasks
-import Draft.Core.WordNormalization
+module
+
+public import Draft.Core.ChoicePalettes
+public import Draft.Core.OneOpenMasks
+public import Draft.Core.WordNormalization
+
+@[expose] public section
 
 /-! # Reading actual marked and fixed contacts after a change of colours
 

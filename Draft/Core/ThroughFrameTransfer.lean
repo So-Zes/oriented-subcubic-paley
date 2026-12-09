@@ -1,6 +1,10 @@
-import Draft.Core.ThroughFrameCheck
-import Draft.Core.FreshFiniteNames
-import Draft.Core.InducedTemplate
+module
+
+public import Draft.Core.ThroughFrameCheck
+public import Draft.Core.FreshFiniteNames
+public import Draft.Core.InducedTemplate
+
+@[expose] public section
 
 /-!
 # Transport of a matched deletion frame to the original graph

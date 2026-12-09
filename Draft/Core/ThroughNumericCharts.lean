@@ -1,4 +1,8 @@
-import Draft.Core.ThroughPatternNumeric
+module
+
+public import Draft.Core.ThroughPatternNumeric
+
+@[expose] public section
 
 /-! Columns for the two physical numbers of exposed ends. -/
 

@@ -1,5 +1,9 @@
-import Draft.Parts.Obst.NeckAvoid
-import Draft.Lemmas.L16_PaleySpokes
+module
+
+public import Draft.Parts.Obst.NeckAvoid
+public import Draft.Lemmas.L16_PaleySpokes
+
+@[expose] public section
 
 /-!
 # Contracting one side of a three-arc cut

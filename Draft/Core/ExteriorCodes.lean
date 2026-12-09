@@ -1,4 +1,8 @@
-import Draft.Core.PaletteCodes
+module
+
+public import Draft.Core.PaletteCodes
+
+@[expose] public section
 
 /-!
 # Certificate data for a directed drawing on ten names

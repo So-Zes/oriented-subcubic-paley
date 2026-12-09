@@ -1,12 +1,16 @@
-import Draft.Core.GateRowsData.ScalarOrbit3x1066oneRanges0
-import Draft.Core.GateRowsData.ScalarOrbit3x1066oneRanges1
-import Draft.Core.GateRowsData.ScalarOrbit3x1066oneRanges2
-import Draft.Core.GateRowsData.ScalarOrbit3x1066quadRanges0
-import Draft.Core.GateRowsData.ScalarOrbit3x1066quadRanges1
-import Draft.Core.GateRowsData.ScalarOrbit3x1066quadRanges2
-import Draft.Core.GateRowsData.ScalarOrbit3x1066twoRanges0
-import Draft.Core.GateRowsData.ScalarOrbit3x1066twoRanges1
-import Draft.Core.GateRowsData.ScalarOrbit3x1066twoRanges2
+module
+
+public import Draft.Core.GateRowsData.ScalarOrbit3x1066oneRanges0
+public import Draft.Core.GateRowsData.ScalarOrbit3x1066oneRanges1
+public import Draft.Core.GateRowsData.ScalarOrbit3x1066oneRanges2
+public import Draft.Core.GateRowsData.ScalarOrbit3x1066quadRanges0
+public import Draft.Core.GateRowsData.ScalarOrbit3x1066quadRanges1
+public import Draft.Core.GateRowsData.ScalarOrbit3x1066quadRanges2
+public import Draft.Core.GateRowsData.ScalarOrbit3x1066twoRanges0
+public import Draft.Core.GateRowsData.ScalarOrbit3x1066twoRanges1
+public import Draft.Core.GateRowsData.ScalarOrbit3x1066twoRanges2
+
+@[expose] public section
 
 /-! # Reading every original scalar exception on the physical mode -/
 

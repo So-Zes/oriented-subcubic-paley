@@ -1,4 +1,8 @@
-import Draft.Core.PentLimbKernel
+module
+
+public import Draft.Core.PentLimbKernel
+
+@[expose] public section
 
 /-! The boundary words and orientation choices for the five-port theta. -/
 

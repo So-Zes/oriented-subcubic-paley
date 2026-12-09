@@ -1,6 +1,10 @@
-import Draft.Core.SevenBits
-import Draft.Core.ThroughColourMasks
-import Draft.Core.ThroughArm
+module
+
+public import Draft.Core.SevenBits
+public import Draft.Core.ThroughColourMasks
+public import Draft.Core.ThroughArm
+
+@[expose] public section
 
 /-!
 # Reading the seven signs and gluing the two pentagon charts

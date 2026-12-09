@@ -1,4 +1,8 @@
-import Draft.Core.ExteriorCodes
+module
+
+public import Draft.Core.ExteriorCodes
+
+@[expose] public section
 
 /-!
 # Four-port colourings on bounded exteriors

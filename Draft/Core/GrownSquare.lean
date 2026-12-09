@@ -1,5 +1,9 @@
-import Draft.Core.LinkedPorts
-import Draft.Core.SquareChart
+module
+
+public import Draft.Core.LinkedPorts
+public import Draft.Core.SquareChart
+
+@[expose] public section
 
 /-!
 # A square enlarged across a reversed request

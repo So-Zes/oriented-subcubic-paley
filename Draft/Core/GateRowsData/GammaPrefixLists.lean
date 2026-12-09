@@ -1,4 +1,8 @@
-import Draft.Core.GateBits
+module
+
+public import Draft.Core.GateBits
+
+@[expose] public section
 
 /-! # Least scalar prefix numbers in the two-tip elementary gate -/
 

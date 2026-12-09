@@ -1,5 +1,9 @@
-import Draft.Core.ClosedComponent
-import Draft.Core.SmoothFamily
+module
+
+public import Draft.Core.ClosedComponent
+public import Draft.Core.SmoothFamily
+
+@[expose] public section
 
 /-!
 # Smoothing the four exterior arms of a tree of order two

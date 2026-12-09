@@ -1,7 +1,11 @@
-import Draft.Core.PhysicalWordDerivation
-import Draft.Core.ResolvedPairRows
-import Draft.Core.TruncatedFront
-import Draft.Core.LongTree
+module
+
+public import Draft.Core.PhysicalWordDerivation
+public import Draft.Core.ResolvedPairRows
+public import Draft.Core.TruncatedFront
+public import Draft.Core.LongTree
+
+@[expose] public section
 
 /-! # The physical extension words of a selected blocking tree -/
 

@@ -1,6 +1,10 @@
-import Draft.Core.MoveContacts
-import Draft.Core.PinFormula
-import Draft.Core.TreePins
+module
+
+public import Draft.Core.MoveContacts
+public import Draft.Core.PinFormula
+public import Draft.Core.TreePins
+
+@[expose] public section
 
 /-!
 # Reading the physical mode of every move from the selected pins

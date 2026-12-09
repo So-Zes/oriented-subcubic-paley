@@ -1,7 +1,11 @@
-import Draft.Core.OrdinaryWordSegment
-import Draft.Core.OneOpenLetters
-import Draft.Core.NormalizedLetters
-import Draft.Core.SelectedWordSigns
+module
+
+public import Draft.Core.OrdinaryWordSegment
+public import Draft.Core.OneOpenLetters
+public import Draft.Core.NormalizedLetters
+public import Draft.Core.SelectedWordSigns
+
+@[expose] public section
 
 /-! # A legal numeric M/P word for each ordinary physical path segment
 

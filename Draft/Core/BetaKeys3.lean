@@ -1,5 +1,9 @@
-import Draft.Core.BetaTipClasses
-import Draft.Core.SquareMaskPhysical
+module
+
+public import Draft.Core.BetaTipClasses
+public import Draft.Core.SquareMaskPhysical
+
+@[expose] public section
 
 set_option Elab.async false
 

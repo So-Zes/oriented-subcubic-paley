@@ -1,6 +1,10 @@
-import Draft.Core.GateModels
-import Draft.Core.ShapeNames
-import Draft.Core.BicliqueTable
+module
+
+public import Draft.Core.GateModels
+public import Draft.Core.ShapeNames
+public import Draft.Core.BicliqueTable
+
+@[expose] public section
 
 /-! # Directed models for an elementary obstruction cluster -/
 

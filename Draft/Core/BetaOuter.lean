@@ -1,5 +1,9 @@
-import Draft.Core.BetaMasks
-import Draft.Core.BetaOuterData
+module
+
+public import Draft.Core.BetaMasks
+public import Draft.Core.BetaOuterData
+
+@[expose] public section
 
 /-! Recovering the external beta relation from the checked physical path masks. -/
 

@@ -1,6 +1,10 @@
-import Draft.Core.GateRowsData.Suffix111111
-import Draft.Core.GateRowsData.cubeModes
-import Draft.Core.GateBlockSpan
+module
+
+public import Draft.Core.GateRowsData.Suffix111111
+public import Draft.Core.GateRowsData.cubeModes
+public import Draft.Core.GateBlockSpan
+
+@[expose] public section
 
 /-! # Checked boundary blocks for the cube elementary gate -/
 

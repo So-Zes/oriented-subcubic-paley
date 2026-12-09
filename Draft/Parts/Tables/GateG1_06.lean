@@ -1,6 +1,10 @@
-import Draft.Parts.Kernel.RowSplit
-import Draft.Parts.Tables.GateG1_04
-import Draft.Parts.Tables.GateG1_05
+module
+
+public import Draft.Parts.Kernel.RowSplit
+public import Draft.Parts.Tables.GateG1_04
+public import Draft.Parts.Tables.GateG1_05
+
+@[expose] public section
 
 /-!
 # Gate tables of the single clusters, part 6

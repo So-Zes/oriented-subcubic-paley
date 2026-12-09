@@ -1,6 +1,10 @@
-import Draft.Core.NoOpenPatch
-import Draft.Core.TreePins
-import Draft.Core.GateCases
+module
+
+public import Draft.Core.NoOpenPatch
+public import Draft.Core.TreePins
+public import Draft.Core.GateCases
+
+@[expose] public section
 
 /-!
 # The graph interface of Proposition 12.1

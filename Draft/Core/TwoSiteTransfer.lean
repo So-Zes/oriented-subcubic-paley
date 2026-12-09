@@ -1,4 +1,8 @@
-import Draft.Core.TwoSiteCheck
+module
+
+public import Draft.Core.TwoSiteCheck
+
+@[expose] public section
 
 /-!
 # Transporting a four-mark subdivision with two attachment sites

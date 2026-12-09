@@ -1,7 +1,11 @@
-import Draft.Core.GateComputedColumn
-import Draft.Core.GateRankedSpan
-import Draft.Core.GateRowsData.GammaIrreducible5Modes
-import Draft.Core.GateRowsData.GammaPrefixLists
+module
+
+public import Draft.Core.GateComputedColumn
+public import Draft.Core.GateRankedSpan
+public import Draft.Core.GateRowsData.GammaIrreducible5Modes
+public import Draft.Core.GateRowsData.GammaPrefixLists
+
+@[expose] public section
 
 /-! # Scalar-representative centre-word blocks -/
 

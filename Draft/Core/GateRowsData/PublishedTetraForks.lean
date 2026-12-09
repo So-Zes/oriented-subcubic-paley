@@ -1,8 +1,12 @@
-import Draft.Core.GateMirrorBank
-import Draft.Core.GatePackedModel
-import Draft.Core.GateSparsePlan
-import Draft.Core.GateSuppressedTable
-import Draft.Parts.Tables.GateG1_00
+module
+
+public import Draft.Core.GateMirrorBank
+public import Draft.Core.GatePackedModel
+public import Draft.Core.GateSparsePlan
+public import Draft.Core.GateSuppressedTable
+public import Draft.Parts.Tables.GateG1_00
+
+@[expose] public section
 
 /-! # A five-contact fork and two one-run forks obtained from published tetrahedra -/
 

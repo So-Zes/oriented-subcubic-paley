@@ -1,7 +1,11 @@
-import Draft.Core.BoundedCuts0
-import Draft.Core.BoundedCuts1
-import Draft.Core.BoundedCuts2
-import Draft.Core.BoundedCuts3
+module
+
+public import Draft.Core.BoundedCuts0
+public import Draft.Core.BoundedCuts1
+public import Draft.Core.BoundedCuts2
+public import Draft.Core.BoundedCuts3
+
+@[expose] public section
 
 /-! Every retained cubic model passes the eligible centre and disjoint-arc cuts. -/
 

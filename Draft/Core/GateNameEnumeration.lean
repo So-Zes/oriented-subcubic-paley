@@ -1,5 +1,9 @@
-import Draft.Core.GateRequestBits
-import Draft.Core.GateRepresentatives
+module
+
+public import Draft.Core.GateRequestBits
+public import Draft.Core.GateRepresentatives
+
+@[expose] public section
 
 /-!
 # Completeness of the finite search through exterior name classes

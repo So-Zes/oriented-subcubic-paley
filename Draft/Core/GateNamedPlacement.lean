@@ -1,5 +1,9 @@
-import Draft.Core.GateNamedQueries
-import Draft.Core.GateLabelGeometry
+module
+
+public import Draft.Core.GateNamedQueries
+public import Draft.Core.GateLabelGeometry
+
+@[expose] public section
 
 /-!
 # Placing matching requests from a numbered equality pattern

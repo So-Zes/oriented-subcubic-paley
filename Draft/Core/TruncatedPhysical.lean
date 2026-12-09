@@ -1,6 +1,10 @@
-import Draft.Core.OneOpenPath
-import Draft.Core.PhysicalPrefix
-import Draft.Core.TruncatedSuffix
+module
+
+public import Draft.Core.OneOpenPath
+public import Draft.Core.PhysicalPrefix
+public import Draft.Core.TruncatedSuffix
+
+@[expose] public section
 
 /-! # Joining a six-colour prefix to the fixed end of the distinguished run -/
 

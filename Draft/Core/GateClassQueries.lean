@@ -1,5 +1,9 @@
-import Draft.Core.GateSinglePlan
-import Draft.Core.GateNameEnumeration
+module
+
+public import Draft.Core.GateSinglePlan
+public import Draft.Core.GateNameEnumeration
+
+@[expose] public section
 
 /-! # Signed gate requests chosen by the first occurrences of the physical names -/
 

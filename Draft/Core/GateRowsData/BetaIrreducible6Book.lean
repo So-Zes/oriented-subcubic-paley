@@ -1,2 +1,6 @@
-import Draft.Core.GateRowsData.BetaIrreducible6Part0
-import Draft.Core.GateRowsData.BetaIrreducible6Part1
+module
+
+public import Draft.Core.GateRowsData.BetaIrreducible6Part0
+public import Draft.Core.GateRowsData.BetaIrreducible6Part1
+
+@[expose] public section

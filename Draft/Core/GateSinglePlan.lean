@@ -1,4 +1,8 @@
-import Draft.Core.GateSingleRequests
+module
+
+public import Draft.Core.GateSingleRequests
+
+@[expose] public section
 
 /-! # Interpreting a table of single directed or inequality requests -/
 

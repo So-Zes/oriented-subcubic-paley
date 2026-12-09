@@ -1,4 +1,8 @@
-import Draft.Core.GateBoxes
+module
+
+public import Draft.Core.GateBoxes
+
+@[expose] public section
 
 /-!
 # A direct beta tip is the intermediate vertex of one reversed mark

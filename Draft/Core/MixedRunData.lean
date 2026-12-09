@@ -1,4 +1,8 @@
-import Draft.Parts.Arcs.Labels
+module
+
+public import Draft.Parts.Arcs.Labels
+
+@[expose] public section
 
 /-!
 # Colouring witnesses for the mixed-leaf patch

@@ -1,6 +1,10 @@
-import Draft.Core.RunMixed
-import Draft.Core.RunPentagon
-import Draft.Core.TreeReversal
+module
+
+public import Draft.Core.RunMixed
+public import Draft.Core.RunPentagon
+public import Draft.Core.TreeReversal
+
+@[expose] public section
 
 /-!
 # No good-oriented run

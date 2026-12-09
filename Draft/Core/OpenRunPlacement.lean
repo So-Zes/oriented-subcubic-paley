@@ -1,5 +1,9 @@
-import Draft.Core.WordPinSites
-import Draft.Core.OpenMoveVariables
+module
+
+public import Draft.Core.WordPinSites
+public import Draft.Core.OpenMoveVariables
+
+@[expose] public section
 
 /-! # The distinguished and spanning runs stay open
 

@@ -1,4 +1,8 @@
-import Draft.Core.CapGateMoves
+module
+
+public import Draft.Core.CapGateMoves
+
+@[expose] public section
 
 /-! # Six actual labelled replacements form a tight row of the end table
 

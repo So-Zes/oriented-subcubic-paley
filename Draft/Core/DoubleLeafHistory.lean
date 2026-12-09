@@ -1,4 +1,8 @@
-import Draft.Core.CloseRetainedRun
+module
+
+public import Draft.Core.CloseRetainedRun
+
+@[expose] public section
 
 /-! # Six physical colours after closing both runs at their ordered inner sites -/
 

@@ -1,5 +1,9 @@
-import Draft.Core.WordTables.B1Profiles
-import Draft.Core.TwoOpenBank
+module
+
+public import Draft.Core.WordTables.B1Profiles
+public import Draft.Core.TwoOpenBank
+
+@[expose] public section
 
 /-! Balanced lookup of the 37 disjoint packets of 128 paired path states. -/
 

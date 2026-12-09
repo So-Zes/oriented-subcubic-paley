@@ -1,7 +1,11 @@
-import Draft.Core.OneEarlierRun
-import Draft.Core.SharedEarlierRun
-import Draft.Core.DoubleEarlierRun
-import Draft.Core.LongWordRows
+module
+
+public import Draft.Core.OneEarlierRun
+public import Draft.Core.SharedEarlierRun
+public import Draft.Core.DoubleEarlierRun
+public import Draft.Core.LongWordRows
+
+@[expose] public section
 
 /-! # All physical truncation words, including both earlier-run histories -/
 

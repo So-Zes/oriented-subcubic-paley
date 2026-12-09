@@ -1,7 +1,11 @@
-import Draft.Lemmas.L20a_RestrictSparse
-import Draft.Lemmas.L20b_CutIncidence
-import Draft.Lemmas.L23_SparsePaley
-import Draft.Lemmas.L24_RelationArcs
+module
+
+public import Draft.Lemmas.L20a_RestrictSparse
+public import Draft.Lemmas.L20b_CutIncidence
+public import Draft.Lemmas.L23_SparsePaley
+public import Draft.Lemmas.L24_RelationArcs
+
+@[expose] public section
 
 namespace Seven
 

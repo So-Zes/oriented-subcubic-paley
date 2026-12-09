@@ -1,4 +1,8 @@
-import Draft.Core.Transversal
+module
+
+public import Draft.Core.Transversal
+
+@[expose] public section
 
 /-!
 # Selecting pins from clusters

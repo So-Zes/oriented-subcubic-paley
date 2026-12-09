@@ -1,4 +1,8 @@
-import Draft.Lemmas.L20b_CutIncidence
+module
+
+public import Draft.Lemmas.L20b_CutIncidence
+
+@[expose] public section
 
 namespace Seven
 

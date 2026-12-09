@@ -1,38 +1,42 @@
-import Draft.Core.OverlapBank5
-import Draft.Core.OverlapBank6
-import Draft.Core.PentLimbTable
-import Draft.Core.OverlapRows0
-import Draft.Core.OverlapRows1
-import Draft.Core.OverlapRows2
-import Draft.Core.OverlapRows3
-import Draft.Core.OverlapRows4
-import Draft.Core.OverlapRows5
-import Draft.Core.OverlapRows6
-import Draft.Core.OverlapRows7
-import Draft.Core.OverlapRows8
-import Draft.Core.OverlapRows9
-import Draft.Core.OverlapRows10
-import Draft.Core.OverlapRows11
-import Draft.Core.OverlapRows12
-import Draft.Core.OverlapRows13
-import Draft.Core.OverlapRows14
-import Draft.Core.OverlapRows15
-import Draft.Core.OverlapRows16
-import Draft.Core.OverlapRows17
-import Draft.Core.OverlapRows18
-import Draft.Core.OverlapRows19
-import Draft.Core.OverlapRows20
-import Draft.Core.OverlapRows21
-import Draft.Core.OverlapRows22
-import Draft.Core.OverlapRows23
-import Draft.Core.OverlapRows24
-import Draft.Core.OverlapRows25
-import Draft.Core.OverlapRows26
-import Draft.Core.OverlapRows27
-import Draft.Core.OverlapRows28
-import Draft.Core.OverlapRows29
-import Draft.Core.OverlapRows30
-import Draft.Core.OverlapRows31
+module
+
+public import Draft.Core.OverlapBank5
+public import Draft.Core.OverlapBank6
+public import Draft.Core.PentLimbTable
+public import Draft.Core.OverlapRows0
+public import Draft.Core.OverlapRows1
+public import Draft.Core.OverlapRows2
+public import Draft.Core.OverlapRows3
+public import Draft.Core.OverlapRows4
+public import Draft.Core.OverlapRows5
+public import Draft.Core.OverlapRows6
+public import Draft.Core.OverlapRows7
+public import Draft.Core.OverlapRows8
+public import Draft.Core.OverlapRows9
+public import Draft.Core.OverlapRows10
+public import Draft.Core.OverlapRows11
+public import Draft.Core.OverlapRows12
+public import Draft.Core.OverlapRows13
+public import Draft.Core.OverlapRows14
+public import Draft.Core.OverlapRows15
+public import Draft.Core.OverlapRows16
+public import Draft.Core.OverlapRows17
+public import Draft.Core.OverlapRows18
+public import Draft.Core.OverlapRows19
+public import Draft.Core.OverlapRows20
+public import Draft.Core.OverlapRows21
+public import Draft.Core.OverlapRows22
+public import Draft.Core.OverlapRows23
+public import Draft.Core.OverlapRows24
+public import Draft.Core.OverlapRows25
+public import Draft.Core.OverlapRows26
+public import Draft.Core.OverlapRows27
+public import Draft.Core.OverlapRows28
+public import Draft.Core.OverlapRows29
+public import Draft.Core.OverlapRows30
+public import Draft.Core.OverlapRows31
+
+@[expose] public section
 
 /-! The physical strategy covers every sign pair in each boundary layout. -/
 

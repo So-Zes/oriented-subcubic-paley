@@ -1,4 +1,8 @@
-import Draft.Lemmas.L01_Tournament
+module
+
+public import Draft.Lemmas.L01_Tournament
+
+@[expose] public section
 
 namespace Seven
 

@@ -1,7 +1,11 @@
-import Draft.Core.DoubleStarDiagram
-import Draft.Core.ThroughOrdinary
-import Draft.Core.DoubleQuery
-import Draft.Core.PatchBoundary
+module
+
+public import Draft.Core.DoubleStarDiagram
+public import Draft.Core.ThroughOrdinary
+public import Draft.Core.DoubleQuery
+public import Draft.Core.PatchBoundary
+
+@[expose] public section
 
 /-!
 # The two exceptional surgeries on a through pentagon

@@ -1,4 +1,8 @@
-import Draft.Core.FourPoleExterior
+module
+
+public import Draft.Core.FourPoleExterior
+
+@[expose] public section
 
 /-!
 # Replacing a four-pole by a cubic two-vertex tree

@@ -1,4 +1,8 @@
-import Draft.Core.OverlapLayout
+module
+
+public import Draft.Core.OverlapLayout
+
+@[expose] public section
 
 /-! Closed masks for the 36 ordered pairs of ports. -/
 

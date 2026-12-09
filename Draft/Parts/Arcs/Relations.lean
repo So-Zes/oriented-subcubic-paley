@@ -1,4 +1,8 @@
-import Draft.Parts.Arcs.Sparse
+module
+
+public import Draft.Parts.Arcs.Sparse
+
+@[expose] public section
 
 /-!
 # Relations on `Fin n` and arc sets

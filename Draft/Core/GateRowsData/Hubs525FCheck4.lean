@@ -1,4 +1,8 @@
-import Draft.Core.GateRowsData.Hubs525FCoefficients
+module
+
+public import Draft.Core.GateRowsData.Hubs525FCoefficients
+
+@[expose] public section
 
 /-! # Compare each stored hub entry with its three coefficient arrays -/
 

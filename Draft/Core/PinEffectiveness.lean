@@ -1,4 +1,8 @@
-import Draft.Core.HitClusters
+module
+
+public import Draft.Core.HitClusters
+
+@[expose] public section
 
 /-!
 # Effective arcs of a cluster

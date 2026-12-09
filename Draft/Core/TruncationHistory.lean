@@ -1,7 +1,11 @@
-import Draft.Core.TruncatedPhysical
-import Draft.Core.LeafRunGroups
-import Draft.Core.RecolouredGap
-import Draft.Core.WordLinkCover
+module
+
+public import Draft.Core.TruncatedPhysical
+public import Draft.Core.LeafRunGroups
+public import Draft.Core.RecolouredGap
+public import Draft.Core.WordLinkCover
+
+@[expose] public section
 
 /-! # Feeding all the completed early runs into the fixed truncation suffix -/
 

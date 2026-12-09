@@ -1,8 +1,12 @@
-import Draft.Core.GateRowsData.Suffix021111
-import Draft.Core.GateRowsData.Suffix02112
-import Draft.Core.GateRowsData.Suffix02121
-import Draft.Core.GateRowsData.prism0Modes
-import Draft.Core.GateBlockSpan
+module
+
+public import Draft.Core.GateRowsData.Suffix021111
+public import Draft.Core.GateRowsData.Suffix02112
+public import Draft.Core.GateRowsData.Suffix02121
+public import Draft.Core.GateRowsData.prism0Modes
+public import Draft.Core.GateBlockSpan
+
+@[expose] public section
 
 /-! # Checked boundary blocks for the prism0 elementary gate -/
 

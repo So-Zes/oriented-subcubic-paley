@@ -1,4 +1,8 @@
-import Draft.Core.OneOpenForkBits
+module
+
+public import Draft.Core.OneOpenForkBits
+
+@[expose] public section
 
 /-! Fork closure for block 3 of the one-open state family. -/
 

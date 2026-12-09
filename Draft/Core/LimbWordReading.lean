@@ -1,5 +1,9 @@
-import Draft.Core.LimbWordCheck
-import Draft.Core.PentLimbReading
+module
+
+public import Draft.Core.LimbWordCheck
+public import Draft.Core.PentLimbReading
+
+@[expose] public section
 
 /-! # Reading the dense and scattered two-site certificates in a physical limb -/
 

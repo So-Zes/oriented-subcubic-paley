@@ -1,6 +1,10 @@
-import Draft.Core.OneOpenFamily
-import Draft.Core.OneOpenForks
-import Draft.Core.OpenRotation
+module
+
+public import Draft.Core.OneOpenFamily
+public import Draft.Core.OneOpenForks
+public import Draft.Core.OpenRotation
+
+@[expose] public section
 
 /-! # The verified 791 representatives supply every one-arm word rule -/
 

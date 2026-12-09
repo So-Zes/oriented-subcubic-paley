@@ -1,5 +1,9 @@
-import Draft.Parts.Obst.Cls
-import Draft.Parts.Obst.Reduce
+module
+
+public import Draft.Parts.Obst.Cls
+public import Draft.Parts.Obst.Reduce
+
+@[expose] public section
 
 /-!
 # The step with vertices of degree two: the sporadic case

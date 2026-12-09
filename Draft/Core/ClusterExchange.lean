@@ -1,4 +1,8 @@
-import Draft.Core.ClusterCrossing
+module
+
+public import Draft.Core.ClusterCrossing
+
+@[expose] public section
 
 /-!
 # Distinct obstructions on one support exchange a single arc

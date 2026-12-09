@@ -1,8 +1,12 @@
-import Draft.Parts.Obst.SumSide
-import Draft.Parts.Obst.Reduce
-import Draft.Parts.Obst.MixedNeck
-import Draft.Parts.Obst.ChainCubic
-import Draft.Parts.Tables.Base
+module
+
+public import Draft.Parts.Obst.SumSide
+public import Draft.Parts.Obst.Reduce
+public import Draft.Parts.Obst.MixedNeck
+public import Draft.Parts.Obst.ChainCubic
+public import Draft.Parts.Tables.Base
+
+@[expose] public section
 
 /-!
 # The cubic step

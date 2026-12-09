@@ -1,4 +1,8 @@
-import Draft.Core.DoubleBudget
+module
+
+public import Draft.Core.DoubleBudget
+
+@[expose] public section
 
 /-!
 # Deficits of the four-pole with two inequality paths

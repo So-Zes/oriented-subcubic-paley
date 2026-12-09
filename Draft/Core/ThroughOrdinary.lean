@@ -1,6 +1,10 @@
-import Draft.Core.ThroughObstructions
-import Draft.Core.NamedQueries
-import Draft.Core.EndFacts
+module
+
+public import Draft.Core.ThroughObstructions
+public import Draft.Core.NamedQueries
+public import Draft.Core.EndFacts
+
+@[expose] public section
 
 /-!
 # Realizing the ordinary through-pentagon requests

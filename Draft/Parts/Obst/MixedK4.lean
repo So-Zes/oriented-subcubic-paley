@@ -1,4 +1,8 @@
-import Draft.Parts.Obst.MixedSpor
+module
+
+public import Draft.Parts.Obst.MixedSpor
+
+@[expose] public section
 
 /-!
 # The step with vertices of degree two: a chain without β end

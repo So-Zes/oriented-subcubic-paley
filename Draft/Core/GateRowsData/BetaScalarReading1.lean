@@ -1,18 +1,22 @@
-import Draft.Core.GateRowsData.BetaScalarReceipts19
-import Draft.Core.GateRowsData.BetaScalarReceipts20
-import Draft.Core.GateRowsData.BetaScalarReceipts21
-import Draft.Core.GateRowsData.BetaScalarReceipts22
-import Draft.Core.GateRowsData.BetaScalarReceipts23
-import Draft.Core.GateRowsData.BetaScalarReceipts24
-import Draft.Core.GateRowsData.BetaScalarReceipts25
-import Draft.Core.GateRowsData.BetaScalarReceipts26
-import Draft.Core.GateRowsData.BetaScalarReceipts27
-import Draft.Core.GateRowsData.BetaScalarReceipts28
-import Draft.Core.GateRowsData.BetaScalarReceipts29
-import Draft.Core.GateRowsData.BetaScalarReceipts30
-import Draft.Core.GateRowsData.BetaScalarReceipts31
-import Draft.Core.GateRowsData.BetaScalarReceipts32
-import Draft.Core.GateScalarReading
+module
+
+public import Draft.Core.GateRowsData.BetaScalarReceipts19
+public import Draft.Core.GateRowsData.BetaScalarReceipts20
+public import Draft.Core.GateRowsData.BetaScalarReceipts21
+public import Draft.Core.GateRowsData.BetaScalarReceipts22
+public import Draft.Core.GateRowsData.BetaScalarReceipts23
+public import Draft.Core.GateRowsData.BetaScalarReceipts24
+public import Draft.Core.GateRowsData.BetaScalarReceipts25
+public import Draft.Core.GateRowsData.BetaScalarReceipts26
+public import Draft.Core.GateRowsData.BetaScalarReceipts27
+public import Draft.Core.GateRowsData.BetaScalarReceipts28
+public import Draft.Core.GateRowsData.BetaScalarReceipts29
+public import Draft.Core.GateRowsData.BetaScalarReceipts30
+public import Draft.Core.GateRowsData.BetaScalarReceipts31
+public import Draft.Core.GateRowsData.BetaScalarReceipts32
+public import Draft.Core.GateScalarReading
+
+@[expose] public section
 
 /-! # Reading the checked beta placements on a numbered stencil -/
 

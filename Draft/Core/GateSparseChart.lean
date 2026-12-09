@@ -1,5 +1,9 @@
-import Draft.Core.GateSparsePlan
-import Draft.Core.GatePointBits
+module
+
+public import Draft.Core.GateSparsePlan
+public import Draft.Core.GatePointBits
+
+@[expose] public section
 
 /-! # Relating the small arithmetic point chart to physical indexed requests -/
 

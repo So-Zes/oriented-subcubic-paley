@@ -1,6 +1,10 @@
-import Draft.Core.ClosedWord
-import Draft.Core.WordArm
-import Draft.Core.PinPullback
+module
+
+public import Draft.Core.ClosedWord
+public import Draft.Core.WordArm
+public import Draft.Core.PinPullback
+
+@[expose] public section
 
 /-!
 # Reading a reduced path as a word

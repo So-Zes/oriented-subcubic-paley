@@ -1,5 +1,9 @@
-import Draft.Core.GatePieces
-import Draft.Core.Requests
+module
+
+public import Draft.Core.GatePieces
+public import Draft.Core.Requests
+
+@[expose] public section
 
 /-!
 # Applying a gate table to a graph patch

@@ -1,8 +1,12 @@
-import Draft.Lemmas.L17_PaleySplice
-import Draft.Lemmas.L20k_FindPatch
-import Draft.Lemmas.L20m_AddArc
-import Draft.Lemmas.L20o_PatchPairs
-import Draft.Lemmas.L20p_TwoCentres
+module
+
+public import Draft.Lemmas.L17_PaleySplice
+public import Draft.Lemmas.L20k_FindPatch
+public import Draft.Lemmas.L20m_AddArc
+public import Draft.Lemmas.L20o_PatchPairs
+public import Draft.Lemmas.L20p_TwoCentres
+
+@[expose] public section
 
 namespace Seven
 

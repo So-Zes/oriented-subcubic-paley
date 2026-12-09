@@ -1,4 +1,8 @@
-import Draft.Core.LimbWordCheck
+module
+
+public import Draft.Core.LimbWordCheck
+
+@[expose] public section
 
 /-! Dense and spaced two-colour lists for two orientations of the limb. -/
 

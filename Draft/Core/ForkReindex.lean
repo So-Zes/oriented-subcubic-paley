@@ -1,6 +1,10 @@
-import Draft.Core.ForkLocalPositions
-import Draft.Core.ReverseLegOrder
-import Draft.Core.BackwardPhysicalWord
+module
+
+public import Draft.Core.ForkLocalPositions
+public import Draft.Core.ReverseLegOrder
+public import Draft.Core.BackwardPhysicalWord
+
+@[expose] public section
 
 /-! # The same moves, branch phase and word segment read from the other leaf -/
 

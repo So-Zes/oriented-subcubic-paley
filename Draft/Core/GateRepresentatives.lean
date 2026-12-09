@@ -1,4 +1,8 @@
-import Draft.Core.GateRequestIndex
+module
+
+public import Draft.Core.GateRequestIndex
+
+@[expose] public section
 
 /-!
 # Naming coincident boundary slots by their first occurrences

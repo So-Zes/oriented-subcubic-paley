@@ -1,5 +1,9 @@
-import Draft.Core.HexTrackRequest
-import Draft.Core.HexOrder
+module
+
+public import Draft.Core.HexTrackRequest
+public import Draft.Core.HexOrder
+
+@[expose] public section
 
 /-!
 # The main interval between two separated run sites

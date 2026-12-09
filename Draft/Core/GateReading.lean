@@ -1,6 +1,10 @@
-import Draft.Core.NumberedGate
-import Draft.Core.GatePatch
-import Draft.Parts.Arcs.Labels
+module
+
+public import Draft.Core.NumberedGate
+public import Draft.Core.GatePatch
+public import Draft.Parts.Arcs.Labels
+
+@[expose] public section
 
 /-!
 # Reading a numbered gate on possibly coincident physical ports

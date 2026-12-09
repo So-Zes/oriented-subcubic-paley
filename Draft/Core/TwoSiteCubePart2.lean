@@ -1,4 +1,8 @@
-import Draft.Core.TwoSiteCubeData
+module
+
+public import Draft.Core.TwoSiteCubeData
+
+@[expose] public section
 
 /-! A third of the reversed cube's four-mark rows. -/
 

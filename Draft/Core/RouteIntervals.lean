@@ -1,4 +1,8 @@
-import Draft.Core.RouteIndex
+module
+
+public import Draft.Core.RouteIndex
+
+@[expose] public section
 
 /-!
 # Restricting an indexed induced route to an interval

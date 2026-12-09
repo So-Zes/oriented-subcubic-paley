@@ -1,4 +1,8 @@
-import Draft.Core.TipForms
+module
+
+public import Draft.Core.TipForms
+
+@[expose] public section
 
 /-!
 # Forcing halves as chains grown from a single end piece

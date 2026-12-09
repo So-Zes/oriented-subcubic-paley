@@ -1,6 +1,10 @@
-import Draft.Core.GatePublishedFullRead
-import Draft.Core.GateG1Codes
-import Draft.Core.RefereeG1.Full5Page0
+module
+
+public import Draft.Core.GatePublishedFullRead
+public import Draft.Core.GateG1Codes
+public import Draft.Core.RefereeG1.Full5Page0
+
+@[expose] public section
 
 /-! # All published full covers for one physical gate -/
 

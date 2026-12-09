@@ -1,9 +1,13 @@
-import Draft.Core.ForkReadings
-import Draft.Core.ForkReindex
-import Draft.Core.ReverseLegPins
-import Draft.Core.ForkSingleSide
-import Draft.Core.ForkBands
-import Draft.Core.ReverseWordData
+module
+
+public import Draft.Core.ForkReadings
+public import Draft.Core.ForkReindex
+public import Draft.Core.ReverseLegPins
+public import Draft.Core.ForkSingleSide
+public import Draft.Core.ForkBands
+public import Draft.Core.ReverseWordData
+
+@[expose] public section
 
 /-! # Raw bounded witnesses on both sides of the physical branch -/
 

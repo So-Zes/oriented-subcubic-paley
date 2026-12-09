@@ -1,6 +1,10 @@
-import Draft.Core.PentLimbDenseIndex
-import Draft.Core.OverlapCodes5
-import Draft.Core.OverlapCodes6
+module
+
+public import Draft.Core.PentLimbDenseIndex
+public import Draft.Core.OverlapCodes5
+public import Draft.Core.OverlapCodes6
+
+@[expose] public section
 
 /-! The 21 hub products and the two requests on the patch boundary. -/
 

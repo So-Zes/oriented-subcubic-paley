@@ -1,6 +1,10 @@
-import Draft.Core.SharedTruncatedPhysical
-import Draft.Core.PhysicalOnePrefix
-import Draft.Core.WordLinkCover
+module
+
+public import Draft.Core.SharedTruncatedPhysical
+public import Draft.Core.PhysicalOnePrefix
+public import Draft.Core.WordLinkCover
+
+@[expose] public section
 
 /-! # A shared arm and the distinguished run with no earlier run -/
 

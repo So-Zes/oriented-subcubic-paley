@@ -1,6 +1,10 @@
-import Draft.Core.EndGateColumns
-import Draft.Core.EndGateExhaust
-import Draft.Core.EndGateProtocol
+module
+
+public import Draft.Core.EndGateColumns
+public import Draft.Core.EndGateExhaust
+public import Draft.Core.EndGateProtocol
+
+@[expose] public section
 
 /-!
 # Reading the row of an actual tight end

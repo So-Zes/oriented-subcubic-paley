@@ -1,20 +1,25 @@
-import Draft.Core.GateSparseChart
-import Draft.Core.GateRowsData.Sparsegamma0betaPlan1
-import Draft.Core.GateRowsData.Sparsegamma0betaPlan2
-import Draft.Core.GateRowsData.Sparsegamma0betaPlan3
-import Draft.Core.GateRowsData.Sparsegamma0betaPlan5
-import Draft.Core.GateChunkCover
-import Draft.Core.GateRowsData.Compact2Level0Part1
-import Draft.Core.GateRowsData.Compact2Level0Part2
-import Draft.Core.GateRowsData.Compact2Level0Part3
-import Draft.Core.GateRowsData.Compact2Level0Part4
-import Draft.Core.GateRowsData.Compact2Level0Part6
-import Draft.Core.GateRowsData.Compact2Level1Part2
-import Draft.Core.GateRowsData.Compact2Level1Part4
-import Draft.Core.GateRowsData.Compact2Level1Part5
-import Draft.Core.GateRowsData.Compact2Level1Part6
-import Draft.Core.GateRowsData.Compact2Level1Part8
-import Draft.Core.GateSinglePlan
+module
+
+public import Draft.Core.GateSparseChart
+public import Draft.Core.GateRowsData.Sparsegamma0betaPlan1
+public import Draft.Core.GateRowsData.Sparsegamma0betaPlan2
+public import Draft.Core.GateRowsData.Sparsegamma0betaPlan3
+public import Draft.Core.GateRowsData.Sparsegamma0betaPlan5
+public import Draft.Core.GateChunkCover
+public import Draft.Core.GateRowsData.Compact2Level0Part1
+public import Draft.Core.GateRowsData.Compact2Level0Part2
+public import Draft.Core.GateRowsData.Compact2Level0Part3
+public import Draft.Core.GateRowsData.Compact2Level0Part4
+public import Draft.Core.GateRowsData.Compact2Level0Part6
+public import Draft.Core.GateRowsData.Compact2Level1Part2
+public import Draft.Core.GateRowsData.Compact2Level1Part4
+public import Draft.Core.GateRowsData.Compact2Level1Part5
+public import Draft.Core.GateRowsData.Compact2Level1Part6
+public import Draft.Core.GateRowsData.Compact2Level1Part8
+public import Draft.Core.GateSinglePlan
+import all Init.Data.Array.Basic
+
+@[expose] public section
 
 /-! # Local elementary rows beyond the delivered G1 tables -/
 

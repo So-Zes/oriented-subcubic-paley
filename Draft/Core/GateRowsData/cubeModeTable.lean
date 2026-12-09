@@ -1,27 +1,31 @@
-import Draft.Core.GateRowsData.cubeModeSpans0
-import Draft.Core.GateRowsData.cubeModeSpans1
-import Draft.Core.GateRowsData.cubeModeSpans2
-import Draft.Core.GateRowsData.cubeModeSpans3
-import Draft.Core.GateRowsData.cubeModeSpans4
-import Draft.Core.GateRowsData.cubeModeSpans5
-import Draft.Core.GateRowsData.cubeModeSpans6
-import Draft.Core.GateRowsData.cubeModeSpans7
-import Draft.Core.GateRowsData.cubeModeSpans8
-import Draft.Core.GateRowsData.cubeModeSpans9
-import Draft.Core.GateRowsData.cubeModeSpans10
-import Draft.Core.GateRowsData.cubeModeSpans11
-import Draft.Core.GateRowsData.cubeModeSpans12
-import Draft.Core.GateRowsData.cubeModeSpans13
-import Draft.Core.GateRowsData.cubeModeSpans14
-import Draft.Core.GateRowsData.cubeModeSpans15
-import Draft.Core.GateRowsData.cubeModeSpans16
-import Draft.Core.GateRowsData.cubeModeSpans17
-import Draft.Core.GateRowsData.cubeModeSpans18
-import Draft.Core.GateRowsData.cubeModeSpans19
-import Draft.Core.GateRowsData.cubeModeSpans20
-import Draft.Core.GateRowsData.cubeModeSpans21
-import Draft.Core.GateRowsData.cubeModeSpans22
-import Draft.Core.GateRowsData.cubeModeSpans23
+module
+
+public import Draft.Core.GateRowsData.cubeModeSpans0
+public import Draft.Core.GateRowsData.cubeModeSpans1
+public import Draft.Core.GateRowsData.cubeModeSpans2
+public import Draft.Core.GateRowsData.cubeModeSpans3
+public import Draft.Core.GateRowsData.cubeModeSpans4
+public import Draft.Core.GateRowsData.cubeModeSpans5
+public import Draft.Core.GateRowsData.cubeModeSpans6
+public import Draft.Core.GateRowsData.cubeModeSpans7
+public import Draft.Core.GateRowsData.cubeModeSpans8
+public import Draft.Core.GateRowsData.cubeModeSpans9
+public import Draft.Core.GateRowsData.cubeModeSpans10
+public import Draft.Core.GateRowsData.cubeModeSpans11
+public import Draft.Core.GateRowsData.cubeModeSpans12
+public import Draft.Core.GateRowsData.cubeModeSpans13
+public import Draft.Core.GateRowsData.cubeModeSpans14
+public import Draft.Core.GateRowsData.cubeModeSpans15
+public import Draft.Core.GateRowsData.cubeModeSpans16
+public import Draft.Core.GateRowsData.cubeModeSpans17
+public import Draft.Core.GateRowsData.cubeModeSpans18
+public import Draft.Core.GateRowsData.cubeModeSpans19
+public import Draft.Core.GateRowsData.cubeModeSpans20
+public import Draft.Core.GateRowsData.cubeModeSpans21
+public import Draft.Core.GateRowsData.cubeModeSpans22
+public import Draft.Core.GateRowsData.cubeModeSpans23
+
+@[expose] public section
 
 /-! # All unrestricted numerical charts of one elementary obstruction -/
 

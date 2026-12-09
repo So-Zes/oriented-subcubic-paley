@@ -1,5 +1,9 @@
-import Draft.Core.BoundedMenus
-import Draft.Core.PrimaryPaletteData
+module
+
+public import Draft.Core.BoundedMenus
+public import Draft.Core.PrimaryPaletteData
+
+@[expose] public section
 
 /-! Reading the stored palette on the physical four-port order. -/
 

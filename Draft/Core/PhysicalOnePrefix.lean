@@ -1,6 +1,10 @@
-import Draft.Core.SingleOpenEnd
-import Draft.Core.PhysicalPrefix
-import Draft.Core.OneOpenTransfer
+module
+
+public import Draft.Core.SingleOpenEnd
+public import Draft.Core.PhysicalPrefix
+public import Draft.Core.OneOpenTransfer
+
+@[expose] public section
 
 /-! # An A front at the end of an ordinary interval following an open leaf -/
 

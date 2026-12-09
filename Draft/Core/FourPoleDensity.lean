@@ -1,5 +1,9 @@
-import Draft.Core.FourPoleExterior
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Core.FourPoleExterior
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # Counting the old arcs of a one-arc request

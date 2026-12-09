@@ -1,4 +1,8 @@
-import Draft.Core.GateCodeDigits
+module
+
+public import Draft.Core.GateCodeDigits
+
+@[expose] public section
 
 /-! # Multiplication by two on elementary gate colours and boundary words -/
 

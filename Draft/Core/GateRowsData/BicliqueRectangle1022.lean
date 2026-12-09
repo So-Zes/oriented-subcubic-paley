@@ -1,7 +1,11 @@
-import Draft.Core.GateMaskBlocks
-import Draft.Core.GateRowsData.Hubs004NSound
-import Draft.Core.GateRowsData.Hubs120FSound
-import Draft.Core.GateRowsData.Hubs143FSound
+module
+
+public import Draft.Core.GateMaskBlocks
+public import Draft.Core.GateRowsData.Hubs004NSound
+public import Draft.Core.GateRowsData.Hubs120FSound
+public import Draft.Core.GateRowsData.Hubs143FSound
+
+@[expose] public section
 
 /-! # Common hub triples for a signed biclique frame -/
 

@@ -1,5 +1,9 @@
-import Draft.Core.WordColours
-import Draft.Core.WordMaskData
+module
+
+public import Draft.Core.WordColours
+public import Draft.Core.WordMaskData
+
+@[expose] public section
 
 /-!
 # Four successive arcs of a clean cycle

@@ -1,4 +1,8 @@
-import Draft.Core.GateStrategies
+module
+
+public import Draft.Core.GateStrategies
+
+@[expose] public section
 
 /-!
 # A single inequality between neighbouring gate ports

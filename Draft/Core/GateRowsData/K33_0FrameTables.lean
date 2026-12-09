@@ -1,39 +1,43 @@
-import Draft.Core.GateRowsData.BicliquePlacementIndex
-import Draft.Core.GateRowsData.K33_0Labels0
-import Draft.Core.GateRowsData.K33_0Labels1
-import Draft.Core.GateRowsData.K33_0Labels2
-import Draft.Core.GateRowsData.K33_0Labels3
-import Draft.Core.GateRowsData.K33_0Labels4
-import Draft.Core.GateRowsData.K33_0Labels5
-import Draft.Core.GateRowsData.K33_0Labels6
-import Draft.Core.GateRowsData.K33_0Labels7
-import Draft.Core.GateRowsData.K33_0Labels8
-import Draft.Core.GateRowsData.K33_0Labels9
-import Draft.Core.GateRowsData.K33_0Labels10
-import Draft.Core.GateRowsData.K33_0Labels11
-import Draft.Core.GateRowsData.K33_0Labels12
-import Draft.Core.GateRowsData.K33_0Labels13
-import Draft.Core.GateRowsData.K33_0Labels14
-import Draft.Core.GateRowsData.K33_0Labels15
-import Draft.Core.GateRowsData.K33_0Labels16
-import Draft.Core.GateRowsData.K33_0Labels17
-import Draft.Core.GateRowsData.K33_0Labels18
-import Draft.Core.GateRowsData.K33_0Labels19
-import Draft.Core.GateRowsData.K33_0Labels20
-import Draft.Core.GateRowsData.K33_0Labels21
-import Draft.Core.GateRowsData.K33_0Labels22
-import Draft.Core.GateRowsData.K33_0Labels23
-import Draft.Core.GateRowsData.K33_0Labels24
-import Draft.Core.GateRowsData.K33_0Labels25
-import Draft.Core.GateRowsData.K33_0Labels26
-import Draft.Core.GateRowsData.K33_0Labels27
-import Draft.Core.GateRowsData.K33_0Labels28
-import Draft.Core.GateRowsData.K33_0Labels29
-import Draft.Core.GateRowsData.K33_0Labels30
-import Draft.Core.GateRowsData.K33_0Labels31
-import Draft.Core.GateRowsData.K33_0Labels32
-import Draft.Core.GateRowsData.K33_0Labels33
-import Draft.Core.GateRowsData.K33_0Labels34
+module
+
+public import Draft.Core.GateRowsData.BicliquePlacementIndex
+public import Draft.Core.GateRowsData.K33_0Labels0
+public import Draft.Core.GateRowsData.K33_0Labels1
+public import Draft.Core.GateRowsData.K33_0Labels2
+public import Draft.Core.GateRowsData.K33_0Labels3
+public import Draft.Core.GateRowsData.K33_0Labels4
+public import Draft.Core.GateRowsData.K33_0Labels5
+public import Draft.Core.GateRowsData.K33_0Labels6
+public import Draft.Core.GateRowsData.K33_0Labels7
+public import Draft.Core.GateRowsData.K33_0Labels8
+public import Draft.Core.GateRowsData.K33_0Labels9
+public import Draft.Core.GateRowsData.K33_0Labels10
+public import Draft.Core.GateRowsData.K33_0Labels11
+public import Draft.Core.GateRowsData.K33_0Labels12
+public import Draft.Core.GateRowsData.K33_0Labels13
+public import Draft.Core.GateRowsData.K33_0Labels14
+public import Draft.Core.GateRowsData.K33_0Labels15
+public import Draft.Core.GateRowsData.K33_0Labels16
+public import Draft.Core.GateRowsData.K33_0Labels17
+public import Draft.Core.GateRowsData.K33_0Labels18
+public import Draft.Core.GateRowsData.K33_0Labels19
+public import Draft.Core.GateRowsData.K33_0Labels20
+public import Draft.Core.GateRowsData.K33_0Labels21
+public import Draft.Core.GateRowsData.K33_0Labels22
+public import Draft.Core.GateRowsData.K33_0Labels23
+public import Draft.Core.GateRowsData.K33_0Labels24
+public import Draft.Core.GateRowsData.K33_0Labels25
+public import Draft.Core.GateRowsData.K33_0Labels26
+public import Draft.Core.GateRowsData.K33_0Labels27
+public import Draft.Core.GateRowsData.K33_0Labels28
+public import Draft.Core.GateRowsData.K33_0Labels29
+public import Draft.Core.GateRowsData.K33_0Labels30
+public import Draft.Core.GateRowsData.K33_0Labels31
+public import Draft.Core.GateRowsData.K33_0Labels32
+public import Draft.Core.GateRowsData.K33_0Labels33
+public import Draft.Core.GateRowsData.K33_0Labels34
+
+@[expose] public section
 
 /-! # All local rectangle receipts for this numbered biclique -/
 

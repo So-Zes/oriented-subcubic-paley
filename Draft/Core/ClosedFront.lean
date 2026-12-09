@@ -1,4 +1,8 @@
-import Draft.Core.OpenFront
+module
+
+public import Draft.Core.OpenFront
+
+@[expose] public section
 
 /-! # Terminal fronts of paths with ordinary marks and isolated fixed arms
 

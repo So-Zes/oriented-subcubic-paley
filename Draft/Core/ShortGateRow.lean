@@ -1,5 +1,9 @@
-import Draft.Core.GateRows
-import Draft.Core.GateRequestIndex
+module
+
+public import Draft.Core.GateRows
+public import Draft.Core.GateRequestIndex
+
+@[expose] public section
 
 /-! # One directed request between neighbours of adjacent gate vertices
 

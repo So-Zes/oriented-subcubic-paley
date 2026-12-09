@@ -1,7 +1,11 @@
-import Draft.Core.SelectedWordSigns
-import Draft.Core.MoveWords
-import Draft.Core.WordNormalization
-import Draft.Core.WordIntervals
+module
+
+public import Draft.Core.SelectedWordSigns
+public import Draft.Core.MoveWords
+public import Draft.Core.WordNormalization
+public import Draft.Core.WordIntervals
+
+@[expose] public section
 
 /-! # Half-open intervals in a normalized signed word -/
 

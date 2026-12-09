@@ -1,4 +1,8 @@
-import Draft.Core.ChainPinCounts
+module
+
+public import Draft.Core.ChainPinCounts
+
+@[expose] public section
 
 /-!
 # The joining arcs of two exposed end pieces

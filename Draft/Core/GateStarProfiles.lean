@@ -1,5 +1,9 @@
-import Draft.Core.GateStarMeeting
-import Draft.Core.GateMixedDigits
+module
+
+public import Draft.Core.GateStarMeeting
+public import Draft.Core.GateMixedDigits
+
+@[expose] public section
 
 /-! # Reading one star from the projected set of its hub labels -/
 

@@ -1,5 +1,9 @@
-import Draft.Core.GateFrameRecord
-import Draft.Core.GateBlockSpan
+module
+
+public import Draft.Core.GateFrameRecord
+public import Draft.Core.GateBlockSpan
+
+@[expose] public section
 
 /-!
 # Complete numerical spans of unrestricted elementary gates

@@ -1,5 +1,9 @@
-import Draft.Core.GateClassBank
-import Draft.Core.GateClassMasks
+module
+
+public import Draft.Core.GateClassBank
+public import Draft.Core.GateClassMasks
+
+@[expose] public section
 
 /-! # Certifying an exceptional sign by intersecting the masks of all possible port names -/
 

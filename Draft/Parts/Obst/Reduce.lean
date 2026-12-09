@@ -1,5 +1,9 @@
-import Draft.Parts.Obst.MixedC
-import Draft.Parts.Tables.OrderEight
+module
+
+public import Draft.Parts.Obst.MixedC
+public import Draft.Parts.Tables.OrderEight
+
+@[expose] public section
 
 /-!
 # Theorem S from two steps

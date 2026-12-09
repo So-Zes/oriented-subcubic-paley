@@ -1,4 +1,8 @@
-import Draft.Core.GatePrintedModels
+module
+
+public import Draft.Core.GatePrintedModels
+
+@[expose] public section
 
 /-! # Numbered short cycles and pairs of pentagons in a partial gate stencil -/
 

@@ -1,5 +1,9 @@
-import Draft.Core.GateBudgetData
-import Draft.Core.PaletteBridge
+module
+
+public import Draft.Core.GateBudgetData
+public import Draft.Core.PaletteBridge
+
+@[expose] public section
 
 /-!
 # Effective marked or paired arcs in the directed core numbering

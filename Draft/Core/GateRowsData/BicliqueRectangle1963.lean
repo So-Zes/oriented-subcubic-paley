@@ -1,10 +1,14 @@
-import Draft.Core.GateStarPaletteCover
-import Draft.Core.GateRowsData.BicliqueRectangle1963Joint0
-import Draft.Core.GateRowsData.BicliqueRectangle1963Joint1
-import Draft.Core.GateRowsData.BicliqueRectangle1963Joint2
-import Draft.Core.GateRowsData.Hubs014NSound
-import Draft.Core.GateRowsData.Hubs121FSound
-import Draft.Core.GateRowsData.Hubs131FSound
+module
+
+public import Draft.Core.GateStarPaletteCover
+public import Draft.Core.GateRowsData.BicliqueRectangle1963Joint0
+public import Draft.Core.GateRowsData.BicliqueRectangle1963Joint1
+public import Draft.Core.GateRowsData.BicliqueRectangle1963Joint2
+public import Draft.Core.GateRowsData.Hubs014NSound
+public import Draft.Core.GateRowsData.Hubs121FSound
+public import Draft.Core.GateRowsData.Hubs131FSound
+
+@[expose] public section
 
 /-! # All three exterior stars of this biclique have compatible hub colours -/
 

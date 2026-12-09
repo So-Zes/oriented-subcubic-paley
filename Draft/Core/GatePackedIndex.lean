@@ -1,5 +1,9 @@
-import Draft.Core.GatePackedModel
-import Draft.Core.GateTritReading
+module
+
+public import Draft.Core.GatePackedModel
+public import Draft.Core.GateTritReading
+
+@[expose] public section
 
 /-! # Recovering the ternary word of the physically printed edge modes -/
 

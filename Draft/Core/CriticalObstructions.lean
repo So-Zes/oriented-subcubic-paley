@@ -1,6 +1,10 @@
-import Draft.Core.HalfGrammar
-import Draft.Core.SporadicPunctures
-import Draft.Core.PinEffectiveness
+module
+
+public import Draft.Core.HalfGrammar
+public import Draft.Core.SporadicPunctures
+public import Draft.Core.PinEffectiveness
+
+@[expose] public section
 
 /-!
 # Every listed obstruction is arc-minimal

@@ -1,5 +1,9 @@
-import Draft.Core.WindowArms
-import Draft.Core.WindowCheck
+module
+
+public import Draft.Core.WindowArms
+public import Draft.Core.WindowCheck
+
+@[expose] public section
 
 /-!
 # Permitted choices at each exterior origin

@@ -1,5 +1,9 @@
-import Draft.Parts.Arcs.Vertex
-import Draft.Lemmas.L20i_ThreePath
+module
+
+public import Draft.Parts.Arcs.Vertex
+public import Draft.Lemmas.L20i_ThreePath
+
+@[expose] public section
 
 /-!
 # Labels

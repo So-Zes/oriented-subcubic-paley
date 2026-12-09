@@ -1,5 +1,9 @@
-import Draft.Core.HexTrackLayout
-import Draft.Core.HexRequests
+module
+
+public import Draft.Core.HexTrackLayout
+public import Draft.Core.HexRequests
+
+@[expose] public section
 
 /-!
 # The hexagon exterior and translation of its requests

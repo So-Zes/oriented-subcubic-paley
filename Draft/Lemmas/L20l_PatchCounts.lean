@@ -1,4 +1,8 @@
-import Draft.Lemmas.L20j_SplicePatch
+module
+
+public import Draft.Lemmas.L20j_SplicePatch
+
+@[expose] public section
 
 namespace Seven
 

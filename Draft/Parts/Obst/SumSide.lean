@@ -1,4 +1,8 @@
-import Draft.Parts.Obst.SumData
+module
+
+public import Draft.Parts.Obst.SumData
+
+@[expose] public section
 
 /-!
 # Sides of three-arc cuts in a cubic least graph

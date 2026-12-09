@@ -1,4 +1,8 @@
-import Draft.Core.WindowArms
+module
+
+public import Draft.Core.WindowArms
+
+@[expose] public section
 
 /-!
 # Gluing a coloured directed cycle to its exterior

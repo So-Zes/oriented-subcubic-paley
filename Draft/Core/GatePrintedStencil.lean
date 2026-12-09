@@ -1,6 +1,10 @@
-import Draft.Core.GateFrameRecord
-import Draft.Core.GateMirrorRead
-import Draft.Core.GatePackedModel
+module
+
+public import Draft.Core.GateFrameRecord
+public import Draft.Core.GateMirrorRead
+public import Draft.Core.GatePackedModel
+
+@[expose] public section
 
 /-! # Identifying every printed ternary stencil with its lightweight mirror -/
 

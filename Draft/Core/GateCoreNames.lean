@@ -1,5 +1,9 @@
-import Draft.Core.GateCoreData
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Core.GateCoreData
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # Recognizing every numbered small gate up to a directed permutation

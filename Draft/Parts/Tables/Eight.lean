@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 /-!
 # Cubic graphs of order eight without triangle
 

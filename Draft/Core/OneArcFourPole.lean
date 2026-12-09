@@ -1,7 +1,11 @@
-import Draft.Core.OneArcModels
-import Draft.Core.SmallModels
-import Draft.Core.ArcRequest
-import Draft.Parts.Arcs.Sparse
+module
+
+public import Draft.Core.OneArcModels
+public import Draft.Core.SmallModels
+public import Draft.Core.ArcRequest
+public import Draft.Parts.Arcs.Sparse
+
+@[expose] public section
 
 /-!
 # A single directed arc between two ports of a four-pole

@@ -1,4 +1,8 @@
-import Draft.Core.GateStarProfiles
+module
+
+public import Draft.Core.GateStarProfiles
+
+@[expose] public section
 
 /-! # A common triple gives colours on all six vertices of a biclique -/
 

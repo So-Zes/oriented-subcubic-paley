@@ -1,4 +1,8 @@
-import Draft.Core.GateStarSweep
+module
+
+public import Draft.Core.GateStarSweep
+
+@[expose] public section
 
 /-! # Soundness of a finite sweep over third-star boundary assignments -/
 

@@ -1,4 +1,8 @@
-import Draft.Core.EndGateDigits
+module
+
+public import Draft.Core.EndGateDigits
+
+@[expose] public section
 
 /-!
 # Factoring the two independent limbs at the hubs

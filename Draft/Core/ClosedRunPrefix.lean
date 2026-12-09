@@ -1,7 +1,11 @@
-import Draft.Core.TruncatedContacts
-import Draft.Core.PhysicalOnePrefix
-import Draft.Core.PrefixRecolour
-import Draft.Core.PairOpenEnds
+module
+
+public import Draft.Core.TruncatedContacts
+public import Draft.Core.PhysicalOnePrefix
+public import Draft.Core.PrefixRecolour
+public import Draft.Core.PairOpenEnds
+
+@[expose] public section
 
 /-! # Closing the first short run leaves six physical boundary colours -/
 

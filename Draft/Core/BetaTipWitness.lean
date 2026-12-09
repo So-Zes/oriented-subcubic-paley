@@ -1,5 +1,9 @@
-import Draft.Core.BetaOpenBasis
-import Draft.Core.BetaTipSelection
+module
+
+public import Draft.Core.BetaOpenBasis
+public import Draft.Core.BetaTipSelection
+
+@[expose] public section
 
 /-! Explicit tip colours for the one- and two-identification beta cases. -/
 

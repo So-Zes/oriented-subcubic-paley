@@ -1,7 +1,11 @@
-import Draft.Core.GateRowsData.AlphaIrreducible15Rows0
-import Draft.Core.GateRowsData.AlphaIrreducible15Rows1
-import Draft.Core.GateRowsData.AlphaIrreducible15Rows2
-import Draft.Core.GateRowsData.AlphaIrreducible15Rows3
+module
+
+public import Draft.Core.GateRowsData.AlphaIrreducible15Rows0
+public import Draft.Core.GateRowsData.AlphaIrreducible15Rows1
+public import Draft.Core.GateRowsData.AlphaIrreducible15Rows2
+public import Draft.Core.GateRowsData.AlphaIrreducible15Rows3
+
+@[expose] public section
 
 /-! # Consecutive ranks of the checked scalar prefixes -/
 

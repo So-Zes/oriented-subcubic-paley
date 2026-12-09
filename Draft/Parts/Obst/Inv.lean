@@ -1,4 +1,8 @@
-import Draft.Parts.Obst.Deg
+module
+
+public import Draft.Parts.Obst.Deg
+
+@[expose] public section
 
 /-!
 # Inversion of chains

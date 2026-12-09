@@ -1,5 +1,9 @@
-import Draft.Core.RunColour
-import Draft.Core.RunObstruction
+module
+
+public import Draft.Core.RunColour
+public import Draft.Core.RunObstruction
+
+@[expose] public section
 
 /-!
 # The pin and its two length-three detours

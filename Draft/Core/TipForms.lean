@@ -1,5 +1,9 @@
-import Draft.Core.SquareWords
-import Draft.Parts.Arcs.Short
+module
+
+public import Draft.Core.SquareWords
+public import Draft.Parts.Arcs.Short
+
+@[expose] public section
 
 /-!
 # A square word seen from one unclosed end

@@ -1,5 +1,9 @@
-import Draft.Core.OppositeLookup
-import Draft.Core.PathStateClosure
+module
+
+public import Draft.Core.OppositeLookup
+public import Draft.Core.PathStateClosure
+
+@[expose] public section
 
 /-!
 # Combining the local colourings with an arbitrary intervening path

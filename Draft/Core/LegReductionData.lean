@@ -1,7 +1,11 @@
-import Draft.Core.ChargePins
-import Draft.Core.LegBudget
-import Draft.Core.LegCutRoute
-import Draft.Core.InducedClusters
+module
+
+public import Draft.Core.ChargePins
+public import Draft.Core.LegBudget
+public import Draft.Core.LegCutRoute
+public import Draft.Core.InducedClusters
+
+@[expose] public section
 
 /-! # The clustered reduction on the actual deleted path
 

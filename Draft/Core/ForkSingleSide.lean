@@ -1,5 +1,9 @@
-import Draft.Core.ForkClosedSide
-import Draft.Core.RetainedLeafArm
+module
+
+public import Draft.Core.ForkClosedSide
+public import Draft.Core.RetainedLeafArm
+
+@[expose] public section
 
 /-! # The three colours of a persistent arm at a forked leg -/
 

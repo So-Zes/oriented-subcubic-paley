@@ -1,4 +1,8 @@
-import Draft.Core.CapPlacement
+module
+
+public import Draft.Core.CapPlacement
+
+@[expose] public section
 
 /-! # The two free beta tips at the boundary of a joined cap pair
 

@@ -1,14 +1,18 @@
-import Draft.Core.GateG1Rows
-import Draft.Core.RefereeG1.Words0
-import Draft.Core.RefereeG1.Words1
-import Draft.Core.RefereeG1.Words2
-import Draft.Core.RefereeG1.Words3
-import Draft.Core.RefereeG1.Words4
-import Draft.Core.RefereeG1.Words5
-import Draft.Core.RefereeG1.Words6
-import Draft.Core.RefereeG1.Words7
-import Draft.Core.RefereeG1.Words8
-import Draft.Core.RefereeG1.Words9
+module
+
+public import Draft.Core.GateG1Rows
+public import Draft.Core.RefereeG1.Words0
+public import Draft.Core.RefereeG1.Words1
+public import Draft.Core.RefereeG1.Words2
+public import Draft.Core.RefereeG1.Words3
+public import Draft.Core.RefereeG1.Words4
+public import Draft.Core.RefereeG1.Words5
+public import Draft.Core.RefereeG1.Words6
+public import Draft.Core.RefereeG1.Words7
+public import Draft.Core.RefereeG1.Words8
+public import Draft.Core.RefereeG1.Words9
+
+@[expose] public section
 
 /-! # The 2,135 canonical G1 certificates as physical gate rows -/
 

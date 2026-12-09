@@ -1,5 +1,9 @@
-import Draft.Core.EndGateDiagrams
-import Draft.Core.EndGateDiagonals
+module
+
+public import Draft.Core.EndGateDiagrams
+public import Draft.Core.EndGateDiagonals
+
+@[expose] public section
 
 /-! # The count verified for every signed diagram and boundary view -/
 

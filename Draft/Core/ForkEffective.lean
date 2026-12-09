@@ -1,5 +1,9 @@
-import Draft.Core.ForkRunPairs
-import Draft.Core.CapEffective
+module
+
+public import Draft.Core.ForkRunPairs
+public import Draft.Core.CapEffective
+
+@[expose] public section
 
 /-! # Identifying the fork charges with the effective pins of the reduction
 

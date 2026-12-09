@@ -1,4 +1,8 @@
-import Draft.Core.GateRequestIndex
+module
+
+public import Draft.Core.GateRequestIndex
+
+@[expose] public section
 
 /-! # Equality of mixed-radix words on their indexed coordinates -/
 

@@ -1,4 +1,8 @@
-import Draft.Core.PentagonUnion
+module
+
+public import Draft.Core.PentagonUnion
+
+@[expose] public section
 
 /-!
 # Finite witnesses for impossible changes to a patch

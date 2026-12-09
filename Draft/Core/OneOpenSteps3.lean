@@ -1,4 +1,8 @@
-import Draft.Core.OneOpenData
+module
+
+public import Draft.Core.OneOpenData
+
+@[expose] public section
 
 /-! Transition witnesses for block 3 of the one-open-arm state family. -/
 

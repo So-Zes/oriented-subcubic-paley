@@ -1,4 +1,8 @@
-import Draft.Parts.Obst.Main
+module
+
+public import Draft.Parts.Obst.Main
+
+@[expose] public section
 
 /-!
 # Milestone B from the main theorem

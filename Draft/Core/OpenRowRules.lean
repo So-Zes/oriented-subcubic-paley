@@ -1,4 +1,8 @@
-import Draft.Core.OneOpenLetters
+module
+
+public import Draft.Core.OneOpenLetters
+
+@[expose] public section
 
 /-! # Finite statements used by the three-row path frontier -/
 

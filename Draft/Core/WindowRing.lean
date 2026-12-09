@@ -1,5 +1,9 @@
-import Draft.Core.WindowMasks
-import Draft.Core.CycleChart
+module
+
+public import Draft.Core.WindowMasks
+public import Draft.Core.CycleChart
+
+@[expose] public section
 
 /-!
 # Filling the rest of a directed cycle

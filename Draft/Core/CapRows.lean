@@ -1,4 +1,8 @@
-import Draft.Core.GammaPins
+module
+
+public import Draft.Core.GammaPins
+
+@[expose] public section
 
 /-! # Identifying the finite row of a tight cap
 

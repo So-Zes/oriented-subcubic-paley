@@ -1,5 +1,9 @@
-import Draft.Core.MoveCharges
-import Draft.Core.ClusterReduction
+module
+
+public import Draft.Core.MoveCharges
+public import Draft.Core.ClusterReduction
+
+@[expose] public section
 
 /-!
 # Charging the pin budgets at a selected cut

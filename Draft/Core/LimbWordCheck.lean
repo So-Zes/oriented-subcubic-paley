@@ -1,4 +1,8 @@
-import Draft.Core.PentLimbKernel
+module
+
+public import Draft.Core.PentLimbKernel
+
+@[expose] public section
 
 /-! # Two-site limb words for a fixed sign and both hub colours -/
 

@@ -1,4 +1,8 @@
-import Draft.Core.ClosedComponent
+module
+
+public import Draft.Core.ClosedComponent
+
+@[expose] public section
 
 /-!
 # Adjacent arms of a closed tree

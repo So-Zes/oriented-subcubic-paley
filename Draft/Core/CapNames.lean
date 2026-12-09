@@ -1,4 +1,8 @@
-import Draft.Core.SmallModels
+module
+
+public import Draft.Core.SmallModels
+
+@[expose] public section
 
 /-!
 # Naming the five possible sites of an end cap

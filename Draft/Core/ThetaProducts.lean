@@ -1,5 +1,9 @@
-import Draft.Core.ThetaCodes
-import Draft.Core.LimbWordIndex
+module
+
+public import Draft.Core.ThetaCodes
+public import Draft.Core.LimbWordIndex
+
+@[expose] public section
 
 /-! Products over the possible hub colours of the one-site limb. -/
 

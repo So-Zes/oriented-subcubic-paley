@@ -1,7 +1,11 @@
-import Draft.Core.TreeExtension
-import Draft.Core.RunGeometry
-import Draft.Core.PentagonThrough
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Core.TreeExtension
+public import Draft.Core.RunGeometry
+public import Draft.Core.PentagonThrough
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # Reversing all arcs of a blocking tree

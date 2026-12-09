@@ -1,4 +1,8 @@
-import Draft.Core.GateSymmetryRecord
+module
+
+public import Draft.Core.GateSymmetryRecord
+
+@[expose] public section
 
 /-! # Numerical receipts for renumbered gates and restoration of a directed tip -/
 

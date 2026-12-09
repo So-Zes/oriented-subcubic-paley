@@ -1,5 +1,9 @@
-import Draft.Core.LegReductionData
-import Draft.Core.WordFixedSites
+module
+
+public import Draft.Core.LegReductionData
+public import Draft.Core.WordFixedSites
+
+@[expose] public section
 
 /-! # The physical sites touched by the chosen pins
 

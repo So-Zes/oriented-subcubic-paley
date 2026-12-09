@@ -1,7 +1,11 @@
-import Draft.Core.ThroughExceptional
-import Draft.Core.ThroughDrawing
-import Draft.Core.ThroughPalette
-import Draft.Core.TreeReversal
+module
+
+public import Draft.Core.ThroughExceptional
+public import Draft.Core.ThroughDrawing
+public import Draft.Core.ThroughPalette
+public import Draft.Core.TreeReversal
+
+@[expose] public section
 
 /-!
 # Outer neighbours block nonadjacent through sites

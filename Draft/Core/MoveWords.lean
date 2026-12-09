@@ -1,6 +1,10 @@
-import Draft.Core.MoveMarks
-import Draft.Core.KeptMoveEdges
-import Draft.Core.OpenExtraction
+module
+
+public import Draft.Core.MoveMarks
+public import Draft.Core.KeptMoveEdges
+public import Draft.Core.OpenExtraction
+
+@[expose] public section
 
 /-!
 # The open path word of a full or truncated move catalogue

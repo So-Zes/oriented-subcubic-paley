@@ -1,4 +1,8 @@
-import Draft.Core.GatePublishedFull
+module
+
+public import Draft.Core.GatePublishedFull
+
+@[expose] public section
 
 /-! # The numbered exterior requests in a published gate certificate -/
 

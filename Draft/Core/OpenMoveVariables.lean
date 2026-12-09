@@ -1,4 +1,8 @@
-import Draft.Core.OpenOwners
+module
+
+public import Draft.Core.OpenOwners
+
+@[expose] public section
 
 /-! # The shared and paired variables of a physical move family -/
 

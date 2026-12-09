@@ -1,6 +1,10 @@
-import Draft.Core.Requests
-import Draft.Parts.Arcs.Patch
-import Draft.Core.PairTable
+module
+
+public import Draft.Core.Requests
+public import Draft.Parts.Arcs.Patch
+public import Draft.Core.PairTable
+
+@[expose] public section
 
 /-!
 # Requests specified by the numbers of patch ports

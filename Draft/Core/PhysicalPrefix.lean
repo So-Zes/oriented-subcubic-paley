@@ -1,8 +1,12 @@
-import Draft.Core.NormalizedSegment
-import Draft.Core.OpenCoordinates
-import Draft.Core.OrdinaryFront
-import Draft.Core.WordHalves
-import Draft.Core.WordSegments
+module
+
+public import Draft.Core.NormalizedSegment
+public import Draft.Core.OpenCoordinates
+public import Draft.Core.OrdinaryFront
+public import Draft.Core.WordHalves
+public import Draft.Core.WordSegments
+
+@[expose] public section
 
 /-! # A common exterior-colour front before the first unclosed run -/
 

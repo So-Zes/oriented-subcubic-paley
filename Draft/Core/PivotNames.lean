@@ -1,5 +1,9 @@
-import Draft.Core.PinEffectiveness
-import Draft.Parts.Arcs.Chains
+module
+
+public import Draft.Core.PinEffectiveness
+public import Draft.Parts.Arcs.Chains
+
+@[expose] public section
 
 /-!
 # Naming the two neighbours in the obstruction pivot

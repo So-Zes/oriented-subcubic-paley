@@ -1,26 +1,30 @@
-import Draft.Core.GateRowsData.AlphaScalarReceipts10
-import Draft.Core.GateRowsData.AlphaScalarReceipts11
-import Draft.Core.GateRowsData.AlphaScalarReceipts12
-import Draft.Core.GateRowsData.AlphaScalarReceipts13
-import Draft.Core.GateRowsData.AlphaScalarReceipts14
-import Draft.Core.GateRowsData.AlphaScalarReceipts15
-import Draft.Core.GateRowsData.AlphaScalarReceipts16
-import Draft.Core.GateRowsData.AlphaScalarReceipts17
-import Draft.Core.GateRowsData.AlphaScalarReceipts18
-import Draft.Core.GateRowsData.AlphaScalarReceipts19
-import Draft.Core.GateRowsData.AlphaScalarReceipts20
-import Draft.Core.GateRowsData.AlphaScalarReceipts21
-import Draft.Core.GateRowsData.AlphaScalarReceipts22
-import Draft.Core.GateRowsData.AlphaScalarReceipts23
-import Draft.Core.GateRowsData.AlphaScalarReceipts24
-import Draft.Core.GateRowsData.AlphaScalarReceipts25
-import Draft.Core.GateRowsData.AlphaScalarReceipts26
-import Draft.Core.GateRowsData.AlphaScalarReceipts27
-import Draft.Core.GateRowsData.AlphaScalarReceipts28
-import Draft.Core.GateRowsData.AlphaScalarReceipts29
-import Draft.Core.GateRowsData.AlphaScalarReceipts8
-import Draft.Core.GateRowsData.AlphaScalarReceipts9
-import Draft.Core.GateScalarReading
+module
+
+public import Draft.Core.GateRowsData.AlphaScalarReceipts10
+public import Draft.Core.GateRowsData.AlphaScalarReceipts11
+public import Draft.Core.GateRowsData.AlphaScalarReceipts12
+public import Draft.Core.GateRowsData.AlphaScalarReceipts13
+public import Draft.Core.GateRowsData.AlphaScalarReceipts14
+public import Draft.Core.GateRowsData.AlphaScalarReceipts15
+public import Draft.Core.GateRowsData.AlphaScalarReceipts16
+public import Draft.Core.GateRowsData.AlphaScalarReceipts17
+public import Draft.Core.GateRowsData.AlphaScalarReceipts18
+public import Draft.Core.GateRowsData.AlphaScalarReceipts19
+public import Draft.Core.GateRowsData.AlphaScalarReceipts20
+public import Draft.Core.GateRowsData.AlphaScalarReceipts21
+public import Draft.Core.GateRowsData.AlphaScalarReceipts22
+public import Draft.Core.GateRowsData.AlphaScalarReceipts23
+public import Draft.Core.GateRowsData.AlphaScalarReceipts24
+public import Draft.Core.GateRowsData.AlphaScalarReceipts25
+public import Draft.Core.GateRowsData.AlphaScalarReceipts26
+public import Draft.Core.GateRowsData.AlphaScalarReceipts27
+public import Draft.Core.GateRowsData.AlphaScalarReceipts28
+public import Draft.Core.GateRowsData.AlphaScalarReceipts29
+public import Draft.Core.GateRowsData.AlphaScalarReceipts8
+public import Draft.Core.GateRowsData.AlphaScalarReceipts9
+public import Draft.Core.GateScalarReading
+
+@[expose] public section
 
 /-! # Reading the checked alpha placements on a numbered stencil -/
 

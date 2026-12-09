@@ -1,5 +1,9 @@
-import Draft.Core.TwoOpenWords
-import Draft.Core.WordNormalization
+module
+
+public import Draft.Core.TwoOpenWords
+public import Draft.Core.WordNormalization
+
+@[expose] public section
 
 /-! # Closing two spanning runs on an actual signed word -/
 

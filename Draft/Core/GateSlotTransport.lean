@@ -1,5 +1,9 @@
-import Draft.Core.GateG1Renaming
-import Draft.Core.GateWordOutside
+module
+
+public import Draft.Core.GateG1Renaming
+public import Draft.Core.GateWordOutside
+
+@[expose] public section
 
 /-!
 # Renumbering the exceptional words of a signed gate

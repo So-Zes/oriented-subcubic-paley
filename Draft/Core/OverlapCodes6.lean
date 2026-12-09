@@ -1,7 +1,11 @@
-import Draft.Core.OverlapMasks6_0
-import Draft.Core.OverlapMasks6_1
-import Draft.Core.OverlapMasks6_2
-import Draft.Core.OverlapMasks6_3
+module
+
+public import Draft.Core.OverlapMasks6_0
+public import Draft.Core.OverlapMasks6_1
+public import Draft.Core.OverlapMasks6_2
+public import Draft.Core.OverlapMasks6_3
+
+@[expose] public section
 
 /-! Strategy indices and their boundary spectra for every orientation of both limbs. -/
 

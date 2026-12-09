@@ -1,4 +1,8 @@
-import Draft.Core.BlockingDichotomy
+module
+
+public import Draft.Core.BlockingDichotomy
+
+@[expose] public section
 
 /-!
 # Cyclic coordinates on a clean blocking cycle

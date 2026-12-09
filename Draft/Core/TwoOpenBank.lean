@@ -1,6 +1,10 @@
-import Mathlib.Data.Fintype.Basic
-import Draft.Core.PairRowIndices
-import Draft.Core.OneOpenData
+module
+
+public import Mathlib.Data.Fintype.Basic
+public import Draft.Core.PairRowIndices
+public import Draft.Core.OneOpenData
+
+@[expose] public section
 
 /-!
 # Packed certificates for the two-open state families

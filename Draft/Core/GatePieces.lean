@@ -1,4 +1,8 @@
-import Draft.Core.PinPullback
+module
+
+public import Draft.Core.PinPullback
+
+@[expose] public section
 
 /-!
 # Local relations of the cluster gates

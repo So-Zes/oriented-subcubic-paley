@@ -1,5 +1,9 @@
-import Draft.Core.SquareMasks
-import Draft.Core.SquareMaskValues
+module
+
+public import Draft.Core.SquareMasks
+public import Draft.Core.SquareMaskValues
+
+@[expose] public section
 
 /-! Identifying the computed four-port square mask with its physical edges. -/
 

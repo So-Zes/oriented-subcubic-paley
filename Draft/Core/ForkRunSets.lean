@@ -1,5 +1,9 @@
-import Draft.Core.ForkLocalPositions
-import Draft.Core.OpenCoordinates
+module
+
+public import Draft.Core.ForkLocalPositions
+public import Draft.Core.OpenCoordinates
+
+@[expose] public section
 
 /-! # The completed moves and ordinary sites on one side of the fork -/
 

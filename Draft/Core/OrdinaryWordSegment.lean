@@ -1,4 +1,8 @@
-import Draft.Core.ClosedSiteSpacing
+module
+
+public import Draft.Core.ClosedSiteSpacing
+
+@[expose] public section
 
 /-! # Ordinary segments with open variables elsewhere on the tree path
 

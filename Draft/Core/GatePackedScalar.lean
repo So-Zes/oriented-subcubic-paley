@@ -1,5 +1,9 @@
-import Draft.Core.GatePackedTransfer
-import Draft.Core.GateScalarReceipt
+module
+
+public import Draft.Core.GatePackedTransfer
+public import Draft.Core.GateScalarReceipt
+
+@[expose] public section
 
 /-! # Reassembling the three scalar colours of an exceptional boundary -/
 

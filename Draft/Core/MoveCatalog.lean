@@ -1,4 +1,8 @@
-import Draft.Core.ArmZone
+module
+
+public import Draft.Core.ArmZone
+
+@[expose] public section
 
 /-!
 # The family of all replacement paths at a selected arm set

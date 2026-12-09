@@ -1,5 +1,9 @@
-import Draft.Core.HalfProfiles
-import Draft.Parts.Arcs.ObsTransport
+module
+
+public import Draft.Core.HalfProfiles
+public import Draft.Parts.Arcs.ObsTransport
+
+@[expose] public section
 
 /-!
 # Combining two-terminal colour profiles

@@ -1,5 +1,9 @@
-import Draft.Core.OppositeMarkSites
-import Draft.Core.TreeReversal
+module
+
+public import Draft.Core.OppositeMarkSites
+public import Draft.Core.TreeReversal
+
+@[expose] public section
 
 /-!
 # The six-cycle forced by two opposite run arcs

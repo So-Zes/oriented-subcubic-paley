@@ -1,4 +1,8 @@
-import Draft.Core.TwoSiteCheck
+module
+
+public import Draft.Core.TwoSiteCheck
+
+@[expose] public section
 
 /-!
 # Obstruction certificates for a smooth arm on a pentagon

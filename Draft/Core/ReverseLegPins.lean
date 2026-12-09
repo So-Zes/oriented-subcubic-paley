@@ -1,5 +1,9 @@
-import Draft.Core.ReverseLegOrder
-import Draft.Core.LegReductionData
+module
+
+public import Draft.Core.ReverseLegOrder
+public import Draft.Core.LegReductionData
+
+@[expose] public section
 
 /-! # Reversing the route preserves each admissible family of physical pins -/
 

@@ -1,4 +1,8 @@
-import Draft.Parts.Arcs.Calc
+module
+
+public import Draft.Parts.Arcs.Calc
+
+@[expose] public section
 
 /-!
 # The neighbourhood of a vertex

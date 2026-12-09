@@ -1,5 +1,9 @@
-import Draft.Core.GateChunkBits
-import Draft.Core.GateStarPlaneRead
+module
+
+public import Draft.Core.GateChunkBits
+public import Draft.Core.GateStarPlaneRead
+
+@[expose] public section
 
 /-! # Factoring each centre-word rectangle into shared slot weights -/
 

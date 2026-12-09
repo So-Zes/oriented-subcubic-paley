@@ -1,6 +1,10 @@
-import Draft.Core.GateJointCover
-import Draft.Core.GateStarPlaneRead
-import Draft.Core.GateStarPaintable
+module
+
+public import Draft.Core.GateJointCover
+public import Draft.Core.GateStarPlaneRead
+public import Draft.Core.GateStarPaintable
+
+@[expose] public section
 
 /-! # Restoring the private vertices selected by a joint biclique cover -/
 

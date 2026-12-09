@@ -1,4 +1,8 @@
-import Draft.Core.GateFrameRecord
+module
+
+public import Draft.Core.GateFrameRecord
+
+@[expose] public section
 
 /-! # Directed rule traces for actual biclique placements -/
 

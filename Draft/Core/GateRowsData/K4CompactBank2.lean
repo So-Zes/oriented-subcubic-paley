@@ -1,13 +1,18 @@
-import Draft.Core.GateRowsData.K4GammaFork
-import Draft.Core.GateSparseChart
-import Draft.Core.GateRowsData.SparseK4Plan0
-import Draft.Core.GateChunkCover
-import Draft.Core.GateRowsData.Compact0Level0Part0
-import Draft.Core.GateRowsData.Compact0Level0Part1
-import Draft.Core.GateRowsData.Compact0Level0Part2
-import Draft.Core.GateRowsData.Compact0Level0Part3
-import Draft.Core.GateRowsData.Compact0Level0Part4
-import Draft.Core.GateSinglePlan
+module
+
+public import Draft.Core.GateRowsData.K4GammaFork
+public import Draft.Core.GateSparseChart
+public import Draft.Core.GateRowsData.SparseK4Plan0
+public import Draft.Core.GateChunkCover
+public import Draft.Core.GateRowsData.Compact0Level0Part0
+public import Draft.Core.GateRowsData.Compact0Level0Part1
+public import Draft.Core.GateRowsData.Compact0Level0Part2
+public import Draft.Core.GateRowsData.Compact0Level0Part3
+public import Draft.Core.GateRowsData.Compact0Level0Part4
+public import Draft.Core.GateSinglePlan
+import all Init.Data.Array.Basic
+
+@[expose] public section
 
 /-! # Local elementary rows beyond the delivered G1 tables -/
 

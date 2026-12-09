@@ -1,16 +1,20 @@
-import Draft.Core.GateRowsData.ScalarOrbit1x1795Join
-import Draft.Core.GateRowsData.AlphaIrreducible16Book
-import Draft.Core.GateRowsData.AlphaIrreducible16Expanded
-import Draft.Core.GateRowsData.AlphaIrreducible17Book
-import Draft.Core.GateRowsData.AlphaIrreducible17Expanded
-import Draft.Core.GateRowsData.AlphaScalarPrefixes
-import Draft.Core.GateRowsData.alpha1betaModesPart0
-import Draft.Core.GateRowsData.alpha1betaModesPart1
-import Draft.Core.GateRowsData.alpha1betaModesPart4
-import Draft.Core.GateRowsData.alpha1betaModesPart5
-import Draft.Core.GateRowsData.alpha1betaModesPart6
-import Draft.Core.GateScalarReceipt
-import Draft.Core.GateScalarWindows
+module
+
+public import Draft.Core.GateRowsData.ScalarOrbit1x1795Join
+public import Draft.Core.GateRowsData.AlphaIrreducible16Book
+public import Draft.Core.GateRowsData.AlphaIrreducible16Expanded
+public import Draft.Core.GateRowsData.AlphaIrreducible17Book
+public import Draft.Core.GateRowsData.AlphaIrreducible17Expanded
+public import Draft.Core.GateRowsData.AlphaScalarPrefixes
+public import Draft.Core.GateRowsData.alpha1betaModesPart0
+public import Draft.Core.GateRowsData.alpha1betaModesPart1
+public import Draft.Core.GateRowsData.alpha1betaModesPart4
+public import Draft.Core.GateRowsData.alpha1betaModesPart5
+public import Draft.Core.GateRowsData.alpha1betaModesPart6
+public import Draft.Core.GateScalarReceipt
+public import Draft.Core.GateScalarWindows
+
+@[expose] public section
 
 /-! # Numerical least-prefix receipts for the alpha model -/
 

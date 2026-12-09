@@ -1,4 +1,8 @@
-import Draft.Core.OneOpenSlices
+module
+
+public import Draft.Core.OneOpenSlices
+
+@[expose] public section
 
 /-!
 # Colour masks for the bit-sliced fork closure test

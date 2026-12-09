@@ -1,4 +1,8 @@
-import Draft.Core.TruncationHistory
+module
+
+public import Draft.Core.TruncationHistory
+
+@[expose] public section
 
 /-! # A truncated path with one earlier short run and no shared arm -/
 

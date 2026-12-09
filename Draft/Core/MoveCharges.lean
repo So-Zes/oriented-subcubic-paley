@@ -1,4 +1,8 @@
-import Draft.Core.LegMove
+module
+
+public import Draft.Core.LegMove
+
+@[expose] public section
 
 /-!
 # Counting forbidden choices with physical arm slots

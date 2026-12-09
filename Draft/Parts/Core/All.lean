@@ -1,5 +1,9 @@
-import Draft.Parts.Core.Base
-import Draft.Parts.Obst.Final
+module
+
+public import Draft.Parts.Core.Base
+public import Draft.Parts.Obst.Final
+
+@[expose] public section
 
 /-!
 # Theorem 1 from its induction step, and the end of the proof

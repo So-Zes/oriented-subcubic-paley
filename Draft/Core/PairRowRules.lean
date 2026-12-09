@@ -1,5 +1,9 @@
-import Draft.Core.PairRowIndices
-import Draft.Core.OpenRowRules
+module
+
+public import Draft.Core.PairRowIndices
+public import Draft.Core.OpenRowRules
+
+@[expose] public section
 
 /-! # The seed, transition and closing conditions for two open arms -/
 

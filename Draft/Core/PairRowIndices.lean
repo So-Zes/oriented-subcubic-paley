@@ -1,4 +1,8 @@
-import Draft.Core.TwoOpenMasks
+module
+
+public import Draft.Core.TwoOpenMasks
+
+@[expose] public section
 
 /-! # State indices and closing ports of the five nine-row families -/
 

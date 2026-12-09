@@ -1,5 +1,9 @@
-import Draft.Core.LegPorts
-import Draft.Core.RunChoice
+module
+
+public import Draft.Core.LegPorts
+public import Draft.Core.RunChoice
+
+@[expose] public section
 
 /-!
 # Indexing physical runs on the selected legs

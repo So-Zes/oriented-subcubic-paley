@@ -1,27 +1,32 @@
-import Draft.Core.GateChunkCover
-import Draft.Core.GateRowsData.BetaScalarReading0
-import Draft.Core.GateRowsData.BetaScalarReading1
-import Draft.Core.GateRowsData.BetaScalarReading2
-import Draft.Core.GateRowsData.BetaScalarReading3
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan110
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan141
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan220
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan243
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan264
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan276
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan279
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan295
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan316
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan328
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan331
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan83
-import Draft.Core.GateRowsData.beta1betaClass3816S4
-import Draft.Core.GateRowsData.beta1betaClass4950S11
-import Draft.Core.GateRowsData.beta1betaModesPart0
-import Draft.Core.GateRowsData.beta1betaTransportLevel1Read3
-import Draft.Core.GateRowsData.beta1betaTransportLevel1Read4
-import Draft.Core.GateSinglePlan
-import Draft.Core.GateSparseChart
+module
+
+public import Draft.Core.GateChunkCover
+public import Draft.Core.GateRowsData.BetaScalarReading0
+public import Draft.Core.GateRowsData.BetaScalarReading1
+public import Draft.Core.GateRowsData.BetaScalarReading2
+public import Draft.Core.GateRowsData.BetaScalarReading3
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan110
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan141
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan220
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan243
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan264
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan276
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan279
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan295
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan316
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan328
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan331
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan83
+public import Draft.Core.GateRowsData.beta1betaClass3816S4
+public import Draft.Core.GateRowsData.beta1betaClass4950S11
+public import Draft.Core.GateRowsData.beta1betaModesPart0
+public import Draft.Core.GateRowsData.beta1betaTransportLevel1Read3
+public import Draft.Core.GateRowsData.beta1betaTransportLevel1Read4
+public import Draft.Core.GateSinglePlan
+public import Draft.Core.GateSparseChart
+import all Init.Data.Array.Basic
+
+@[expose] public section
 
 /-! # Local elementary rows beyond the delivered G1 tables -/
 

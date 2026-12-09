@@ -1,7 +1,11 @@
-import Draft.Core.ThroughNumericSound
-import Draft.Core.ThroughShapes
-import Draft.Core.ThroughNumericRows0_0
-import Draft.Core.ThroughNumericRows0_1
+module
+
+public import Draft.Core.ThroughNumericSound
+public import Draft.Core.ThroughShapes
+public import Draft.Core.ThroughNumericRows0_0
+public import Draft.Core.ThroughNumericRows0_1
+
+@[expose] public section
 
 namespace Seven.Through.Frame
 open PairTable

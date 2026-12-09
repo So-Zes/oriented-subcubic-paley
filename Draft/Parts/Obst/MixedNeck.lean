@@ -1,5 +1,9 @@
-import Draft.Parts.Obst.LeafFix
-import Draft.Parts.Obst.MixedK4
+module
+
+public import Draft.Parts.Obst.LeafFix
+public import Draft.Parts.Obst.MixedK4
+
+@[expose] public section
 
 /-!
 # The step with vertices of degree two: necklaces

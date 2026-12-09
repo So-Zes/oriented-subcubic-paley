@@ -1,4 +1,8 @@
-import Draft.Core.TwoSiteData
+module
+
+public import Draft.Core.TwoSiteData
+
+@[expose] public section
 
 /-! Kernel checks for attachments of four marked edges to a pair of sites. -/
 

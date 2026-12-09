@@ -1,5 +1,9 @@
-import Draft.Core.InnerSquare
-import Draft.Core.SquareWords
+module
+
+public import Draft.Core.InnerSquare
+public import Draft.Core.SquareWords
+
+@[expose] public section
 
 /-!
 # An interior square in a chain of directed joins

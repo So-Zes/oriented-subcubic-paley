@@ -1,4 +1,8 @@
-import Draft.Core.SpanningArms
+module
+
+public import Draft.Core.SpanningArms
+
+@[expose] public section
 
 /-! # The four possible open-variable sets on a full unbranched path
 

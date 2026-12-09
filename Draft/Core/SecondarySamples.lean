@@ -1,4 +1,8 @@
-import Draft.Core.PrimarySquareBits
+module
+
+public import Draft.Core.PrimarySquareBits
+
+@[expose] public section
 
 /-!
 # Checking the two absorbed colours for each enlarged square

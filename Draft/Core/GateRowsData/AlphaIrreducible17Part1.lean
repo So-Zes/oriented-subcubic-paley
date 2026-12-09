@@ -1,19 +1,23 @@
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows10
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows11
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows12
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows13
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows14
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows15
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows16
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows17
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows18
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows19
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows20
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows21
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows22
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows7
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows8
-import Draft.Core.GateRowsData.AlphaIrreducible17Rows9
+module
+
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows10
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows11
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows12
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows13
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows14
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows15
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows16
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows17
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows18
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows19
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows20
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows21
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows22
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows7
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows8
+public import Draft.Core.GateRowsData.AlphaIrreducible17Rows9
+
+@[expose] public section
 
 /-! # Consecutive ranks of the checked scalar prefixes -/
 

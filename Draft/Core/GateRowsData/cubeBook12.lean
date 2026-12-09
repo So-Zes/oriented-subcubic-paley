@@ -1,6 +1,10 @@
-import Draft.Core.GateRowsData.cubeRows14
-import Draft.Core.GateRowsData.cubeRows15
-import Draft.Core.GateRowsData.cubeRows16
+module
+
+public import Draft.Core.GateRowsData.cubeRows14
+public import Draft.Core.GateRowsData.cubeRows15
+public import Draft.Core.GateRowsData.cubeRows16
+
+@[expose] public section
 
 /-! # Consecutive prefix spans for the printed gate placements -/
 

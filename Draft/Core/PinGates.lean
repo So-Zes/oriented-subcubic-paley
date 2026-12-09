@@ -1,4 +1,8 @@
-import Draft.Core.ClusterBudget
+module
+
+public import Draft.Core.ClusterBudget
+
+@[expose] public section
 
 /-!
 # The three reduction cases of Proposition 13.6

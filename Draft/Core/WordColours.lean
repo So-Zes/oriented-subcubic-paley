@@ -1,5 +1,9 @@
-import Draft.Parts.Arcs.Labels
-import Draft.Core.PaletteBridge
+module
+
+public import Draft.Parts.Arcs.Labels
+public import Draft.Core.PaletteBridge
+
+@[expose] public section
 
 /-!
 # Label sets of a marked or pinned arm

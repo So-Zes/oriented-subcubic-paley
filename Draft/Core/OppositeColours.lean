@@ -1,8 +1,12 @@
-import Draft.Core.PentSourceRows
-import Draft.Core.PentSinkRows
-import Draft.Core.HexSourceRows
-import Draft.Core.HexSinkRows
-import Draft.Core.HexLeafRows
+module
+
+public import Draft.Core.PentSourceRows
+public import Draft.Core.PentSinkRows
+public import Draft.Core.HexSourceRows
+public import Draft.Core.HexSinkRows
+public import Draft.Core.HexLeafRows
+
+@[expose] public section
 
 /-!
 # The colouring alternatives that exclude opposite arcs

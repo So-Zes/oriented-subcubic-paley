@@ -1,5 +1,9 @@
-import Draft.Core.OneOpenTransfer
-import Draft.Core.SingleOpenEnd
+module
+
+public import Draft.Core.OneOpenTransfer
+public import Draft.Core.SingleOpenEnd
+
+@[expose] public section
 
 /-! # The actual full word with one shared arm
 

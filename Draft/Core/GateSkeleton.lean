@@ -1,5 +1,9 @@
-import Draft.Core.Pentagon
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Core.Pentagon
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # The numbered internal graph of a gate

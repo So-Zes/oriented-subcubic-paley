@@ -1,17 +1,21 @@
-import Draft.Core.GatePublishedFull
-import Draft.Parts.Tables.GateG1_80
-import Draft.Parts.Tables.GateG1_81
-import Draft.Parts.Tables.GateG1_82
-import Draft.Parts.Tables.GateG1_83
-import Draft.Parts.Tables.GateG1_84
-import Draft.Parts.Tables.GateG1_85
-import Draft.Parts.Tables.GateG1_86
-import Draft.Parts.Tables.GateG1_87
-import Draft.Parts.Tables.GateG1_88
-import Draft.Parts.Tables.GateG1_89
-import Draft.Parts.Tables.GateG1_90
-import Draft.Parts.Tables.GateG1_91
-import Draft.Parts.Tables.GateG1_92
+module
+
+public import Draft.Core.GatePublishedFull
+public import Draft.Parts.Tables.GateG1_80
+public import Draft.Parts.Tables.GateG1_81
+public import Draft.Parts.Tables.GateG1_82
+public import Draft.Parts.Tables.GateG1_83
+public import Draft.Parts.Tables.GateG1_84
+public import Draft.Parts.Tables.GateG1_85
+public import Draft.Parts.Tables.GateG1_86
+public import Draft.Parts.Tables.GateG1_87
+public import Draft.Parts.Tables.GateG1_88
+public import Draft.Parts.Tables.GateG1_89
+public import Draft.Parts.Tables.GateG1_90
+public import Draft.Parts.Tables.GateG1_91
+public import Draft.Parts.Tables.GateG1_92
+
+@[expose] public section
 
 /-! # Published coverage for unrestricted numbered gate rows -/
 

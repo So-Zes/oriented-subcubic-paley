@@ -1,4 +1,8 @@
-import Draft.Core.GateClassQueries
+module
+
+public import Draft.Core.GateClassQueries
+
+@[expose] public section
 
 /-! # Completeness of stored requests on all occurring port-name partitions -/
 

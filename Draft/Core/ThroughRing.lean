@@ -1,5 +1,9 @@
-import Draft.Core.PortTemplate
-import Draft.Core.PentagonThrough
+module
+
+public import Draft.Core.PortTemplate
+public import Draft.Core.PentagonThrough
+
+@[expose] public section
 
 /-!
 # The five boundary vertices of an isolated pentagon

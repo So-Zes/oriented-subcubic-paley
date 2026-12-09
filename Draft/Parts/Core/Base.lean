@@ -1,4 +1,8 @@
-import Draft.Parts.Contract
+module
+
+public import Draft.Parts.Contract
+
+@[expose] public section
 
 /-!
 # The base case of Theorem 1

@@ -1,14 +1,18 @@
-import Draft.Core.BoundedCensus
-import Draft.Core.BoundedPrimary
-import Draft.Core.GrowthMenuTable
-import Draft.Core.SquareMatching
-import Draft.Core.GrownStrategies
-import Draft.Core.GrownWordTable
-import Draft.Core.BetaCoverage
-import Draft.Core.BetaPatch
-import Draft.Core.PivotNames
-import Draft.Parts.Obst.Beta
-import Draft.Parts.Obst.NoMap
+module
+
+public import Draft.Core.BoundedCensus
+public import Draft.Core.BoundedPrimary
+public import Draft.Core.GrowthMenuTable
+public import Draft.Core.SquareMatching
+public import Draft.Core.GrownStrategies
+public import Draft.Core.GrownWordTable
+public import Draft.Core.BetaCoverage
+public import Draft.Core.BetaPatch
+public import Draft.Core.PivotNames
+public import Draft.Parts.Obst.Beta
+public import Draft.Parts.Obst.NoMap
+
+@[expose] public section
 
 /-!
 # Excluding a square in an exact-order failure

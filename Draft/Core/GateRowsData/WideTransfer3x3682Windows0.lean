@@ -1,7 +1,11 @@
-import Draft.Core.GateRowsData.SignedMode1x1309
-import Draft.Core.GateRowsData.SignedMode3x3682
-import Draft.Core.GateRowsData.WideTransfer3x3682Data
-import Draft.Core.GateRowsData.WideTransfer3x3682Locations
+module
+
+public import Draft.Core.GateRowsData.SignedMode1x1309
+public import Draft.Core.GateRowsData.SignedMode3x3682
+public import Draft.Core.GateRowsData.WideTransfer3x3682Data
+public import Draft.Core.GateRowsData.WideTransfer3x3682Locations
+
+@[expose] public section
 
 /-! # Consecutive windows of the physical exceptional boundary -/
 

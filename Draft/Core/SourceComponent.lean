@@ -1,4 +1,8 @@
-import Draft.Core.Induction
+module
+
+public import Draft.Core.Induction
+
+@[expose] public section
 
 /-!
 # Source components of the blocking relation

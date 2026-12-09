@@ -1,4 +1,8 @@
-import Draft.Parts.Obst.Mixed
+module
+
+public import Draft.Parts.Obst.Mixed
+
+@[expose] public section
 
 /-!
 # The cubic graph with inequalities of the least graph

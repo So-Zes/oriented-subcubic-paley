@@ -1,4 +1,8 @@
-import Draft.Core.RunRoute
+module
+
+public import Draft.Core.RunRoute
+
+@[expose] public section
 
 /-!
 # The first three sites of a run route

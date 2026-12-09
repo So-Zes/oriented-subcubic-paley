@@ -1,4 +1,8 @@
-import Draft.Lemmas.L20_SparseInstance
+module
+
+public import Draft.Lemmas.L20_SparseInstance
+
+@[expose] public section
 
 namespace Seven
 

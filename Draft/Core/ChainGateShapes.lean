@@ -1,5 +1,9 @@
-import Draft.Core.ChainPinCounts
-import Draft.Core.GateCases
+module
+
+public import Draft.Core.ChainPinCounts
+public import Draft.Core.GateCases
+
+@[expose] public section
 
 /-! # Which chain clusters can need a gate
 

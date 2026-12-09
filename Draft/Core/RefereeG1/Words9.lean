@@ -1,17 +1,21 @@
-import Draft.Core.GatePublishedPlanRead
-import Draft.Core.GateG1Codes
-import Draft.Core.RefereeG1.Requests9Page0
-import Draft.Core.RefereeG1.Requests9Page1
-import Draft.Core.RefereeG1.Requests9Page2
-import Draft.Core.RefereeG1.Requests9Page3
-import Draft.Core.RefereeG1.Requests9Page4
-import Draft.Core.RefereeG1.Requests9Page5
-import Draft.Core.RefereeG1.Requests9Page6
-import Draft.Core.RefereeG1.Requests9Page7
-import Draft.Core.RefereeG1.Requests9Page8
-import Draft.Core.RefereeG1.Requests9Page9
-import Draft.Core.RefereeG1.Requests9Page10
-import Draft.Core.RefereeG1.Requests9Page11
+module
+
+public import Draft.Core.GatePublishedPlanRead
+public import Draft.Core.GateG1Codes
+public import Draft.Core.RefereeG1.Requests9Page0
+public import Draft.Core.RefereeG1.Requests9Page1
+public import Draft.Core.RefereeG1.Requests9Page2
+public import Draft.Core.RefereeG1.Requests9Page3
+public import Draft.Core.RefereeG1.Requests9Page4
+public import Draft.Core.RefereeG1.Requests9Page5
+public import Draft.Core.RefereeG1.Requests9Page6
+public import Draft.Core.RefereeG1.Requests9Page7
+public import Draft.Core.RefereeG1.Requests9Page8
+public import Draft.Core.RefereeG1.Requests9Page9
+public import Draft.Core.RefereeG1.Requests9Page10
+public import Draft.Core.RefereeG1.Requests9Page11
+
+@[expose] public section
 
 /-! # Published rows on the vertices of one physical gate -/
 

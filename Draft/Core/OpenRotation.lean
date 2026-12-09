@@ -1,5 +1,9 @@
-import Draft.Core.OpenRotationData
-import Draft.Core.OpenRowRules
+module
+
+public import Draft.Core.OpenRotationData
+public import Draft.Core.OpenRowRules
+
+@[expose] public section
 
 /-! # Keeping the surviving A front when a two-arm normalization changes scale -/
 

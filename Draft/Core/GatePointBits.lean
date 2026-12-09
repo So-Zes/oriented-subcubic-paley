@@ -1,4 +1,8 @@
-import Draft.Core.GateDigits
+module
+
+public import Draft.Core.GateDigits
+
+@[expose] public section
 
 /-! # Numerical checks for the single request assigned to an exceptional boundary word -/
 

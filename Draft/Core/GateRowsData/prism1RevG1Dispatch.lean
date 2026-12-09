@@ -1,12 +1,16 @@
-import Draft.Core.GateProbeReading
-import Draft.Core.GateScreenRead
-import Draft.Core.GateG1Supply
-import Draft.Core.GateModeSpanReading
-import Draft.Core.GateSymmetryAttachment
-import Draft.Core.GateRowsData.prism1RevProbeWalks
-import Draft.Core.GateRowsData.prism1RevScreen
-import Draft.Core.GateRowsData.prism1RevModeTable
-import Draft.Core.GateRowsData.prism1RevRenamedG1
+module
+
+public import Draft.Core.GateProbeReading
+public import Draft.Core.GateScreenRead
+public import Draft.Core.GateG1Supply
+public import Draft.Core.GateModeSpanReading
+public import Draft.Core.GateSymmetryAttachment
+public import Draft.Core.GateRowsData.prism1RevProbeWalks
+public import Draft.Core.GateRowsData.prism1RevScreen
+public import Draft.Core.GateRowsData.prism1RevModeTable
+public import Draft.Core.GateRowsData.prism1RevRenamedG1
+
+@[expose] public section
 
 /-! # Physical gate rows from the published and unrestricted numerical cases -/
 

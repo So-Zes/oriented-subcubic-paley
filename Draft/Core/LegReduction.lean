@@ -1,5 +1,9 @@
-import Draft.Core.LegReductionData
-import Draft.Core.SelectedMoves
+module
+
+public import Draft.Core.LegReductionData
+public import Draft.Core.SelectedMoves
+
+@[expose] public section
 
 /-! # Selecting an oriented smaller clustered exterior in a minimal failure -/
 

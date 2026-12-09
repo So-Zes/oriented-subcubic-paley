@@ -1,6 +1,10 @@
-import Draft.Core.GateBitSemantics
-import Draft.Core.GateRequestIndex
-import Draft.Core.GateBoxes
+module
+
+public import Draft.Core.GateBitSemantics
+public import Draft.Core.GateRequestIndex
+public import Draft.Core.GateBoxes
+
+@[expose] public section
 
 /-!
 # Attaching a numerical rectangle row to its numbered gate rules

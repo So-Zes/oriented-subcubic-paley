@@ -1,4 +1,8 @@
-import Draft.Core.RequestPaths
+module
+
+public import Draft.Core.RequestPaths
+
+@[expose] public section
 
 /-!
 # Equal boundary colours force two common neighbours

@@ -1,4 +1,8 @@
-import Draft.Core.RequestAssembly
+module
+
+public import Draft.Core.RequestAssembly
+
+@[expose] public section
 
 /-!
 # Adding disjoint directed requests

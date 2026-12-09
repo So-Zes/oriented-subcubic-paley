@@ -1,6 +1,10 @@
-import Draft.Core.DoubleMinimal
-import Draft.Core.TreeClosure
-import Draft.Parts.Arcs.Sparse
+module
+
+public import Draft.Core.DoubleMinimal
+public import Draft.Core.TreeClosure
+public import Draft.Parts.Arcs.Sparse
+
+@[expose] public section
 
 /-!
 # Colouring the inequality and tree replacements of a four-pole

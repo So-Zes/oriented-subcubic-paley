@@ -1,18 +1,22 @@
-import Draft.Core.GrowthCoverGeometry
-import Draft.Core.GrowthCoverMasks
-import Draft.Core.SquareRequestKeys
-import Draft.Core.GrowthColours0
-import Draft.Core.GrowthColours1
-import Draft.Core.GrowthColours2
-import Draft.Core.GrowthColours3
-import Draft.Core.GrowthColours4
-import Draft.Core.GrowthColours5
-import Draft.Core.GrowthColours6
-import Draft.Core.GrowthColours7
-import Draft.Core.GrownRows0
-import Draft.Core.GrownRows1
-import Draft.Core.GrownRows2
-import Draft.Core.GrownRows3
+module
+
+public import Draft.Core.GrowthCoverGeometry
+public import Draft.Core.GrowthCoverMasks
+public import Draft.Core.SquareRequestKeys
+public import Draft.Core.GrowthColours0
+public import Draft.Core.GrowthColours1
+public import Draft.Core.GrowthColours2
+public import Draft.Core.GrowthColours3
+public import Draft.Core.GrowthColours4
+public import Draft.Core.GrowthColours5
+public import Draft.Core.GrowthColours6
+public import Draft.Core.GrowthColours7
+public import Draft.Core.GrownRows0
+public import Draft.Core.GrownRows1
+public import Draft.Core.GrownRows2
+public import Draft.Core.GrownRows3
+
+@[expose] public section
 
 /-! The secondary strategy together with its explicit extra colours covers every bounded exterior palette. -/
 

@@ -1,5 +1,9 @@
-import Draft.Core.ClusterCrossing
-import Draft.Core.RequestTips
+module
+
+public import Draft.Core.ClusterCrossing
+public import Draft.Core.RequestTips
+
+@[expose] public section
 
 /-!
 # A complete local frame at a thin obstruction vertex

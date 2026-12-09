@@ -1,5 +1,9 @@
-import Draft.Core.GateProbeNumbers
-import Draft.Core.GateRowsData.doubleK4RevScreen
+module
+
+public import Draft.Core.GateProbeNumbers
+public import Draft.Core.GateRowsData.doubleK4RevScreen
+
+@[expose] public section
 
 /-! # Numbered cycle witnesses for the physical gate screen -/
 

@@ -1,6 +1,10 @@
-import Draft.Core.MarkTable
-import Draft.Core.MarkGeometry
-import Draft.Core.RunLift
+module
+
+public import Draft.Core.MarkTable
+public import Draft.Core.MarkGeometry
+public import Draft.Core.RunLift
+
+@[expose] public section
 
 /-!
 # Reading the three-mark certificate in an arbitrary subdivision

@@ -1,4 +1,8 @@
-import Draft.Core.GateStarPlanes
+module
+
+public import Draft.Core.GateStarPlanes
+
+@[expose] public section
 
 /-!
 # A cover on the two first stars of a biclique

@@ -1,4 +1,8 @@
-import Draft.Core.BetaChecks
+module
+
+public import Draft.Core.BetaChecks
+
+@[expose] public section
 
 /-!
 # Seven common four-pair certificates for the open beta boundary

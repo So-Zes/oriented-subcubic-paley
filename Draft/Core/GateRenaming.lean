@@ -1,5 +1,9 @@
-import Draft.Core.GatePatch
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Core.GatePatch
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # Transporting a numbered gate table to a physical placement

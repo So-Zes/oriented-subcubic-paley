@@ -1,6 +1,10 @@
-import Draft.Core.OppositePentagon
-import Draft.Core.LegPorts
-import Draft.Core.RunRoute
+module
+
+public import Draft.Core.OppositePentagon
+public import Draft.Core.LegPorts
+public import Draft.Core.RunRoute
+
+@[expose] public section
 
 /-!
 # The tree sites of a putative opposite run and mark

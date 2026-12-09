@@ -1,4 +1,8 @@
-import Draft.Core.GateModels
+module
+
+public import Draft.Core.GateModels
+
+@[expose] public section
 
 /-! # Packed maps of punctured elementary gates -/
 

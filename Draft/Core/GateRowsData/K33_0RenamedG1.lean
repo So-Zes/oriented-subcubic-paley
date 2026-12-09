@@ -1,17 +1,21 @@
-import Draft.Core.GateRowsData.K33_0Symmetries0
-import Draft.Core.GateRowsData.K33_0Symmetries1
-import Draft.Core.GateRowsData.K33_0Symmetries2
-import Draft.Core.GateRowsData.K33_0Symmetries3
-import Draft.Core.GateRowsData.K33_0Symmetries4
-import Draft.Core.GateRowsData.K33_0Symmetries5
-import Draft.Core.GateRowsData.K33_0Symmetries6
-import Draft.Core.GateRowsData.K33_0Symmetries7
-import Draft.Core.GateRowsData.K33_0Symmetries8
-import Draft.Core.GateRowsData.K33_0Symmetries9
-import Draft.Core.GateRowsData.K33_0Symmetries10
-import Draft.Core.GateRowsData.K33_0Symmetries11
-import Draft.Core.GateRowsData.K33_0Symmetries12
-import Draft.Core.GateRowsData.K33_0Symmetries13
+module
+
+public import Draft.Core.GateRowsData.K33_0Symmetries0
+public import Draft.Core.GateRowsData.K33_0Symmetries1
+public import Draft.Core.GateRowsData.K33_0Symmetries2
+public import Draft.Core.GateRowsData.K33_0Symmetries3
+public import Draft.Core.GateRowsData.K33_0Symmetries4
+public import Draft.Core.GateRowsData.K33_0Symmetries5
+public import Draft.Core.GateRowsData.K33_0Symmetries6
+public import Draft.Core.GateRowsData.K33_0Symmetries7
+public import Draft.Core.GateRowsData.K33_0Symmetries8
+public import Draft.Core.GateRowsData.K33_0Symmetries9
+public import Draft.Core.GateRowsData.K33_0Symmetries10
+public import Draft.Core.GateRowsData.K33_0Symmetries11
+public import Draft.Core.GateRowsData.K33_0Symmetries12
+public import Draft.Core.GateRowsData.K33_0Symmetries13
+
+@[expose] public section
 
 /-! # Complete G1 rows in the other eligible printed order -/
 

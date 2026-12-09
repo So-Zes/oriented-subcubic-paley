@@ -1,4 +1,8 @@
-import Draft.Core.Requests
+module
+
+public import Draft.Core.Requests
+
+@[expose] public section
 
 /-!
 # Two disjoint port requests for the hexagon

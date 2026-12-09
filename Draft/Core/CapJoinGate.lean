@@ -1,5 +1,9 @@
-import Draft.Core.JoinColours
-import Draft.Core.JoinGates
+module
+
+public import Draft.Core.JoinColours
+public import Draft.Core.JoinGates
+
+@[expose] public section
 
 /-! # Restoring a joined pair of tight caps in the original reduction
 

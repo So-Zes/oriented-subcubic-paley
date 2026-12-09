@@ -1,7 +1,11 @@
-import Draft.Core.GateRowsData.WideTransfer3x2938Join
-import Draft.Core.GateRowsData.alpha1betaModesPart6
-import Draft.Core.GateRowsData.beta1betaModesPart3
-import Draft.Core.GateTransferReceipt
+module
+
+public import Draft.Core.GateRowsData.WideTransfer3x2938Join
+public import Draft.Core.GateRowsData.alpha1betaModesPart6
+public import Draft.Core.GateRowsData.beta1betaModesPart3
+public import Draft.Core.GateTransferReceipt
+
+@[expose] public section
 
 /-! # Rule maps and permuted exception indices on the printed elementary gate -/
 

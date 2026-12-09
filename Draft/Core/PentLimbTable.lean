@@ -1,39 +1,43 @@
-import Draft.Core.PentLimbReading
-import Draft.Core.LimbTable
-import Draft.Core.PentLimbDenseIndex
-import Draft.Core.PentLimbWideIndex
-import Draft.Core.PentLimbRows0
-import Draft.Core.PentLimbRows1
-import Draft.Core.PentLimbRows2
-import Draft.Core.PentLimbRows3
-import Draft.Core.PentLimbRows4
-import Draft.Core.PentLimbRows5
-import Draft.Core.PentLimbRows6
-import Draft.Core.PentLimbRows7
-import Draft.Core.PentLimbRows8
-import Draft.Core.PentLimbRows9
-import Draft.Core.PentLimbRows10
-import Draft.Core.PentLimbRows11
-import Draft.Core.PentLimbRows12
-import Draft.Core.PentLimbRows13
-import Draft.Core.PentLimbRows14
-import Draft.Core.PentLimbRows15
-import Draft.Core.PentLimbRows16
-import Draft.Core.PentLimbRows17
-import Draft.Core.PentLimbRows18
-import Draft.Core.PentLimbRows19
-import Draft.Core.PentLimbRows20
-import Draft.Core.PentLimbRows21
-import Draft.Core.PentLimbRows22
-import Draft.Core.PentLimbRows23
-import Draft.Core.PentLimbRows24
-import Draft.Core.PentLimbRows25
-import Draft.Core.PentLimbRows26
-import Draft.Core.PentLimbRows27
-import Draft.Core.PentLimbRows28
-import Draft.Core.PentLimbRows29
-import Draft.Core.PentLimbRows30
-import Draft.Core.PentLimbRows31
+module
+
+public import Draft.Core.PentLimbReading
+public import Draft.Core.LimbTable
+public import Draft.Core.PentLimbDenseIndex
+public import Draft.Core.PentLimbWideIndex
+public import Draft.Core.PentLimbRows0
+public import Draft.Core.PentLimbRows1
+public import Draft.Core.PentLimbRows2
+public import Draft.Core.PentLimbRows3
+public import Draft.Core.PentLimbRows4
+public import Draft.Core.PentLimbRows5
+public import Draft.Core.PentLimbRows6
+public import Draft.Core.PentLimbRows7
+public import Draft.Core.PentLimbRows8
+public import Draft.Core.PentLimbRows9
+public import Draft.Core.PentLimbRows10
+public import Draft.Core.PentLimbRows11
+public import Draft.Core.PentLimbRows12
+public import Draft.Core.PentLimbRows13
+public import Draft.Core.PentLimbRows14
+public import Draft.Core.PentLimbRows15
+public import Draft.Core.PentLimbRows16
+public import Draft.Core.PentLimbRows17
+public import Draft.Core.PentLimbRows18
+public import Draft.Core.PentLimbRows19
+public import Draft.Core.PentLimbRows20
+public import Draft.Core.PentLimbRows21
+public import Draft.Core.PentLimbRows22
+public import Draft.Core.PentLimbRows23
+public import Draft.Core.PentLimbRows24
+public import Draft.Core.PentLimbRows25
+public import Draft.Core.PentLimbRows26
+public import Draft.Core.PentLimbRows27
+public import Draft.Core.PentLimbRows28
+public import Draft.Core.PentLimbRows29
+public import Draft.Core.PentLimbRows30
+public import Draft.Core.PentLimbRows31
+
+@[expose] public section
 
 /-! All 128 orientations of a three-site limb. -/
 

@@ -1,5 +1,9 @@
-import Draft.Core.OverlapGeometry
-import Draft.Core.OverlapTable
+module
+
+public import Draft.Core.OverlapGeometry
+public import Draft.Core.OverlapTable
+
+@[expose] public section
 
 /-! # Pentagons in a least failure cannot share an edge -/
 

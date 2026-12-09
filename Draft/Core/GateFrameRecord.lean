@@ -1,6 +1,10 @@
-import Draft.Parts.Kernel.Rows
-import Draft.Core.GatePrintedModels
-import Draft.Core.GateStarPaintable
+module
+
+public import Draft.Parts.Kernel.Rows
+public import Draft.Core.GatePrintedModels
+public import Draft.Core.GateStarPaintable
+
+@[expose] public section
 
 /-! # Checking the printed rules of a biclique frame before importing graph geometry -/
 

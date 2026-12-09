@@ -1,10 +1,14 @@
-import Draft.Core.WindowRows0
-import Draft.Core.WindowRows1
-import Draft.Core.WindowRows2
-import Draft.Core.WindowRows3
-import Draft.Core.WindowRows4
-import Draft.Core.WindowRows5
-import Draft.Core.WindowRows6
+module
+
+public import Draft.Core.WindowRows0
+public import Draft.Core.WindowRows1
+public import Draft.Core.WindowRows2
+public import Draft.Core.WindowRows3
+public import Draft.Core.WindowRows4
+public import Draft.Core.WindowRows5
+public import Draft.Core.WindowRows6
+
+@[expose] public section
 
 /-! Complete window certificate for the clean cycle in §9.2. -/
 

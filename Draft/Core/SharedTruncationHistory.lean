@@ -1,7 +1,11 @@
-import Draft.Core.SharedTruncatedPhysical
-import Draft.Core.IndexedGap
-import Draft.Core.LeafRunGroups
-import Draft.Core.WordLinkCover
+module
+
+public import Draft.Core.SharedTruncatedPhysical
+public import Draft.Core.IndexedGap
+public import Draft.Core.LeafRunGroups
+public import Draft.Core.WordLinkCover
+
+@[expose] public section
 
 /-! # Feeding completed runs and a retained shared arm to the E suffix -/
 

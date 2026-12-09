@@ -1,7 +1,11 @@
-import Draft.Core.DoubleMinimal
-import Draft.Core.TreeClosure
-import Draft.Core.SquareStrategies
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Core.DoubleMinimal
+public import Draft.Core.TreeClosure
+public import Draft.Core.SquareStrategies
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # Signed binary-tree replacements

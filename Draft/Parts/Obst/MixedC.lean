@@ -1,4 +1,8 @@
-import Draft.Parts.Obst.MixedB
+module
+
+public import Draft.Parts.Obst.MixedB
+
+@[expose] public section
 
 /-!
 # The cubic graph with inequalities: cuts and minimality

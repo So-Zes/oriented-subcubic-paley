@@ -1,4 +1,8 @@
-import Draft.Parts.Kernel.Slice
+module
+
+public import Draft.Parts.Kernel.Slice
+
+@[expose] public section
 
 /-!
 # The three-sum of K4 and the cube

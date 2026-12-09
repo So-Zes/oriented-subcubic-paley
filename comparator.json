@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "OrientedSubcubic.hom_to_paley_iff",
+    "OrientedSubcubic.cubic_c4c_maps_to_paley",
+    "OrientedSubcubic.seven_colouring_three_edge_connected_cubic",
+    "OrientedSubcubic.seven_colouring_no_triangle_no_K23"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

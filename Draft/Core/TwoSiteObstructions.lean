@@ -1,6 +1,10 @@
-import Draft.Core.TwoSiteTransfer
-import Draft.Core.TwoSiteModels
-import Draft.Core.FourMarks
+module
+
+public import Draft.Core.TwoSiteTransfer
+public import Draft.Core.TwoSiteModels
+public import Draft.Core.FourMarks
+
+@[expose] public section
 
 /-!
 # Two adjacent sites and at most four marked arms

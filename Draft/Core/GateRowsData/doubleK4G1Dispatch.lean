@@ -1,10 +1,14 @@
-import Draft.Core.GateProbeReading
-import Draft.Core.GateScreenRead
-import Draft.Core.GateG1Supply
-import Draft.Core.GateModeSpanReading
-import Draft.Core.GateRowsData.doubleK4ProbeWalks
-import Draft.Core.GateRowsData.doubleK4Screen
-import Draft.Core.GateRowsData.doubleK4ModeTable
+module
+
+public import Draft.Core.GateProbeReading
+public import Draft.Core.GateScreenRead
+public import Draft.Core.GateG1Supply
+public import Draft.Core.GateModeSpanReading
+public import Draft.Core.GateRowsData.doubleK4ProbeWalks
+public import Draft.Core.GateRowsData.doubleK4Screen
+public import Draft.Core.GateRowsData.doubleK4ModeTable
+
+@[expose] public section
 
 /-! # Physical gate rows from the published and unrestricted numerical cases -/
 

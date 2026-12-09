@@ -1,5 +1,9 @@
-import Draft.Core.TwoTreeRestore
-import Draft.Core.TwoSiteObstructions
+module
+
+public import Draft.Core.TwoTreeRestore
+public import Draft.Core.TwoSiteObstructions
+
+@[expose] public section
 
 /-!
 # Exclusion of the two-site closed tree

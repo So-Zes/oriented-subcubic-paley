@@ -1,6 +1,10 @@
-import Draft.Core.SelectedPairs
-import Draft.Core.MoveDegree
-import Draft.Core.MoveOpposition
+module
+
+public import Draft.Core.SelectedPairs
+public import Draft.Core.MoveDegree
+public import Draft.Core.MoveOpposition
+
+@[expose] public section
 
 /-! # Orientation and degree of the selected exterior -/
 

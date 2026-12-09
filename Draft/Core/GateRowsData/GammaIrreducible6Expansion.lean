@@ -1,6 +1,10 @@
-import Draft.Core.GateScale
-import Draft.Core.GateRowsData.GammaIrreducible6Expanded
-import Draft.Core.GateRowsData.GammaIrreducible6Modes
+module
+
+public import Draft.Core.GateScale
+public import Draft.Core.GateRowsData.GammaIrreducible6Expanded
+public import Draft.Core.GateRowsData.GammaIrreducible6Modes
+
+@[expose] public section
 
 /-! # The explicitly printed exceptional words under the two palette multipliers -/
 

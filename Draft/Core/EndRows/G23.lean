@@ -1,4 +1,8 @@
-import Draft.Core.EndGateFastView
+module
+
+public import Draft.Core.EndGateFastView
+
+@[expose] public section
 
 /-! # Difference and tip slices for tight ends 58 through 59 -/
 

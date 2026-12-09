@@ -1,5 +1,9 @@
-import Draft.Core.GateBits
-import Draft.Core.GateReading
+module
+
+public import Draft.Core.GateBits
+public import Draft.Core.GateReading
+
+@[expose] public section
 
 /-!
 # Reading fixed and free directions in the numerical gate checker

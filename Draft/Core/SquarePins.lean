@@ -1,5 +1,9 @@
-import Draft.Core.CapSpine
-import Draft.Core.CapEffective
+module
+
+public import Draft.Core.CapSpine
+public import Draft.Core.CapEffective
+
+@[expose] public section
 
 /-! # An intervening square contributes an additional effective pin
 

@@ -1,5 +1,9 @@
-import Draft.Core.ShapeNames
-import Draft.Core.EndPieces
+module
+
+public import Draft.Core.ShapeNames
+public import Draft.Core.EndPieces
+
+@[expose] public section
 
 /-!
 # Models for the two short closures of a chain

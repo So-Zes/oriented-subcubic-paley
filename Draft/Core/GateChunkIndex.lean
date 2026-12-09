@@ -1,5 +1,9 @@
-import Draft.Core.GateChunkBits
-import Draft.Core.GateBitSemantics
+module
+
+public import Draft.Core.GateChunkBits
+public import Draft.Core.GateBitSemantics
+
+@[expose] public section
 
 /-!
 # Splitting an actual boundary index at a fixed prefix length

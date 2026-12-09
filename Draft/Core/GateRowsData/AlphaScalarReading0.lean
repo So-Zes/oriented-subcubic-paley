@@ -1,12 +1,16 @@
-import Draft.Core.GateRowsData.AlphaScalarReceipts0
-import Draft.Core.GateRowsData.AlphaScalarReceipts1
-import Draft.Core.GateRowsData.AlphaScalarReceipts2
-import Draft.Core.GateRowsData.AlphaScalarReceipts3
-import Draft.Core.GateRowsData.AlphaScalarReceipts4
-import Draft.Core.GateRowsData.AlphaScalarReceipts5
-import Draft.Core.GateRowsData.AlphaScalarReceipts6
-import Draft.Core.GateRowsData.AlphaScalarReceipts7
-import Draft.Core.GateScalarReading
+module
+
+public import Draft.Core.GateRowsData.AlphaScalarReceipts0
+public import Draft.Core.GateRowsData.AlphaScalarReceipts1
+public import Draft.Core.GateRowsData.AlphaScalarReceipts2
+public import Draft.Core.GateRowsData.AlphaScalarReceipts3
+public import Draft.Core.GateRowsData.AlphaScalarReceipts4
+public import Draft.Core.GateRowsData.AlphaScalarReceipts5
+public import Draft.Core.GateRowsData.AlphaScalarReceipts6
+public import Draft.Core.GateRowsData.AlphaScalarReceipts7
+public import Draft.Core.GateScalarReading
+
+@[expose] public section
 
 /-! # Reading the checked alpha placements on a numbered stencil -/
 

@@ -1,6 +1,10 @@
-import Draft.Core.ThreeLimb
-import Draft.Core.DoubleMasks
-import Draft.Core.BoundaryArcs
+module
+
+public import Draft.Core.ThreeLimb
+public import Draft.Core.DoubleMasks
+public import Draft.Core.BoundaryArcs
+
+@[expose] public section
 
 /-!
 # Extension over the two pentagons

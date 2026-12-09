@@ -1,8 +1,12 @@
-import Draft.Core.GateRowsData.K33_1ProbeWalks
-import Draft.Core.GateProbeReading
-import Draft.Core.GateScreenRead
-import Draft.Core.BicliqueFrameReading
-import Draft.Core.GateRowsData.K33_1FrameTables
+module
+
+public import Draft.Core.GateRowsData.K33_1ProbeWalks
+public import Draft.Core.GateProbeReading
+public import Draft.Core.GateScreenRead
+public import Draft.Core.BicliqueFrameReading
+public import Draft.Core.GateRowsData.K33_1FrameTables
+
+@[expose] public section
 
 /-! # The common graph reader for every numerical placement of one biclique -/
 

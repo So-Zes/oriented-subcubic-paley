@@ -1,5 +1,9 @@
-import Draft.Core.BoundedGraphList
-import Draft.Core.SmallTemplate
+module
+
+public import Draft.Core.BoundedGraphList
+public import Draft.Core.SmallTemplate
+
+@[expose] public section
 
 /-!
 # The full cubic completions and the excluded dense subdrawings

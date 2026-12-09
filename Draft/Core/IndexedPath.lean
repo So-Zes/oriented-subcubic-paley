@@ -1,4 +1,8 @@
-import Draft.Core.PathDrawing
+module
+
+public import Draft.Core.PathDrawing
+
+@[expose] public section
 
 /-!
 # A track indexed in order along a path

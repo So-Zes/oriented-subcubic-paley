@@ -1,4 +1,8 @@
-import Draft.Core.GateRowsData.doubleK4RevSymmetries0
+module
+
+public import Draft.Core.GateRowsData.doubleK4RevSymmetries0
+
+@[expose] public section
 
 /-! # Complete G1 rows in the other eligible printed order -/
 

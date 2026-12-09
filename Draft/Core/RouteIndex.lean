@@ -1,4 +1,8 @@
-import Draft.Core.TreeExtension
+module
+
+public import Draft.Core.TreeExtension
+
+@[expose] public section
 
 /-!
 # Indexing a simple induced route and recovering its three incidences

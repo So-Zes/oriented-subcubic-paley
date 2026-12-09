@@ -1,4 +1,8 @@
-import Draft.Parts.Basic
+module
+
+public import Draft.Parts.Basic
+
+@[expose] public section
 
 /-!
 # Contract (interface file, frozen)

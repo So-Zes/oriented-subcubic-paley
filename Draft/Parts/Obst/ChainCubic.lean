@@ -1,6 +1,10 @@
-import Draft.Parts.Obst.SecondB
-import Draft.Parts.Obst.Classify
-import Draft.Parts.Obst.MilestoneA
+module
+
+public import Draft.Parts.Obst.SecondB
+public import Draft.Parts.Obst.Classify
+public import Draft.Parts.Obst.MilestoneA
+
+@[expose] public section
 
 /-!
 # A chain inside a cubic graph without small cuts

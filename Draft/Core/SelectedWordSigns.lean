@@ -1,4 +1,8 @@
-import Draft.Core.SelectedWordOrder
+module
+
+public import Draft.Core.SelectedWordOrder
+
+@[expose] public section
 
 /-! # The physical signs on a complete or truncated word
 

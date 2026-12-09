@@ -1,6 +1,10 @@
-import Draft.Core.GateModeSpanRecord
-import Draft.Core.GateRowsData.cubeBook10
-import Draft.Core.GateRowsData.cubeBook11
+module
+
+public import Draft.Core.GateModeSpanRecord
+public import Draft.Core.GateRowsData.cubeBook10
+public import Draft.Core.GateRowsData.cubeBook11
+
+@[expose] public section
 
 /-! # Complete prefix spans for the unrestricted physical gates -/
 

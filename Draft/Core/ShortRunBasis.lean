@@ -1,5 +1,9 @@
-import Draft.Core.TwoOpenClosing
-import Draft.Core.WordSymmetry
+module
+
+public import Draft.Core.TwoOpenClosing
+public import Draft.Core.WordSymmetry
+
+@[expose] public section
 
 /-! # Closing either initial run in the fixed coordinates of its companion
 

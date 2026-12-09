@@ -1,4 +1,8 @@
-import Draft.Core.MovePaths
+module
+
+public import Draft.Core.MovePaths
+
+@[expose] public section
 
 /-! # Lifting a two-edge limb of a cap
 

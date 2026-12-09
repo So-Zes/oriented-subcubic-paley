@@ -1,5 +1,9 @@
-import Draft.Core.GatePatch
-import Draft.Core.ClusterReduction
+module
+
+public import Draft.Core.GatePatch
+public import Draft.Core.ClusterReduction
+
+@[expose] public section
 
 /-!
 # From the local gate certificates to G1--G4

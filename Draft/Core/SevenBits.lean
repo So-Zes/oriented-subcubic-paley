@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-! # Packing the seven orientations of a small pentagon chart -/
 

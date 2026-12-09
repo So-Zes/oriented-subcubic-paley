@@ -1,4 +1,8 @@
-import Draft.Core.BetaChecks
+module
+
+public import Draft.Core.BetaChecks
+
+@[expose] public section
 
 /-! The six-bit witnesses for the two ways a square can meet the beta tips. -/
 

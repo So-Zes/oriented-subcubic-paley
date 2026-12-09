@@ -1,5 +1,9 @@
-import Draft.Core.ChainGateShapes
-import Draft.Core.TightCaps
+module
+
+public import Draft.Core.ChainGateShapes
+public import Draft.Core.TightCaps
+
+@[expose] public section
 
 /-! # The reduced input for the two-cap gate rows
 

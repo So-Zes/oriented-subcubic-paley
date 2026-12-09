@@ -1,13 +1,17 @@
-import Draft.Core.OneOpenForkCheck
-import Draft.Core.OpenRowRules
-import Draft.Core.OneOpenForks0
-import Draft.Core.OneOpenForks1
-import Draft.Core.OneOpenForks2
-import Draft.Core.OneOpenForks3
-import Draft.Core.OneOpenForks4
-import Draft.Core.OneOpenForks5
-import Draft.Core.OneOpenForks6
-import Draft.Core.OneOpenForks7
+module
+
+public import Draft.Core.OneOpenForkCheck
+public import Draft.Core.OpenRowRules
+public import Draft.Core.OneOpenForks0
+public import Draft.Core.OneOpenForks1
+public import Draft.Core.OneOpenForks2
+public import Draft.Core.OneOpenForks3
+public import Draft.Core.OneOpenForks4
+public import Draft.Core.OneOpenForks5
+public import Draft.Core.OneOpenForks6
+public import Draft.Core.OneOpenForks7
+
+@[expose] public section
 
 /-!
 # Gluing one-open word fronts on both sides of a retained branch

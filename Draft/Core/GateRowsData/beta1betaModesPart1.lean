@@ -1,11 +1,15 @@
-import Draft.Core.GateRowsData.beta1betaGroup10Modes
-import Draft.Core.GateRowsData.beta1betaGroup11Modes
-import Draft.Core.GateRowsData.beta1betaGroup12Modes
-import Draft.Core.GateRowsData.beta1betaGroup13Modes
-import Draft.Core.GateRowsData.beta1betaGroup14Modes
-import Draft.Core.GateRowsData.beta1betaGroup15Modes
-import Draft.Core.GateRowsData.beta1betaGroup8Modes
-import Draft.Core.GateRowsData.beta1betaGroup9Modes
+module
+
+public import Draft.Core.GateRowsData.beta1betaGroup10Modes
+public import Draft.Core.GateRowsData.beta1betaGroup11Modes
+public import Draft.Core.GateRowsData.beta1betaGroup12Modes
+public import Draft.Core.GateRowsData.beta1betaGroup13Modes
+public import Draft.Core.GateRowsData.beta1betaGroup14Modes
+public import Draft.Core.GateRowsData.beta1betaGroup15Modes
+public import Draft.Core.GateRowsData.beta1betaGroup8Modes
+public import Draft.Core.GateRowsData.beta1betaGroup9Modes
+
+@[expose] public section
 
 /-! # Names of the numbered prefix rows in the two-tip model -/
 

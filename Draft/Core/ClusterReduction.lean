@@ -1,5 +1,9 @@
-import Draft.Core.HitClusters
-import Draft.Core.PinGates
+module
+
+public import Draft.Core.HitClusters
+public import Draft.Core.PinGates
+
+@[expose] public section
 
 /-!
 # The clustered reductions of a tree path

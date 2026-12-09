@@ -1,5 +1,9 @@
-import Draft.Core.FourPole
-import Draft.Core.SingleInequality
+module
+
+public import Draft.Core.FourPole
+public import Draft.Core.SingleInequality
+
+@[expose] public section
 
 /-!
 # The sparsity count for two inequality paths

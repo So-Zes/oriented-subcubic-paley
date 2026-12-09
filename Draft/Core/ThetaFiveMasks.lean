@@ -1,6 +1,10 @@
-import Draft.Core.LimbMasks
-import Draft.Core.BoundaryArcs
-import Draft.Core.SinglePairPlan
+module
+
+public import Draft.Core.LimbMasks
+public import Draft.Core.BoundaryArcs
+public import Draft.Core.SinglePairPlan
+
+@[expose] public section
 
 /-!
 # Boundary masks of the five-port theta

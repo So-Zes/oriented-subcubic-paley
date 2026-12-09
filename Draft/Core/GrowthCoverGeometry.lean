@@ -1,4 +1,8 @@
-import Draft.Core.BoundedMenuMasks
+module
+
+public import Draft.Core.BoundedMenuMasks
+
+@[expose] public section
 
 /-! Reading the six explicit new colours and undoing the normalization of the first boundary site. -/
 

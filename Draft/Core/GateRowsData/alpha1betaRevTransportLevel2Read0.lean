@@ -1,6 +1,10 @@
-import Draft.Core.GateAlphaReversal
-import Draft.Core.GateRowsData.alpha1betaRevModes
-import Draft.Core.GateRowsData.alpha1betaTransportLevel1Read0
+module
+
+public import Draft.Core.GateAlphaReversal
+public import Draft.Core.GateRowsData.alpha1betaRevModes
+public import Draft.Core.GateRowsData.alpha1betaTransportLevel1Read0
+
+@[expose] public section
 
 /-! # Applying the printed transformations to the elementary gate -/
 

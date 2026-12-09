@@ -1,4 +1,8 @@
-import Draft.Core.GrownCheck
+module
+
+public import Draft.Core.GrownCheck
+
+@[expose] public section
 
 /-!
 # Requested arcs and their two free directions

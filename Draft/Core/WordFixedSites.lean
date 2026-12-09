@@ -1,6 +1,10 @@
-import Draft.Core.WordSiteStars
-import Draft.Core.WordCutIndices
-import Draft.Core.MoveWords
+module
+
+public import Draft.Core.WordSiteStars
+public import Draft.Core.WordCutIndices
+public import Draft.Core.MoveWords
+
+@[expose] public section
 
 /-! # The physical fixed contacts of a selected word
 

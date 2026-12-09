@@ -1,5 +1,9 @@
-import Draft.Core.GateComputedColumn
-import Draft.Core.GateRankedSpan
+module
+
+public import Draft.Core.GateComputedColumn
+public import Draft.Core.GateRankedSpan
+
+@[expose] public section
 
 /-! # The three scalar orbits of the leading run in tetrahedron 527 -/
 

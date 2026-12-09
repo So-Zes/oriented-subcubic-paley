@@ -1,5 +1,9 @@
-import Draft.Core.CapGateColours
-import Draft.Core.GammaPins
+module
+
+public import Draft.Core.CapGateColours
+public import Draft.Core.GammaPins
+
+@[expose] public section
 
 /-! # Normalized physical ends in a saturated two-cap cluster
 

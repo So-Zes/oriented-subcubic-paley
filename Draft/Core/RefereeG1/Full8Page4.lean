@@ -1,5 +1,9 @@
-import Draft.Core.GatePublishedFull
-import Draft.Parts.Tables.GateG1_48
+module
+
+public import Draft.Core.GatePublishedFull
+public import Draft.Parts.Tables.GateG1_48
+
+@[expose] public section
 
 /-! # Published coverage for unrestricted numbered gate rows -/
 

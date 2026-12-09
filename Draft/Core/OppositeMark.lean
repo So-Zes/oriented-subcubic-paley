@@ -1,5 +1,9 @@
-import Draft.Core.PentTrackRequest
-import Draft.Core.TreeReversal
+module
+
+public import Draft.Core.PentTrackRequest
+public import Draft.Core.TreeReversal
+
+@[expose] public section
 
 /-!
 # A run arc and a mark cannot be opposite

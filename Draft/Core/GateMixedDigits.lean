@@ -1,4 +1,8 @@
-import Draft.Core.GateDigits
+module
+
+public import Draft.Core.GateDigits
+
+@[expose] public section
 
 /-! # Mixed-radix coordinates of an arbitrary in-range boundary index -/
 

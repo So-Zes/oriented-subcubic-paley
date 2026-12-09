@@ -1,5 +1,9 @@
-import Draft.Core.GateCoreCopies
-import Draft.Core.GateActualNames
+module
+
+public import Draft.Core.GateCoreCopies
+public import Draft.Core.GateActualNames
+
+@[expose] public section
 
 /-!
 # The numbered gate stencil of an actual elementary cluster

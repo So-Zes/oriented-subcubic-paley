@@ -1,5 +1,9 @@
-import Draft.Parts.Obst.Inv
-import Draft.Parts.Obst.Beta
+module
+
+public import Draft.Parts.Obst.Inv
+public import Draft.Parts.Obst.Beta
+
+@[expose] public section
 
 /-!
 # Members of the list in cubic graphs without small cuts

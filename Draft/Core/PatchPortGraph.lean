@@ -1,5 +1,9 @@
-import Draft.Core.PatchFault
-import Draft.Core.DoubleQuery
+module
+
+public import Draft.Core.PatchFault
+public import Draft.Core.DoubleQuery
+
+@[expose] public section
 
 /-!
 # Graphs disclosed by a boundary strategy

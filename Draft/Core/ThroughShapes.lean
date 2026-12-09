@@ -1,4 +1,8 @@
-import Draft.Core.ThroughFrameCheck
+module
+
+public import Draft.Core.ThroughFrameCheck
+
+@[expose] public section
 
 /-! The distinct unoriented supports of the signed obstruction models. -/
 

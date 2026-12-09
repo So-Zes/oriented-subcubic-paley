@@ -1,4 +1,8 @@
-import Draft.Core.HexTrackShore
+module
+
+public import Draft.Core.HexTrackShore
+
+@[expose] public section
 
 /-!
 # Realizing the exterior requests of all hexagon cases

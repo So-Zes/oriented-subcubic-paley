@@ -1,4 +1,8 @@
-import Draft.Core.BetaTranslate
+module
+
+public import Draft.Core.BetaTranslate
+
+@[expose] public section
 
 /-!
 # Colouring a beta patch with identified boundary sites

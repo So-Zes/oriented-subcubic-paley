@@ -1,5 +1,9 @@
-import Draft.Core.WordTables.E1Data
-import Draft.Core.PairedRowBlocks
+module
+
+public import Draft.Core.WordTables.E1Data
+public import Draft.Core.PairedRowBlocks
+
+@[expose] public section
 
 /-! Transition and terminal checks in block 9 of the E family at port 1. -/
 

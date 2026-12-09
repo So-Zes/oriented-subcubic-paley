@@ -1,4 +1,8 @@
-import Draft.Core.ExteriorIndex
+module
+
+public import Draft.Core.ExteriorIndex
+
+@[expose] public section
 
 /-! The numeric keys of the certified exterior drawings. -/
 

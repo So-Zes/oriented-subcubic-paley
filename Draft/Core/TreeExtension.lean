@@ -1,4 +1,8 @@
-import Draft.Core.RouteGeometry
+module
+
+public import Draft.Core.RouteGeometry
+
+@[expose] public section
 
 /-!
 # Extending simple routes in the finite blocking tree

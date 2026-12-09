@@ -1,9 +1,13 @@
-import Draft.Core.GatePackedModel
-import Draft.Core.GateRowsData.Compact2Level0Part2
-import Draft.Core.GateRowsData.Compact2Level0Part5
-import Draft.Core.GateRowsData.Compact2Level0Part6
-import Draft.Core.GateRowsData.gamma0betaModes
-import Draft.Core.GateSuppressedTable
+module
+
+public import Draft.Core.GatePackedModel
+public import Draft.Core.GateRowsData.Compact2Level0Part2
+public import Draft.Core.GateRowsData.Compact2Level0Part5
+public import Draft.Core.GateRowsData.Compact2Level0Part6
+public import Draft.Core.GateRowsData.gamma0betaModes
+public import Draft.Core.GateSuppressedTable
+
+@[expose] public section
 
 /-! # Coverage of the elementary signed stencils -/
 

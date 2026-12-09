@@ -1,7 +1,11 @@
-import Draft.Core.GateFrameAttachment
-import Draft.Core.GateSymmetryAttachment
-import Draft.Core.GateG1Supply
-import Draft.Core.GateRowsData.BicliquePlacementIndex
+module
+
+public import Draft.Core.GateFrameAttachment
+public import Draft.Core.GateSymmetryAttachment
+public import Draft.Core.GateG1Supply
+public import Draft.Core.GateRowsData.BicliquePlacementIndex
+
+@[expose] public section
 
 /-! # Reading the screened placements of the two directed bicliques
 

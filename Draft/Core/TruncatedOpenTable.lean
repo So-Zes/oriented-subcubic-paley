@@ -1,4 +1,8 @@
-import Draft.Core.TruncatedRowChecks
+module
+
+public import Draft.Core.TruncatedRowChecks
+
+@[expose] public section
 
 /-! # Reading the checked representatives for a fixed suffix -/
 

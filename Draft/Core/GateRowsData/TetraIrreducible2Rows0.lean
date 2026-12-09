@@ -1,7 +1,11 @@
-import Draft.Core.GateComputedColumn
-import Draft.Core.GateRankedSpan
-import Draft.Core.GateRowsData.TetraIrreducible2Modes
-import Draft.Core.GateRowsData.TetraPrefixLists
+module
+
+public import Draft.Core.GateComputedColumn
+public import Draft.Core.GateRankedSpan
+public import Draft.Core.GateRowsData.TetraIrreducible2Modes
+public import Draft.Core.GateRowsData.TetraPrefixLists
+
+@[expose] public section
 
 /-! # Scalar-representative centre-word blocks -/
 

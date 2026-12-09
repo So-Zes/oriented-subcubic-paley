@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-! Finite contact masks for the four- and six-port through frames. -/
 

@@ -1,7 +1,11 @@
-import Draft.Core.ThroughColourMasks
-import Draft.Core.ThroughArm
-import Draft.Core.OverlapPalette
-import Draft.Core.ThetaFiveMasks
+module
+
+public import Draft.Core.ThroughColourMasks
+public import Draft.Core.ThroughArm
+public import Draft.Core.OverlapPalette
+public import Draft.Core.ThetaFiveMasks
+
+@[expose] public section
 
 /-!
 # The three kinds of through-pentagon boundary certificates

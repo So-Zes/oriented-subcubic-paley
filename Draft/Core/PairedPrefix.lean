@@ -1,5 +1,9 @@
-import Draft.Core.ClosedRunPrefix
-import Draft.Core.ShortRunBasis
+module
+
+public import Draft.Core.ClosedRunPrefix
+public import Draft.Core.ShortRunBasis
+
+@[expose] public section
 
 /-! # Reading both starting arms up to their first closing site -/
 

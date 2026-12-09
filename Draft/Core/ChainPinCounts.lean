@@ -1,4 +1,8 @@
-import Draft.Core.SquarePins
+module
+
+public import Draft.Core.SquarePins
+
+@[expose] public section
 
 /-! # Counting effective moves on an entire paired chain
 

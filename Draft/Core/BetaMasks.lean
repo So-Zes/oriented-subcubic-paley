@@ -1,5 +1,9 @@
-import Draft.Core.BetaChart
-import Draft.Core.GrownCheck
+module
+
+public import Draft.Core.BetaChart
+public import Draft.Core.GrownCheck
+
+@[expose] public section
 
 /-!
 # The beta-patch pair relations

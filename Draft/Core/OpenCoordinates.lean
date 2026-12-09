@@ -1,5 +1,9 @@
-import Draft.Core.OrdinaryWordSegment
-import Draft.Core.TruncatedFixedSites
+module
+
+public import Draft.Core.OrdinaryWordSegment
+public import Draft.Core.TruncatedFixedSites
+
+@[expose] public section
 
 /-! # Locating every open letter along the selected path -/
 

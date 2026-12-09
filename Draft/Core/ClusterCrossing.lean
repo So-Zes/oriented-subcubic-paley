@@ -1,5 +1,9 @@
-import Draft.Core.CriticalObstructions
-import Draft.Core.ObstructionShore
+module
+
+public import Draft.Core.CriticalObstructions
+public import Draft.Core.ObstructionShore
+
+@[expose] public section
 
 /-!
 # A second obstruction crossing a shore

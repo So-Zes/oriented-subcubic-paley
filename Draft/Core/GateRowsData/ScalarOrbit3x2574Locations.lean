@@ -1,4 +1,8 @@
-import Draft.Core.GatePackedTransfer
+module
+
+public import Draft.Core.GatePackedTransfer
+
+@[expose] public section
 
 /-! # The indices of all three physical colour multipliers -/
 

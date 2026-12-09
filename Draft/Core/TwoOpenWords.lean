@@ -1,5 +1,9 @@
-import Draft.Core.PairRowRules
-import Draft.Core.OneOpenTransfer
+module
+
+public import Draft.Core.PairRowRules
+public import Draft.Core.OneOpenTransfer
+
+@[expose] public section
 
 /-! # Nine actual colour sets for two unclosed path arms -/
 

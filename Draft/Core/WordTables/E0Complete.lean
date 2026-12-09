@@ -1,21 +1,25 @@
-import Draft.Core.WordTables.E0Rows0
-import Draft.Core.WordTables.E0Rows1
-import Draft.Core.WordTables.E0Rows2
-import Draft.Core.WordTables.E0Rows3
-import Draft.Core.WordTables.E0Rows4
-import Draft.Core.WordTables.E0Rows5
-import Draft.Core.WordTables.E0Rows6
-import Draft.Core.WordTables.E0Rows7
-import Draft.Core.WordTables.E0Rows8
-import Draft.Core.WordTables.E0Rows9
-import Draft.Core.WordTables.E0Rows10
-import Draft.Core.WordTables.E0Rows11
-import Draft.Core.WordTables.E0Rows12
-import Draft.Core.WordTables.E0Rows13
-import Draft.Core.WordTables.E0Rows14
-import Draft.Core.WordTables.E0Rows15
-import Draft.Core.WordTables.E0Rows16
-import Draft.Core.WordTables.E0Rows17
+module
+
+public import Draft.Core.WordTables.E0Rows0
+public import Draft.Core.WordTables.E0Rows1
+public import Draft.Core.WordTables.E0Rows2
+public import Draft.Core.WordTables.E0Rows3
+public import Draft.Core.WordTables.E0Rows4
+public import Draft.Core.WordTables.E0Rows5
+public import Draft.Core.WordTables.E0Rows6
+public import Draft.Core.WordTables.E0Rows7
+public import Draft.Core.WordTables.E0Rows8
+public import Draft.Core.WordTables.E0Rows9
+public import Draft.Core.WordTables.E0Rows10
+public import Draft.Core.WordTables.E0Rows11
+public import Draft.Core.WordTables.E0Rows12
+public import Draft.Core.WordTables.E0Rows13
+public import Draft.Core.WordTables.E0Rows14
+public import Draft.Core.WordTables.E0Rows15
+public import Draft.Core.WordTables.E0Rows16
+public import Draft.Core.WordTables.E0Rows17
+
+@[expose] public section
 
 /-! Every state in the E family at port 0 is certified. -/
 

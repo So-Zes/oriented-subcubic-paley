@@ -1,5 +1,9 @@
-import Draft.Core.QueryMasks
-import Draft.Core.TwoRequests
+module
+
+public import Draft.Core.QueryMasks
+public import Draft.Core.TwoRequests
+
+@[expose] public section
 
 /-!
 # Two-arc decision trees on named ports

@@ -1,53 +1,57 @@
-import Draft.Core.EndRows.G0
-import Draft.Core.EndRows.G1
-import Draft.Core.EndRows.G2
-import Draft.Core.EndRows.G3
-import Draft.Core.EndRows.G4
-import Draft.Core.EndRows.G5
-import Draft.Core.EndRows.G6
-import Draft.Core.EndRows.G7
-import Draft.Core.EndRows.G8
-import Draft.Core.EndRows.G9
-import Draft.Core.EndRows.G10
-import Draft.Core.EndRows.G11
-import Draft.Core.EndRows.G12
-import Draft.Core.EndRows.G13
-import Draft.Core.EndRows.G14
-import Draft.Core.EndRows.G15
-import Draft.Core.EndRows.G16
-import Draft.Core.EndRows.G17
-import Draft.Core.EndRows.G18
-import Draft.Core.EndRows.G19
-import Draft.Core.EndRows.G20
-import Draft.Core.EndRows.G21
-import Draft.Core.EndRows.G22
-import Draft.Core.EndRows.G23
-import Draft.Core.EndRows.G24
-import Draft.Core.EndRows.G25
-import Draft.Core.EndRows.G26
-import Draft.Core.EndRows.G27
-import Draft.Core.EndRows.G28
-import Draft.Core.EndRows.G29
-import Draft.Core.EndRows.G30
-import Draft.Core.EndRows.G31
-import Draft.Core.EndRows.G32
-import Draft.Core.EndRows.G33
-import Draft.Core.EndRows.G34
-import Draft.Core.EndRows.G35
-import Draft.Core.EndRows.G36
-import Draft.Core.EndRows.G37
-import Draft.Core.EndRows.G38
-import Draft.Core.EndRows.G39
-import Draft.Core.EndRows.G40
-import Draft.Core.EndRows.G41
-import Draft.Core.EndRows.G42
-import Draft.Core.EndRows.G43
-import Draft.Core.EndRows.G44
-import Draft.Core.EndRows.G45
-import Draft.Core.EndRows.G46
-import Draft.Core.EndRows.G47
-import Draft.Core.EndRows.G48
-import Draft.Core.EndRows.G49
+module
+
+public import Draft.Core.EndRows.G0
+public import Draft.Core.EndRows.G1
+public import Draft.Core.EndRows.G2
+public import Draft.Core.EndRows.G3
+public import Draft.Core.EndRows.G4
+public import Draft.Core.EndRows.G5
+public import Draft.Core.EndRows.G6
+public import Draft.Core.EndRows.G7
+public import Draft.Core.EndRows.G8
+public import Draft.Core.EndRows.G9
+public import Draft.Core.EndRows.G10
+public import Draft.Core.EndRows.G11
+public import Draft.Core.EndRows.G12
+public import Draft.Core.EndRows.G13
+public import Draft.Core.EndRows.G14
+public import Draft.Core.EndRows.G15
+public import Draft.Core.EndRows.G16
+public import Draft.Core.EndRows.G17
+public import Draft.Core.EndRows.G18
+public import Draft.Core.EndRows.G19
+public import Draft.Core.EndRows.G20
+public import Draft.Core.EndRows.G21
+public import Draft.Core.EndRows.G22
+public import Draft.Core.EndRows.G23
+public import Draft.Core.EndRows.G24
+public import Draft.Core.EndRows.G25
+public import Draft.Core.EndRows.G26
+public import Draft.Core.EndRows.G27
+public import Draft.Core.EndRows.G28
+public import Draft.Core.EndRows.G29
+public import Draft.Core.EndRows.G30
+public import Draft.Core.EndRows.G31
+public import Draft.Core.EndRows.G32
+public import Draft.Core.EndRows.G33
+public import Draft.Core.EndRows.G34
+public import Draft.Core.EndRows.G35
+public import Draft.Core.EndRows.G36
+public import Draft.Core.EndRows.G37
+public import Draft.Core.EndRows.G38
+public import Draft.Core.EndRows.G39
+public import Draft.Core.EndRows.G40
+public import Draft.Core.EndRows.G41
+public import Draft.Core.EndRows.G42
+public import Draft.Core.EndRows.G43
+public import Draft.Core.EndRows.G44
+public import Draft.Core.EndRows.G45
+public import Draft.Core.EndRows.G46
+public import Draft.Core.EndRows.G47
+public import Draft.Core.EndRows.G48
+public import Draft.Core.EndRows.G49
+
+@[expose] public section
 
 /-! # Complete certificate for every signed tight end -/
 

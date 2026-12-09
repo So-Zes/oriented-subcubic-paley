@@ -1,5 +1,9 @@
-import Draft.Core.NormalizedLetters
-import Draft.Core.SpanningFrame
+module
+
+public import Draft.Core.NormalizedLetters
+public import Draft.Core.SpanningFrame
+
+@[expose] public section
 
 /-! # The four private arm vertices of two spanning runs -/
 

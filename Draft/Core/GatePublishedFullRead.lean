@@ -1,6 +1,10 @@
-import Draft.Core.GatePublishedFull
-import Draft.Core.GatePrintedStencil
-import Draft.Core.GateMirrorBank
+module
+
+public import Draft.Core.GatePublishedFull
+public import Draft.Core.GatePrintedStencil
+public import Draft.Core.GateMirrorBank
+
+@[expose] public section
 
 /-! # Reading a published full gate on arbitrary physical vertex names -/
 

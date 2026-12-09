@@ -1,4 +1,8 @@
-import Draft.Core.GateModeBits
+module
+
+public import Draft.Core.GateModeBits
+
+@[expose] public section
 
 /-! # Reading exact cardinalities from ternary gate bitsets -/
 

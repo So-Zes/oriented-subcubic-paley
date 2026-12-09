@@ -1,0 +1,223 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Oriented subcubic graphs and the Paley tournament on seven vertices"
+  description: >-
+    Let Q be the Paley tournament on Z/7, with an arc a -> b exactly when b - a is one of 1, 2, 4.
+    This Lean 4 formalization determines which oriented graphs of maximum degree at most three
+    have a homomorphism to Q: exactly those with no subgraph in an explicit list S of obstructions
+    (the chains, which are built from alternating squares, together with the transitive K4 and
+    finitely many orientations of the prism, of the cubic graph K4+K4+K4 of order eight and of the
+    cube). At its centre it proves that every orientation of a cyclically 4-edge-connected cubic
+    graph with more than eight vertices maps to Q. As consequences it proves two cases of Sopena's
+    1997 conjecture that every connected oriented graph of maximum degree three has an oriented
+    7-colouring: for orientations of 3-edge-connected cubic graphs, and for orientations of
+    connected graphs of maximum degree at most three without triangles and without K2,3. The
+    conjecture remains open for graphs with bridges or 2-edge cuts. All finite checks are evaluated
+    by the Lean kernel (decide +kernel; native_decide is not used), and the proof uses only the
+    axioms propext, Quot.sound and Classical.choice. The proof, the formal proof and the companion
+    paper were produced by AI systems directed by the author; no human referee has read the proof.
+  authors:
+    - "Sosuke Kimura"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Sosuke Kimura"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C15", "05C20", "05C60", "68V20"]
+
+sources:
+  - title: "Oriented subcubic graphs and the Paley tournament on seven vertices (companion paper; Theorems 1 and 2 and Corollaries 4 and 5 are first presented there and in this formalization)"
+    type: original-proof
+    relationship: other
+    authors:
+      - "Sosuke Kimura"
+    location: "https://so-zes.github.io/oriented-subcubic-paley/ ; paper/paper.pdf in this repository"
+    note: >-
+      The paper and this formalization were released together on 8 December 2026. The paper gives a
+      self-contained proof for human readers and lists every finite computation it uses (section 19);
+      section 21 describes the formal statements and the acceptance check. As stated in the paper's
+      section "Use of AI", the proof, the formal proof and the text were produced by AI systems set up
+      and directed by the author (see automation below).
+    author_endorsement: "participated"
+  - title: "The chromatic number of oriented graphs"
+    type: paper
+    authors:
+      - "Éric Sopena"
+    id: "doi:10.1002/(SICI)1097-0118(199707)25:3<191::AID-JGT3>3.0.CO;2-G"
+    location: "J. Graph Theory 25 (1997), no. 3, 191-205"
+    relationship: background
+    note: "States the conjecture that every connected oriented graph of maximum degree three has an oriented 7-colouring. Corollaries 4 and 5 prove it for two classes of graphs; the general conjecture is not proved here."
+    author_endorsement: "not-contacted"
+  - title: "Oriented colourings of graphs with maximum degree three and four"
+    type: paper
+    authors:
+      - "Christopher Duffy"
+      - "Gary MacGillivray"
+      - "Éric Sopena"
+    id: "doi:10.1016/j.disc.2018.10.008"
+    location: "Discrete Math. 342 (2019), no. 4, 959-974; arXiv:1812.05510"
+    relationship: other
+    note: >-
+      Overlapping earlier work, not used by the formal proof. This paper shows that a graph of maximum
+      degree three maps to Q if and only if a certain reduction of it does, and that every reduced
+      connected graph that is not cubic maps to Q unless it contains a member of an explicit finite
+      list. For graphs with a vertex of degree at most two the main theorem here is therefore in
+      substance their characterization, expressed as an explicit list; and Corollary 4 for graphs that
+      are not cubic, and for cubic graphs with a bridge, follows from their Lemmas 4.4 and 4.6. The new
+      content is the cubic case, in particular the bridgeless cubic case. The formal proof proves every
+      case from the definitions and does not rely on this paper. Their bound of nine colours for
+      connected graphs of maximum degree three is the best general bound known to us.
+    author_endorsement: "not-contacted"
+  - title: "Colourings of oriented connected cubic graphs"
+    type: paper
+    authors:
+      - "Christopher Duffy"
+    id: "doi:10.1016/j.disc.2020.112021"
+    location: "Discrete Math. 343 (2020), no. 10, 112021; arXiv:1908.02883"
+    relationship: background
+    note: "Eight colours for connected cubic oriented graphs, the best bound known to us for this class before this work."
+    author_endorsement: "not-contacted"
+  - title: "Coloring Graphs in Oriented Coloring of Cubic Graphs"
+    type: paper
+    authors:
+      - "Janusz Dybizbański"
+    id: "doi:10.1007/s00373-022-02549-0"
+    location: "Graphs Combin. 38 (2022), no. 5, article 147"
+    relationship: background
+    note: "Studies which tournaments on seven vertices can be targets for all orientations of cubic graphs."
+    author_endorsement: "not-contacted"
+  - title: "Arc-coloration et sommet-coloration orientées"
+    type: other
+    authors:
+      - "Alexandre Pinlou"
+    location: "PhD thesis, Université Bordeaux 1, 2006, section 2.5"
+    relationship: background
+    note: "A computer search found a single target tournament on seven vertices for all connected cubic graphs with at most eighteen vertices."
+    author_endorsement: "not-contacted"
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Formalized and proved: the four theorems of Challenge.lean, which are Theorem 2 (the main
+    theorem), Theorem 1 in arc-set form (vertices named by natural numbers), the colouring statement
+    of Corollary 5 and Corollary 4 of the companion paper. Not formalized: the second half of
+    Corollary 5 in the paper's wording (each orientation of a 3-edge-connected cubic graph maps to Q
+    or to one further tournament T; the formal statement keeps only the resulting 7-colouring, whose
+    proof in Draft/Parts/Obst/MilestoneA.lean builds a map to Q or to T but does not state the Q-or-T
+    form as a separate theorem), Corollary 3 (girth at least five), and Sopena's conjecture for graphs with bridges
+    or 2-edge cuts, which remains open. The list S of obstructions is encoded by the inductive predicate
+    Seven.Obstruction; checking that it matches the description of S in section 3.1 of the paper is a
+    reading step that the formal proof cannot do.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+  main_results:
+    - "OrientedSubcubic.hom_to_paley_iff"
+    - "OrientedSubcubic.cubic_c4c_maps_to_paley"
+    - "OrientedSubcubic.seven_colouring_three_edge_connected_cubic"
+    - "OrientedSubcubic.seven_colouring_no_triangle_no_K23"
+
+automation:
+  methods:
+    - method: agent
+      models: ["GPT-6.2 Astra (OpenAI)"]
+      framework: "Codex CLI"
+      tool_setup: "Search for the proof and Lean formalization (the centre of the induction); reasoning effort max."
+      cost:
+        wall_time: "Not tracked per method; part of the work from 3 to 8 December 2026."
+        spend_usd: "subscription-based"
+        hardware: "One desktop computer running the agents; the models were used through the providers' services."
+      prompting_notes: "Each session worked from fixed written task instructions set up by the author; the instructions are not published."
+    - method: agent
+      models: ["Claude Opus 5.5 (Anthropic)"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Search for the proof (effort xhigh), independent checks of the proof (xhigh), writing of the
+        paper (xhigh), Lean formalization of the finite tables and of the reduction (high, xhigh), the
+        acceptance check of the formal proof (xhigh), and the port of the development to Lean's module
+        system for this submission.
+      cost:
+        wall_time: "Not tracked per method; part of the work from 3 to 8 December 2026, and the module port for this submission on 9 and 10 December 2026."
+        spend_usd: "subscription-based"
+        hardware: "One desktop computer running the agents; the models were used through the providers' services."
+      prompting_notes: "Each session worked from fixed written task instructions set up by the author; the instructions are not published."
+    - method: agent
+      models: ["Gemini 4 Neon (Google)"]
+      framework: "Antigravity CLI"
+      tool_setup: "Editing of the English of the paper; reasoning effort high."
+      cost:
+        wall_time: "Not tracked per method; part of the work from 3 to 8 December 2026."
+        spend_usd: "subscription-based"
+        hardware: "One desktop computer running the agents; the models were used through the providers' services."
+      prompting_notes: "Each session worked from fixed written task instructions set up by the author; the instructions are not published."
+    - method: agent
+      models: ["Claude Sonnet 5.5 (Anthropic)"]
+      framework: "Claude Code"
+      tool_setup: "Checks of the edits and of the references of the paper; reasoning effort medium."
+      cost:
+        wall_time: "Not tracked per method; part of the work from 3 to 8 December 2026."
+        spend_usd: "subscription-based"
+        hardware: "One desktop computer running the agents; the models were used through the providers' services."
+      prompting_notes: "Each session worked from fixed written task instructions set up by the author; the instructions are not published."
+  spend_usd: "subscription-based"
+  notes: >-
+    The author chose the problem, set up the harnesses (several agent sessions with fixed
+    instructions, a shared build lock, and an acceptance check that compares the final statements with
+    a frozen interface file) and made the decisions on how to proceed. The proof, the formal proof and
+    the text of the paper were produced by the AI systems listed above; the table in the paper's
+    section "Use of AI" and in README.md gives the same information. Work took place from 3 to 8
+    December 2026 on one desktop computer; the port of the development to Lean's module system
+    for this submission was done on 9 and 10 December 2026.
+
+fidelity:
+  divergences: >-
+    Theorem 1 is stated for arc sets on the natural numbers (any finite oriented graph can be renamed
+    to such a set). The colouring corollaries use IsDirectedLabelling, which is equivalent to a
+    homomorphism to an oriented graph on seven vertices. Corollary 5 is stated without its "Q or T"
+    refinement (see status.scope). Comparing Seven.Obstruction with the list S of the paper is left to
+    the reader.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Claude Opus 5.5 (Anthropic), in Claude Code: independent checks of the written proof and the acceptance check of the formal proof"
+  notes: >-
+    No human mathematician has read the proof. Independent AI agents re-derived the finite computations
+    of the written proof from the text and checked its steps (paper, section 19). The formal proof was
+    accepted on 8 December 2026 by an independent check: a clean build with warnings treated as errors,
+    a comparison of the five final theorems with the frozen interface file Draft/Parts/Contract.lean,
+    an axiom check, and a kernel re-check of all 9,156 modules (442,597 declarations) in the manner of
+    lean4checker (paper, section 21; verify/verify.sh). A literature search on 8 December 2026 (arXiv,
+    OpenAlex, Semantic Scholar, Crossref, zbMATH Open, HAL, Zenodo and GitHub) found no earlier proof
+    of Theorems 1 and 2 or of Corollary 5; Google Scholar, MathSciNet and DBLP were not searched, so
+    novelty has not been established by an expert.
+
+alignment:
+  namespace: "OrientedSubcubic"
+  statements:
+    - source: "Theorem 2 (main theorem)"
+      lean: "OrientedSubcubic.hom_to_paley_iff"
+      module: "Challenge"
+      status: "proved"
+      note: "Proved from main_theorem : Seven.Stmt.MainTheorem in Draft/Milestones.lean."
+    - source: "Theorem 1 (cyclically 4-edge-connected cubic graphs of order more than eight)"
+      lean: "OrientedSubcubic.cubic_c4c_maps_to_paley"
+      module: "Challenge"
+      status: "proved"
+      note: "Proved from core_all : Seven.Stmt.CoreAll in Draft/Milestones.lean."
+    - source: "Corollary 5 (colouring statement)"
+      lean: "OrientedSubcubic.seven_colouring_three_edge_connected_cubic"
+      module: "Challenge"
+      status: "proved"
+      note: "Proved from milestone_a : Seven.Stmt.MilestoneA in Draft/Milestones.lean."
+    - source: "Corollary 4"
+      lean: "OrientedSubcubic.seven_colouring_no_triangle_no_K23"
+      module: "Challenge"
+      status: "proved"
+      note: "Proved from milestone_b : Seven.Stmt.MilestoneB in Draft/Milestones.lean."
+
+acknowledgements: "Lean 4 and Mathlib, on which the whole development is built."

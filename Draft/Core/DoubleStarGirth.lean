@@ -1,4 +1,8 @@
-import Draft.Core.FreshStar
+module
+
+public import Draft.Core.FreshStar
+
+@[expose] public section
 
 /-!
 # The two-centre tree in the exceptional through-pentagon pattern

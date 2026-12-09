@@ -1,5 +1,9 @@
-import Draft.Core.GatePointBits
-import Draft.Core.GateChunkBits
+module
+
+public import Draft.Core.GatePointBits
+public import Draft.Core.GateChunkBits
+
+@[expose] public section
 
 /-! # Single-request tests for the signed exterior colours -/
 

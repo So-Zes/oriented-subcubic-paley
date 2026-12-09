@@ -1,5 +1,9 @@
-import Draft.Core.ExteriorRecordIndex
-import Draft.Core.BoundedFastEntry
+module
+
+public import Draft.Core.ExteriorRecordIndex
+public import Draft.Core.BoundedFastEntry
+
+@[expose] public section
 
 /-! Reading a certified exterior drawing by its directed edge mask. -/
 

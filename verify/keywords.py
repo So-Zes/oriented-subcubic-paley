@@ -1,4 +1,4 @@
-"""Scan the Lean sources under Draft/ for keywords that could hide an unproved step or trusted code.
+"""Scan the Lean sources under Draft/ and Solution.lean for keywords that could hide an unproved step or trusted code.
 
 usage: python3 verify/keywords.py <repository root>
 Comments and string literals are ignored.  Exits with 1 if any keyword is found.
@@ -45,6 +45,8 @@ def strip_comments(src):
 
 root = pathlib.Path(sys.argv[1])
 files = sorted((root / "Draft").rglob("*.lean"))
+# Solution.lean proves the statements of Challenge.lean (whose `sorry` is intended).
+files += [f for f in [root / "Solution.lean"] if f.exists()]
 bad = 0
 for f in files:
     text = strip_comments(f.read_text(encoding="utf-8", errors="replace"))

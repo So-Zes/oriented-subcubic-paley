@@ -1,4 +1,8 @@
-import Draft.Core.JoiningPins
+module
+
+public import Draft.Core.JoiningPins
+
+@[expose] public section
 
 /-! # The E0/E1 split and the unmarked joining arcs
 

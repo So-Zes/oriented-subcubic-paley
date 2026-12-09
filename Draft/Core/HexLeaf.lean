@@ -1,4 +1,8 @@
-import Draft.Core.HexInterval
+module
+
+public import Draft.Core.HexInterval
+
+@[expose] public section
 
 /-!
 # The final hexagon case at the earlier leaf

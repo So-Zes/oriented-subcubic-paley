@@ -1,6 +1,10 @@
-import Draft.Lemmas.L19_SparseCrossing
-import Draft.Lemmas.L20l_PatchCounts
-import Draft.Lemmas.L20n_EraseOverlap
+module
+
+public import Draft.Lemmas.L19_SparseCrossing
+public import Draft.Lemmas.L20l_PatchCounts
+public import Draft.Lemmas.L20n_EraseOverlap
+
+@[expose] public section
 
 namespace Seven
 

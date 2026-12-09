@@ -1,6 +1,10 @@
-import Draft.Core.BicliqueFrame
-import Draft.Core.BicliqueTable
-import Draft.Core.PinEffectiveness
+module
+
+public import Draft.Core.BicliqueFrame
+public import Draft.Core.BicliqueTable
+public import Draft.Core.PinEffectiveness
+
+@[expose] public section
 
 /-!
 # Effective arcs on the actual six vertices of a multiple-obstruction cluster

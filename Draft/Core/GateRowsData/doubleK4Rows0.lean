@@ -1,5 +1,9 @@
-import Draft.Core.GateRowsData.doubleK4Modes
-import Draft.Core.GateBlockSpan
+module
+
+public import Draft.Core.GateRowsData.doubleK4Modes
+public import Draft.Core.GateBlockSpan
+
+@[expose] public section
 
 /-! # Checked boundary blocks for the doubleK4 elementary gate -/
 

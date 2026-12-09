@@ -1,4 +1,8 @@
-import Draft.Core.TwoOpenBank
+module
+
+public import Draft.Core.TwoOpenBank
+
+@[expose] public section
 
 /-! The nine lanes of each possible terminal constraint, indexed in the same order as the states. -/
 

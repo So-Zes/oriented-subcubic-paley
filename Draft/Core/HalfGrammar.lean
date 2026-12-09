@@ -1,4 +1,8 @@
-import Draft.Core.HalfLayers
+module
+
+public import Draft.Core.HalfLayers
+
+@[expose] public section
 
 /-!
 # Single-edge criticality of the forcing chains

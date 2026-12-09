@@ -1,5 +1,9 @@
-import Draft.Core.CapNames
-import Draft.Core.PinPullback
+module
+
+public import Draft.Core.CapNames
+public import Draft.Core.PinPullback
+
+@[expose] public section
 
 /-! # The two hubs and three limbs of a cap
 

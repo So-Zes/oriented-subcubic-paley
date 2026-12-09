@@ -1,6 +1,10 @@
-import Draft.Core.TruncatedContacts
-import Draft.Core.PairedPrefix
-import Draft.Core.DrawCovariance
+module
+
+public import Draft.Core.TruncatedContacts
+public import Draft.Core.PairedPrefix
+public import Draft.Core.DrawCovariance
+
+@[expose] public section
 
 /-! # Restoring the first completed run while preserving the other open arm -/
 

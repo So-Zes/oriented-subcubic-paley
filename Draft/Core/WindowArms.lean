@@ -1,5 +1,9 @@
-import Draft.Core.WindowGeometry
-import Draft.Core.SmoothFamily
+module
+
+public import Draft.Core.WindowGeometry
+public import Draft.Core.SmoothFamily
+
+@[expose] public section
 
 /-!
 # Marking the single-contact origins of a clean window

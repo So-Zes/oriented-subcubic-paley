@@ -1,4 +1,8 @@
-import Draft.Core.BetaOuter
+module
+
+public import Draft.Core.BetaOuter
+
+@[expose] public section
 
 /-!
 # Conditions checked for a six-site beta patch next to a square

@@ -1,5 +1,9 @@
-import Draft.Core.PinPullback
-import Draft.Parts.Arcs.Patch
+module
+
+public import Draft.Core.PinPullback
+public import Draft.Parts.Arcs.Patch
+
+@[expose] public section
 
 /-!
 # Named, signed ports of a two-edge cut

@@ -1,4 +1,8 @@
-import Draft.Parts.Arcs.Labels
+module
+
+public import Draft.Parts.Arcs.Labels
+
+@[expose] public section
 
 /-!
 # Maps, gluing along a vertex set, the patch lemma

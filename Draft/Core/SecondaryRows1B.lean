@@ -1,4 +1,8 @@
-import Draft.Core.SecondarySamples
+module
+
+public import Draft.Core.SecondarySamples
+
+@[expose] public section
 
 /-! Stored pairs of colours at every accepted enlarged-square boundary. -/
 

@@ -1,5 +1,9 @@
-import Draft.Core.PentLimbKernel
-import Draft.Core.ThreeLimb
+module
+
+public import Draft.Core.PentLimbKernel
+public import Draft.Core.ThreeLimb
+
+@[expose] public section
 
 /-! # Reading the numerical limb words in the graph library -/
 

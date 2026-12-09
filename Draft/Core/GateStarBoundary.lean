@@ -1,5 +1,9 @@
-import Draft.Core.GateStarViews
-import Draft.Core.GateRequestIndex
+module
+
+public import Draft.Core.GateStarViews
+public import Draft.Core.GateRequestIndex
+
+@[expose] public section
 
 /-! # The actual signed exterior colours supplied to a three-star check -/
 

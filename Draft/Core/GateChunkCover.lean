@@ -1,6 +1,10 @@
-import Draft.Core.GateBitRules
-import Draft.Core.GateChunkRead
-import Draft.Core.GateBlockSpan
+module
+
+public import Draft.Core.GateBitRules
+public import Draft.Core.GateChunkRead
+public import Draft.Core.GateBlockSpan
+
+@[expose] public section
 
 /-! # Converting a complete numerical block row to the printed gate rules -/
 

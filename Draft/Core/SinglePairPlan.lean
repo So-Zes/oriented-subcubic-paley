@@ -1,7 +1,11 @@
-import Draft.Core.QuerySpectrum
-import Draft.Core.EndRobust
-import Draft.Parts.Arcs.Labels
-import Draft.Parts.Arcs.Sparse
+module
+
+public import Draft.Core.QuerySpectrum
+public import Draft.Core.EndRobust
+public import Draft.Parts.Arcs.Labels
+public import Draft.Parts.Arcs.Sparse
+
+@[expose] public section
 
 /-!
 # One-pair requests with coincident outer names

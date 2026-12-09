@@ -1,6 +1,10 @@
-import Draft.Core.WordTables.B1Page0_0
-import Draft.Core.WordTables.B1Page0_2
-import Draft.Core.WordTables.B1Page0_4
+module
+
+public import Draft.Core.WordTables.B1Page0_0
+public import Draft.Core.WordTables.B1Page0_2
+public import Draft.Core.WordTables.B1Page0_4
+
+@[expose] public section
 
 /-! All 224 states in paired-path block 0. -/
 

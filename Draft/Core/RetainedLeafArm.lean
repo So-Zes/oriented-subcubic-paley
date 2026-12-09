@@ -1,4 +1,8 @@
-import Draft.Core.IndexedGap
+module
+
+public import Draft.Core.IndexedGap
+
+@[expose] public section
 
 /-! # The three open-arm rows when one shorter run has closed -/
 

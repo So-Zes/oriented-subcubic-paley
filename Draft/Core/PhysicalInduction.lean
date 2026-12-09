@@ -1,8 +1,12 @@
-import Draft.Core.InductionGeometry
-import Draft.Core.TreeTableAssembly
-import Draft.Core.PivotNames
-import Draft.Parts.Obst.Beta
-import Draft.Parts.Obst.NoMap
+module
+
+public import Draft.Core.InductionGeometry
+public import Draft.Core.TreeTableAssembly
+public import Draft.Core.PivotNames
+public import Draft.Parts.Obst.Beta
+public import Draft.Parts.Obst.NoMap
+
+@[expose] public section
 
 /-!
 # Structural induction on the actual obstruction and the physical row tables

@@ -1,4 +1,8 @@
-import Draft.Core.TreeRoute
+module
+
+public import Draft.Core.TreeRoute
+
+@[expose] public section
 
 /-!
 # Positions and exterior neighbours along an induced tree route

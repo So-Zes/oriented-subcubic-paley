@@ -1,16 +1,20 @@
-import Draft.Core.TwoSiteCases0
-import Draft.Core.TwoSiteCases1
-import Draft.Core.TwoSiteCases2
-import Draft.Core.TwoSiteCases3
-import Draft.Core.TwoSiteCases4
-import Draft.Core.TwoSiteCases5
-import Draft.Core.TwoSiteCases6
-import Draft.Core.TwoSiteCases7
-import Draft.Core.TwoSiteCases8
-import Draft.Core.TwoSiteCases9
-import Draft.Core.TwoSiteCases10
-import Draft.Core.TwoSiteCases11
-import Draft.Core.TwoSiteCases12
+module
+
+public import Draft.Core.TwoSiteCases0
+public import Draft.Core.TwoSiteCases1
+public import Draft.Core.TwoSiteCases2
+public import Draft.Core.TwoSiteCases3
+public import Draft.Core.TwoSiteCases4
+public import Draft.Core.TwoSiteCases5
+public import Draft.Core.TwoSiteCases6
+public import Draft.Core.TwoSiteCases7
+public import Draft.Core.TwoSiteCases8
+public import Draft.Core.TwoSiteCases9
+public import Draft.Core.TwoSiteCases10
+public import Draft.Core.TwoSiteCases11
+public import Draft.Core.TwoSiteCases12
+
+@[expose] public section
 
 /-! All four-edge placements on all the elementary and sporadic models. -/
 

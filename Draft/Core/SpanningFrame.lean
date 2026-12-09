@@ -1,5 +1,9 @@
-import Draft.Core.SpanningArms
-import Draft.Core.RunSitePositions
+module
+
+public import Draft.Core.SpanningArms
+public import Draft.Core.RunSitePositions
+
+@[expose] public section
 
 /-! # Naming a spanning run in the order of the active path
 

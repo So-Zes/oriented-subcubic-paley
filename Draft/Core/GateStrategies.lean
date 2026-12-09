@@ -1,5 +1,9 @@
-import Draft.Core.GateNamedQueries
-import Draft.Core.GatePackedModel
+module
+
+public import Draft.Core.GateNamedQueries
+public import Draft.Core.GatePackedModel
+
+@[expose] public section
 
 /-! # Request strategies on the numbered ports of an elementary gate -/
 

@@ -1,4 +1,8 @@
-import Draft.Core.EndGateRead
+module
+
+public import Draft.Core.EndGateRead
+
+@[expose] public section
 
 /-!
 # Joining two tight ends

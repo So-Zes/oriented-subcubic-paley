@@ -1,4 +1,8 @@
-import Draft.Core.WordTables.B0Rows0
+module
+
+public import Draft.Core.WordTables.B0Rows0
+
+@[expose] public section
 
 /-! Every state in the B family at port 0 is certified. -/
 

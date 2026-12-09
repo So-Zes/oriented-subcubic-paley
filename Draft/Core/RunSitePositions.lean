@@ -1,6 +1,10 @@
-import Draft.Core.OpenMoveVariables
-import Draft.Core.WordSiteStars
-import Draft.Core.RunRoute
+module
+
+public import Draft.Core.OpenMoveVariables
+public import Draft.Core.WordSiteStars
+public import Draft.Core.RunRoute
+
+@[expose] public section
 
 /-! # Separation and uniqueness of the two sites of every physical run -/
 

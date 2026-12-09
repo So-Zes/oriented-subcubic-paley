@@ -1,5 +1,9 @@
-import Draft.Core.MixedRunData
-import Draft.Parts.Arcs.Patch
+module
+
+public import Draft.Core.MixedRunData
+public import Draft.Parts.Arcs.Patch
+
+@[expose] public section
 
 /-!
 # The ten-vertex patch at a mixed leaf of a good-oriented run

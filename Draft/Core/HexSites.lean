@@ -1,4 +1,8 @@
-import Draft.Core.OppositeHexagon
+module
+
+public import Draft.Core.OppositeHexagon
+
+@[expose] public section
 
 /-!
 # Four distinct tree sites of the opposite hexagonal runs

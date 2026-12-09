@@ -1,28 +1,32 @@
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows0
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows1
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows10
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows11
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows12
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows13
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows14
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows15
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows16
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows17
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows18
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows19
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows2
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows20
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows21
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows22
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows23
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows24
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows3
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows4
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows5
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows6
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows7
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows8
-import Draft.Core.GateRowsData.AlphaIrreducible8Rows9
+module
+
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows0
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows1
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows10
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows11
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows12
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows13
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows14
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows15
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows16
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows17
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows18
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows19
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows2
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows20
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows21
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows22
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows23
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows24
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows3
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows4
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows5
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows6
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows7
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows8
+public import Draft.Core.GateRowsData.AlphaIrreducible8Rows9
+
+@[expose] public section
 
 /-! # Consecutive ranks of the checked scalar prefixes -/
 

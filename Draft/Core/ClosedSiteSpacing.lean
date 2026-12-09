@@ -1,7 +1,11 @@
-import Draft.Core.WordPinSites
-import Draft.Core.WordSiteStars
-import Draft.Core.ChoicePalettes
-import Draft.Core.ForkContacts
+module
+
+public import Draft.Core.WordPinSites
+public import Draft.Core.WordSiteStars
+public import Draft.Core.ChoicePalettes
+public import Draft.Core.ForkContacts
+
+@[expose] public section
 
 /-! # Separation of every fixed contact in a full closed word
 

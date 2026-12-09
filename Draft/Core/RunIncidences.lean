@@ -1,5 +1,9 @@
-import Draft.Core.RunHead
-import Draft.Core.RunPin
+module
+
+public import Draft.Core.RunHead
+public import Draft.Core.RunPin
+
+@[expose] public section
 
 /-!
 # Distinct requested arcs at the first two tree edges

@@ -1,4 +1,8 @@
-import Draft.Core.GateHubCache
+module
+
+public import Draft.Core.GateHubCache
+
+@[expose] public section
 
 /-! # Boundary assignments for each of the 343 hub triples -/
 

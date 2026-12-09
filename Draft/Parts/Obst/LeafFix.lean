@@ -1,5 +1,9 @@
-import Draft.Parts.Obst.LeafSem
-import Draft.Parts.Obst.MixedB
+module
+
+public import Draft.Parts.Obst.LeafSem
+public import Draft.Parts.Obst.MixedB
+
+@[expose] public section
 
 /-!
 # Leaves in a graph with inequalities

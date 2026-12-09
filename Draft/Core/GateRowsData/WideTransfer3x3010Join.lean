@@ -1,12 +1,16 @@
-import Draft.Core.GateRowsData.WideTransfer3x3010Windows0
-import Draft.Core.GateRowsData.WideTransfer3x3010Windows1
-import Draft.Core.GateRowsData.WideTransfer3x3010Windows2
-import Draft.Core.GateRowsData.WideTransfer3x3010Windows3
-import Draft.Core.GateRowsData.WideTransfer3x3010Windows4
-import Draft.Core.GateRowsData.WideTransfer3x3010Windows5
-import Draft.Core.GateRowsData.WideTransfer3x3010Windows6
-import Draft.Core.GateRowsData.WideTransfer3x3010Windows7
-import Draft.Core.GateRowsData.WideTransfer3x3010Windows8
+module
+
+public import Draft.Core.GateRowsData.WideTransfer3x3010Windows0
+public import Draft.Core.GateRowsData.WideTransfer3x3010Windows1
+public import Draft.Core.GateRowsData.WideTransfer3x3010Windows2
+public import Draft.Core.GateRowsData.WideTransfer3x3010Windows3
+public import Draft.Core.GateRowsData.WideTransfer3x3010Windows4
+public import Draft.Core.GateRowsData.WideTransfer3x3010Windows5
+public import Draft.Core.GateRowsData.WideTransfer3x3010Windows6
+public import Draft.Core.GateRowsData.WideTransfer3x3010Windows7
+public import Draft.Core.GateRowsData.WideTransfer3x3010Windows8
+
+@[expose] public section
 
 /-! # Supplying the original gate with its complete ordered exceptional set -/
 

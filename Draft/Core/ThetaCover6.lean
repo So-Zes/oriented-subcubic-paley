@@ -1,4 +1,8 @@
-import Draft.Core.ThetaProducts
+module
+
+public import Draft.Core.ThetaProducts
+
+@[expose] public section
 
 /-! All five-port strategy words for one short-limb orientation. -/
 

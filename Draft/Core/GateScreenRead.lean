@@ -1,6 +1,10 @@
-import Draft.Core.GateCycleWitness
-import Draft.Core.GateMarkedBudget
-import Draft.Core.GateStrategies
+module
+
+public import Draft.Core.GateCycleWitness
+public import Draft.Core.GateMarkedBudget
+public import Draft.Core.GateStrategies
+
+@[expose] public section
 
 /-! # Soundness of the bit-sliced screen for every printed elementary gate -/
 

@@ -1,5 +1,9 @@
-import Draft.Core.ThetaBackupMasks
-import Draft.Core.LimbTable
+module
+
+public import Draft.Core.ThetaBackupMasks
+public import Draft.Core.LimbTable
+
+@[expose] public section
 
 /-! Single-pair strategies for the four exceptional orientations with a repeated port. -/
 

@@ -1,5 +1,9 @@
-import Draft.Core.RunRoute
-import Draft.Core.PentagonThrough
+module
+
+public import Draft.Core.RunRoute
+public import Draft.Core.PentagonThrough
+
+@[expose] public section
 
 /-!
 # The short good run ending at a mixed leaf

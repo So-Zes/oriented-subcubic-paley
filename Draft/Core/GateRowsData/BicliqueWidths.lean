@@ -1,4 +1,8 @@
-import Draft.Core.GateFastProducts
+module
+
+public import Draft.Core.GateFastProducts
+
+@[expose] public section
 
 /-! # Spacing masks for the large biclique products -/
 

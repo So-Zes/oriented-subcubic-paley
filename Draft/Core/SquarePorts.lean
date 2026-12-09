@@ -1,4 +1,8 @@
-import Draft.Core.FourPole
+module
+
+public import Draft.Core.FourPole
+
+@[expose] public section
 
 /-!
 # A square and its four spokes

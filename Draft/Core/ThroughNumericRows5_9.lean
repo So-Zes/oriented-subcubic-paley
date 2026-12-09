@@ -1,5 +1,9 @@
-import Draft.Core.ThroughNumericData
-import Draft.Core.ThroughMaskIndex
+module
+
+public import Draft.Core.ThroughNumericData
+public import Draft.Core.ThroughMaskIndex
+
+@[expose] public section
 
 /-! Certified physical routes for one group of removed matchings. -/
 

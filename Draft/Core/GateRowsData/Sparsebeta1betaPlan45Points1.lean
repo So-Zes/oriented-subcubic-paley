@@ -1,4 +1,8 @@
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan45Chart
+module
+
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan45Chart
+
+@[expose] public section
 
 namespace Seven.GateBits.Sparsebeta1betaPlan45
 

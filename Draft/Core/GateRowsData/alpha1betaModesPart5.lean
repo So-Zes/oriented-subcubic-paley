@@ -1,4 +1,8 @@
-import Draft.Core.GatePrintedModels
+module
+
+public import Draft.Core.GatePrintedModels
+
+@[expose] public section
 
 /-! # Gate placements and their exceptional boundary indices -/
 

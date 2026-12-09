@@ -1,4 +1,9 @@
-import Draft.Core.EndGateCompute
+module
+
+public import Draft.Core.EndGateCompute
+public import Mathlib.Order.Basic
+
+@[expose] public section
 
 /-!
 # Two levels of counting for a necklace

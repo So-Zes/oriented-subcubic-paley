@@ -1,6 +1,10 @@
-import Draft.Core.GateStarBoundary
-import Draft.Core.GateStarPaintable
-import Draft.Core.GateBoxes
+module
+
+public import Draft.Core.GateStarBoundary
+public import Draft.Core.GateStarPaintable
+public import Draft.Core.GateBoxes
+
+@[expose] public section
 
 /-! # Restoring the six named sites of an elementary biclique gate -/
 

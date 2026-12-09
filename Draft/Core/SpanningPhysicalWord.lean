@@ -1,6 +1,10 @@
-import Draft.Core.OneOpenTransfer
-import Draft.Core.SingleOpenEnd
-import Draft.Core.SpanningFrame
+module
+
+public import Draft.Core.OneOpenTransfer
+public import Draft.Core.SingleOpenEnd
+public import Draft.Core.SpanningFrame
+
+@[expose] public section
 
 /-! # The actual full word with a single spanning run -/
 

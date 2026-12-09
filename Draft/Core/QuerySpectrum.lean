@@ -1,4 +1,8 @@
-import Draft.Core.RequestTree
+module
+
+public import Draft.Core.RequestTree
+
+@[expose] public section
 
 /-!
 # Separating request legality from boundary colours

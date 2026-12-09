@@ -1,5 +1,9 @@
-import Draft.Core.GateBoxes
-import Draft.Core.GateCodeDigits
+module
+
+public import Draft.Core.GateBoxes
+public import Draft.Core.GateCodeDigits
+
+@[expose] public section
 
 /-! # Reversing a printed gate and its exceptional boundary words -/
 

@@ -1,4 +1,8 @@
-import Draft.Core.PathStateData
+module
+
+public import Draft.Core.PathStateData
+
+@[expose] public section
 
 /-!
 # Semantics of the rows of the alternating-path table

@@ -1,4 +1,8 @@
-import Draft.Core.EndCapMarks
+module
+
+public import Draft.Core.EndCapMarks
+
+@[expose] public section
 
 /-!
 # Every obstruction uses at least four marks

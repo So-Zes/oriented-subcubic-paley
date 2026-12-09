@@ -1,8 +1,12 @@
-import Draft.Core.GateOrbitSupply
-import Draft.Core.GatePackedModel
-import Draft.Core.GateRowsData.K4Fork527Prefixes
-import Draft.Core.GateStrategies
-import Draft.Core.GateSuppressedTable
+module
+
+public import Draft.Core.GateOrbitSupply
+public import Draft.Core.GatePackedModel
+public import Draft.Core.GateRowsData.K4Fork527Prefixes
+public import Draft.Core.GateStrategies
+public import Draft.Core.GateSuppressedTable
+
+@[expose] public section
 
 /-! # Two unconditional four-contact gates joined by suppressing a directed tip -/
 

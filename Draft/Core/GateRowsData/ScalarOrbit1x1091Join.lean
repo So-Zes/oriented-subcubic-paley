@@ -1,9 +1,13 @@
-import Draft.Core.GateRowsData.ScalarOrbit1x1091oneRanges0
-import Draft.Core.GateRowsData.ScalarOrbit1x1091oneRanges1
-import Draft.Core.GateRowsData.ScalarOrbit1x1091quadRanges0
-import Draft.Core.GateRowsData.ScalarOrbit1x1091quadRanges1
-import Draft.Core.GateRowsData.ScalarOrbit1x1091twoRanges0
-import Draft.Core.GateRowsData.ScalarOrbit1x1091twoRanges1
+module
+
+public import Draft.Core.GateRowsData.ScalarOrbit1x1091oneRanges0
+public import Draft.Core.GateRowsData.ScalarOrbit1x1091oneRanges1
+public import Draft.Core.GateRowsData.ScalarOrbit1x1091quadRanges0
+public import Draft.Core.GateRowsData.ScalarOrbit1x1091quadRanges1
+public import Draft.Core.GateRowsData.ScalarOrbit1x1091twoRanges0
+public import Draft.Core.GateRowsData.ScalarOrbit1x1091twoRanges1
+
+@[expose] public section
 
 /-! # Reading every original scalar exception on the physical mode -/
 

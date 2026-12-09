@@ -1,15 +1,19 @@
-import Draft.Core.GateRowsData.BicliqueRectangle1238Joint0
-import Draft.Core.GateRowsData.BicliqueRectangle1238Joint1
-import Draft.Core.GateRowsData.BicliqueRectangle1238Joint2
-import Draft.Core.GateRowsData.BicliqueRectangle1238Joint3
-import Draft.Core.GateRowsData.BicliqueRectangle1238Joint4
-import Draft.Core.GateRowsData.BicliqueRectangle1238Joint5
-import Draft.Core.GateRowsData.BicliqueRectangle1238Joint6
-import Draft.Core.GateRowsData.BicliqueRectangle1238Joint7
-import Draft.Core.GateRowsData.BicliqueRectangle1238Joint8
-import Draft.Core.GateRowsData.Hubs011NSound
-import Draft.Core.GateRowsData.Hubs113FSound
-import Draft.Core.GateRowsData.Hubs142FSound
+module
+
+public import Draft.Core.GateRowsData.BicliqueRectangle1238Joint0
+public import Draft.Core.GateRowsData.BicliqueRectangle1238Joint1
+public import Draft.Core.GateRowsData.BicliqueRectangle1238Joint2
+public import Draft.Core.GateRowsData.BicliqueRectangle1238Joint3
+public import Draft.Core.GateRowsData.BicliqueRectangle1238Joint4
+public import Draft.Core.GateRowsData.BicliqueRectangle1238Joint5
+public import Draft.Core.GateRowsData.BicliqueRectangle1238Joint6
+public import Draft.Core.GateRowsData.BicliqueRectangle1238Joint7
+public import Draft.Core.GateRowsData.BicliqueRectangle1238Joint8
+public import Draft.Core.GateRowsData.Hubs011NSound
+public import Draft.Core.GateRowsData.Hubs113FSound
+public import Draft.Core.GateRowsData.Hubs142FSound
+
+@[expose] public section
 
 /-! # All three exterior stars of this biclique have compatible hub colours -/
 

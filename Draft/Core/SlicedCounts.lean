@@ -1,4 +1,8 @@
-import Mathlib.Data.Nat.Bitwise
+module
+
+public import Mathlib.Data.Nat.Bitwise
+
+@[expose] public section
 
 /-!
 # Cardinality bounds on simultaneous boundary assignments

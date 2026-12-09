@@ -1,4 +1,8 @@
-import Draft.Core.SpanningFrame
+module
+
+public import Draft.Core.SpanningFrame
+
+@[expose] public section
 
 /-! # Simultaneous link checks for run arms and a shared arm -/
 

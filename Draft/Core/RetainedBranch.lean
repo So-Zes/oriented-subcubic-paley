@@ -1,4 +1,8 @@
-import Draft.Core.LegPorts
+module
+
+public import Draft.Core.LegPorts
+
+@[expose] public section
 
 /-!
 # The retained neighbour at the branch in §11

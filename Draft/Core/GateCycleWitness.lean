@@ -1,4 +1,8 @@
-import Draft.Core.GatePackedModel
+module
+
+public import Draft.Core.GatePackedModel
+
+@[expose] public section
 
 /-!
 # Sparse tests excluding illegal edge-mode patterns

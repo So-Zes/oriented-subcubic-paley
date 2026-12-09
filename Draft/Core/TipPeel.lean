@@ -1,4 +1,8 @@
-import Draft.Core.TipForms
+module
+
+public import Draft.Core.TipForms
+
+@[expose] public section
 
 /-!
 # Erasing a low-degree internal vertex in a forcing half

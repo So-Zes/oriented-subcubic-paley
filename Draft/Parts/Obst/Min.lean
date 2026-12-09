@@ -1,5 +1,9 @@
-import Draft.Parts.Obst.Beta
-import Draft.Parts.Arcs.Patch
+module
+
+public import Draft.Parts.Obst.Beta
+public import Draft.Parts.Arcs.Patch
+
+@[expose] public section
 
 /-!
 # The least graph without map and without member of the list: bridges and 2-edge-cuts

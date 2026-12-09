@@ -1,4 +1,8 @@
-import Draft.Certificates.PaleySpokes
+module
+
+public import Draft.Certificates.PaleySpokes
+
+@[expose] public section
 
 namespace Seven
 

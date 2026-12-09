@@ -1,19 +1,23 @@
-import Draft.Core.LimbWordRows0
-import Draft.Core.LimbWordRows1
-import Draft.Core.LimbWordRows2
-import Draft.Core.LimbWordRows3
-import Draft.Core.LimbWordRows4
-import Draft.Core.LimbWordRows5
-import Draft.Core.LimbWordRows6
-import Draft.Core.LimbWordRows7
-import Draft.Core.LimbWordRows8
-import Draft.Core.LimbWordRows9
-import Draft.Core.LimbWordRows10
-import Draft.Core.LimbWordRows11
-import Draft.Core.LimbWordRows12
-import Draft.Core.LimbWordRows13
-import Draft.Core.LimbWordRows14
-import Draft.Core.LimbWordRows15
+module
+
+public import Draft.Core.LimbWordRows0
+public import Draft.Core.LimbWordRows1
+public import Draft.Core.LimbWordRows2
+public import Draft.Core.LimbWordRows3
+public import Draft.Core.LimbWordRows4
+public import Draft.Core.LimbWordRows5
+public import Draft.Core.LimbWordRows6
+public import Draft.Core.LimbWordRows7
+public import Draft.Core.LimbWordRows8
+public import Draft.Core.LimbWordRows9
+public import Draft.Core.LimbWordRows10
+public import Draft.Core.LimbWordRows11
+public import Draft.Core.LimbWordRows12
+public import Draft.Core.LimbWordRows13
+public import Draft.Core.LimbWordRows14
+public import Draft.Core.LimbWordRows15
+
+@[expose] public section
 
 /-! The two indexed arrays for all signs of a two-site limb. -/
 

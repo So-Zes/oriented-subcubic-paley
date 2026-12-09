@@ -1,7 +1,11 @@
-import Draft.Core.GateRowsData.Hubs014N
-import Draft.Core.GateRowsData.P0NW28
-import Draft.Core.GateRowsData.P1NW14
-import Draft.Core.GateRowsData.P4FW1
+module
+
+public import Draft.Core.GateRowsData.Hubs014N
+public import Draft.Core.GateRowsData.P0NW28
+public import Draft.Core.GateRowsData.P1NW14
+public import Draft.Core.GateRowsData.P4FW1
+
+@[expose] public section
 
 /-! # The three coefficient arrays of a signed star -/
 

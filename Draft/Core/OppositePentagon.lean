@@ -1,5 +1,9 @@
-import Draft.Core.PentagonThrough
-import Draft.Core.TreeArms
+module
+
+public import Draft.Core.PentagonThrough
+public import Draft.Core.TreeArms
+
+@[expose] public section
 
 /-!
 # The five contacts of a directed pentagon

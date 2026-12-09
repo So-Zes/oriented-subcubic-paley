@@ -1,4 +1,8 @@
-import Draft.Core.GateBits
+module
+
+public import Draft.Core.GateBits
+
+@[expose] public section
 
 /-!
 # Enumerating the names admitted by an exceptional colour tuple

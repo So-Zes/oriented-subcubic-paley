@@ -1,5 +1,9 @@
-import Draft.Core.GateCellWeights
-import Draft.Core.GateSuffixColumns
+module
+
+public import Draft.Core.GateCellWeights
+public import Draft.Core.GateSuffixColumns
+
+@[expose] public section
 
 /-! # Checking a fixed boundary prefix with shared intersections of suffix columns -/
 

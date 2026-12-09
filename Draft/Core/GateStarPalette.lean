@@ -1,4 +1,8 @@
-import Draft.Core.GateStarPaintable
+module
+
+public import Draft.Core.GateStarPaintable
+
+@[expose] public section
 
 /-! # Relabelling all six colours of a biclique by a Paley automorphism
 

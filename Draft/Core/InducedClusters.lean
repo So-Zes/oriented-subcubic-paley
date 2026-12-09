@@ -1,4 +1,8 @@
-import Draft.Core.ClusterShape
+module
+
+public import Draft.Core.ClusterShape
+
+@[expose] public section
 
 /-!
 # The induced clusters used by the gates

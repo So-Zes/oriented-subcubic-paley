@@ -1,4 +1,8 @@
-import Draft.Core.WordTrace
+module
+
+public import Draft.Core.WordTrace
+
+@[expose] public section
 
 /-! # Half-open intervals and vertex indices of a finite signed path -/
 

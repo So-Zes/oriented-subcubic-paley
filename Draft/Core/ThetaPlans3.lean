@@ -1,4 +1,8 @@
-import Draft.Core.ThetaFiveMasks
+module
+
+public import Draft.Core.ThetaFiveMasks
+
+@[expose] public section
 
 /-! Strategies, their legality, and their complete boundary spectra. -/
 

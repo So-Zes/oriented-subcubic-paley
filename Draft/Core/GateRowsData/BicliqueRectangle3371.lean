@@ -1,12 +1,16 @@
-import Draft.Core.GateJointLabels
-import Draft.Core.GateRowsData.P0FW1
-import Draft.Core.GateRowsData.P1FW49
-import Draft.Core.GateRowsData.P2FW1
-import Draft.Core.GateRowsData.P3FW1
-import Draft.Core.GateRowsData.P3NW98
-import Draft.Core.GateRowsData.P4FW686
-import Draft.Core.GateRowsData.P4NW49
-import Draft.Core.GateRowsData.P5FW1
+module
+
+public import Draft.Core.GateJointLabels
+public import Draft.Core.GateRowsData.P0FW1
+public import Draft.Core.GateRowsData.P1FW49
+public import Draft.Core.GateRowsData.P2FW1
+public import Draft.Core.GateRowsData.P3FW1
+public import Draft.Core.GateRowsData.P3NW98
+public import Draft.Core.GateRowsData.P4FW686
+public import Draft.Core.GateRowsData.P4NW49
+public import Draft.Core.GateRowsData.P5FW1
+
+@[expose] public section
 
 /-! # Common hub triples for a signed biclique frame -/
 

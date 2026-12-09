@@ -1,6 +1,10 @@
-import Draft.Core.ReversedLegs
-import Draft.Core.SelectedWordSigns
-import Draft.Core.ForkContacts
+module
+
+public import Draft.Core.ReversedLegs
+public import Draft.Core.SelectedWordSigns
+public import Draft.Core.ForkContacts
+
+@[expose] public section
 
 /-! # The same physical fork read from its other endpoint -/
 

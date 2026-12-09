@@ -1,4 +1,8 @@
-import Draft.Core.GateRowsData.BicliqueRectangle3119Chart
+module
+
+public import Draft.Core.GateRowsData.BicliqueRectangle3119Chart
+
+@[expose] public section
 
 /-! # Independent joint-mask checks on common hub triples -/
 

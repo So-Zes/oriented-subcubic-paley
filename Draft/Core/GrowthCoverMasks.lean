@@ -1,4 +1,9 @@
-import Draft.Core.PaletteMaskData
+module
+
+public import Draft.Core.PaletteMaskData
+import all Init.Data.Array.Basic
+
+@[expose] public section
 
 /-!
 # Bounded palettes meet the 24 enlarged-square masks

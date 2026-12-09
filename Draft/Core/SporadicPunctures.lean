@@ -1,5 +1,9 @@
-import Draft.Parts.Arcs.ObsTransport
-import Draft.Core.PaletteBridge
+module
+
+public import Draft.Parts.Arcs.ObsTransport
+public import Draft.Core.PaletteBridge
+
+@[expose] public section
 
 /-!
 # Every single arc deletion in a sporadic obstruction maps

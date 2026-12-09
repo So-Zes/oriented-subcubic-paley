@@ -1,7 +1,11 @@
-import Draft.Core.GateRowsData.BicliqueStripWidths
-import Draft.Core.GateRowsData.Hubs022N
-import Draft.Core.GateRowsData.Hubs223F
-import Draft.Core.GateRowsData.Hubs302F
+module
+
+public import Draft.Core.GateRowsData.BicliqueStripWidths
+public import Draft.Core.GateRowsData.Hubs022N
+public import Draft.Core.GateRowsData.Hubs223F
+public import Draft.Core.GateRowsData.Hubs302F
+
+@[expose] public section
 
 /-! # Common hub triples for a signed biclique frame -/
 

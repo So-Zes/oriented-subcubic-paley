@@ -1,6 +1,10 @@
-import Draft.Core.MixedRunPatch
-import Draft.Core.Induction
-import Draft.Parts.Arcs.Sparse
+module
+
+public import Draft.Core.MixedRunPatch
+public import Draft.Core.Induction
+public import Draft.Parts.Arcs.Sparse
+
+@[expose] public section
 
 /-!
 # Embedding the mixed-leaf patch in a cubic graph

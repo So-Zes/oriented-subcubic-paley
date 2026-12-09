@@ -1,6 +1,10 @@
-import Draft.Core.ThroughNumericData
-import Draft.Core.ThroughMaskIndex
-import Draft.Core.ThroughRuleBank3R73
+module
+
+public import Draft.Core.ThroughNumericData
+public import Draft.Core.ThroughMaskIndex
+public import Draft.Core.ThroughRuleBank3R73
+
+@[expose] public section
 
 /-! Certified physical routes for one group of removed matchings. -/
 

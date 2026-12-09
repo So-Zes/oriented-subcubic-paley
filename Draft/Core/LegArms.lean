@@ -1,5 +1,9 @@
-import Draft.Core.TreeLegs
-import Draft.Core.RunGeometry
+module
+
+public import Draft.Core.TreeLegs
+public import Draft.Core.RunGeometry
+
+@[expose] public section
 
 /-!
 # The arm incidences at the leaves and interior sites of two legs

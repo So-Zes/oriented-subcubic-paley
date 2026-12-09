@@ -1,4 +1,8 @@
-import Draft.Parts.Arcs.Patch
+module
+
+public import Draft.Parts.Arcs.Patch
+
+@[expose] public section
 
 /-!
 # Restoring a path of blocking vertices

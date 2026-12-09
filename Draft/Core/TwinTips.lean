@@ -1,4 +1,8 @@
-import Draft.Parts.Arcs.Patch
+module
+
+public import Draft.Parts.Arcs.Patch
+
+@[expose] public section
 
 /-!
 # Two degree-two vertices with the same neighbours

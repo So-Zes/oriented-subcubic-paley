@@ -1,5 +1,9 @@
-import Draft.Parts.Obst.MixedNeck
-import Draft.Parts.Arcs.Collapse
+module
+
+public import Draft.Parts.Obst.MixedNeck
+public import Draft.Parts.Arcs.Collapse
+
+@[expose] public section
 
 /-!
 # Leaves in cubic graphs

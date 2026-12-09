@@ -1,5 +1,9 @@
-import Draft.Core.ClusterReduction
-import Draft.Core.PinGeometry
+module
+
+public import Draft.Core.ClusterReduction
+public import Draft.Core.PinGeometry
+
+@[expose] public section
 
 /-!
 # Choosing a mappable pinned graph

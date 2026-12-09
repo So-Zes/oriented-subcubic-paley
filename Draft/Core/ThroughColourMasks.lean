@@ -1,4 +1,8 @@
-import Draft.Core.LimbMasks
+module
+
+public import Draft.Core.LimbMasks
+
+@[expose] public section
 
 /-!
 # Boundary colours of a pentagon with two through sites

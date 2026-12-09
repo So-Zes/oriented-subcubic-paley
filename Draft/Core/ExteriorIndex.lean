@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-! A displacement table for the 2,960 exterior graph masks. -/
 

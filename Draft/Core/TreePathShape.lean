@@ -1,4 +1,8 @@
-import Draft.Core.TreeExtension
+module
+
+public import Draft.Core.TreeExtension
+
+@[expose] public section
 
 /-!
 # The path case of the leg selection

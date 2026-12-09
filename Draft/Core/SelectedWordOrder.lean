@@ -1,6 +1,10 @@
-import Draft.Core.LegCutRoute
-import Draft.Core.LegPositions
-import Draft.Core.OpenExtraction
+module
+
+public import Draft.Core.LegCutRoute
+public import Draft.Core.LegPositions
+public import Draft.Core.OpenExtraction
+
+@[expose] public section
 
 /-! # Positions in the actual signed path word
 

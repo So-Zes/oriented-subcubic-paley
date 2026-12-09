@@ -1,4 +1,8 @@
-import Draft.Core.EndGateFastView
+module
+
+public import Draft.Core.EndGateFastView
+
+@[expose] public section
 
 /-! # The twelve boundary views of tight end 109 -/
 

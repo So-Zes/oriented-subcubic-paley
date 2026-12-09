@@ -1,10 +1,14 @@
-import Draft.Core.GateRowsData.Compact0Level0Part1
-import Draft.Core.GateRowsData.Compact0Level0Part2
-import Draft.Core.GateRowsData.Compact0Level0Part3
-import Draft.Core.GateRowsData.alpha1betaTransfers0
-import Draft.Core.GateRowsData.alpha1betaTransfers1
-import Draft.Core.GateRowsData.alpha1betaTransfers2
-import Draft.Core.GateTransferReading
+module
+
+public import Draft.Core.GateRowsData.Compact0Level0Part1
+public import Draft.Core.GateRowsData.Compact0Level0Part2
+public import Draft.Core.GateRowsData.Compact0Level0Part3
+public import Draft.Core.GateRowsData.alpha1betaTransfers0
+public import Draft.Core.GateRowsData.alpha1betaTransfers1
+public import Draft.Core.GateRowsData.alpha1betaTransfers2
+public import Draft.Core.GateTransferReading
+
+@[expose] public section
 
 /-! # Applying the printed transformations to the elementary gate -/
 

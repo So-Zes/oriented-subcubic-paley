@@ -1,5 +1,9 @@
-import Draft.Core.GateRequestIndex
-import Draft.Parts.Kernel.Rows
+module
+
+public import Draft.Core.GateRequestIndex
+public import Draft.Parts.Kernel.Rows
+
+@[expose] public section
 
 /-!
 # Reading gate tables from the referees' numerical library

@@ -1,5 +1,9 @@
-import Draft.Core.GateG1Rows
-import Draft.Core.GateBucketRead
+module
+
+public import Draft.Core.GateG1Rows
+public import Draft.Core.GateBucketRead
+
+@[expose] public section
 
 /-! # Separating the referee's numbered G1 rows from the remaining elementary gates -/
 

@@ -1,12 +1,16 @@
-import Draft.Core.GateRowsData.K4ProbeWalks
-import Draft.Core.GateProbeReading
-import Draft.Core.GateScreenRead
-import Draft.Core.GateG1Supply
-import Draft.Core.GateRowsData.K4Screen
-import Draft.Core.GateRowsData.K4CompactBank0
-import Draft.Core.GateRowsData.K4CompactBank1
-import Draft.Core.GateRowsData.K4CompactBank2
-import Draft.Core.GateRowsData.K4CompactBank3
+module
+
+public import Draft.Core.GateRowsData.K4ProbeWalks
+public import Draft.Core.GateProbeReading
+public import Draft.Core.GateScreenRead
+public import Draft.Core.GateG1Supply
+public import Draft.Core.GateRowsData.K4Screen
+public import Draft.Core.GateRowsData.K4CompactBank0
+public import Draft.Core.GateRowsData.K4CompactBank1
+public import Draft.Core.GateRowsData.K4CompactBank2
+public import Draft.Core.GateRowsData.K4CompactBank3
+
+@[expose] public section
 
 /-! # Separate the published G1 entries from the remaining elementary gate rows -/
 

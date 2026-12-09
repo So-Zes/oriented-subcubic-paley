@@ -1,9 +1,13 @@
-import Draft.Core.SquareRequestKeys
-import Draft.Core.BetaKeys0
-import Draft.Core.BetaKeys1
-import Draft.Core.BetaKeys2
-import Draft.Core.BetaKeys3
-import Draft.Core.BetaTranslate
+module
+
+public import Draft.Core.SquareRequestKeys
+public import Draft.Core.BetaKeys0
+public import Draft.Core.BetaKeys1
+public import Draft.Core.BetaKeys2
+public import Draft.Core.BetaKeys3
+public import Draft.Core.BetaTranslate
+
+@[expose] public section
 
 /-!
 # Locating the beta certificate for a requested arc

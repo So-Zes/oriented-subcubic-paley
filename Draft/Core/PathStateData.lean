@@ -1,4 +1,8 @@
-import Draft.Core.WindowMasks
+module
+
+public import Draft.Core.WindowMasks
+
+@[expose] public section
 
 /-!
 # Encoded representatives and witnesses for the alternating path

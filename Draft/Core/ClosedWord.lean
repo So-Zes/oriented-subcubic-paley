@@ -1,4 +1,8 @@
-import Draft.Core.WordColours
+module
+
+public import Draft.Core.WordColours
+
+@[expose] public section
 
 /-!
 # The no-open-arm word in Proposition 12.1

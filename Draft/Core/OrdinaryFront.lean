@@ -1,5 +1,9 @@
-import Draft.Core.OneOpenLetters
-import Draft.Core.OpenFront
+module
+
+public import Draft.Core.OneOpenLetters
+public import Draft.Core.OpenFront
+
+@[expose] public section
 
 /-! # A common five- or six-colour front for separated ordinary letters -/
 

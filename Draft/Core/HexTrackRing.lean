@@ -1,6 +1,10 @@
-import Draft.Core.HexOutside
-import Draft.Core.OppositeTemplate
-import Draft.Core.TrackWires
+module
+
+public import Draft.Core.HexOutside
+public import Draft.Core.OppositeTemplate
+public import Draft.Core.TrackWires
+
+@[expose] public section
 
 /-!
 # Actual six-cycle edges and the contacts in every hexagon table row

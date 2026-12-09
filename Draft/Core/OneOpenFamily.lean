@@ -1,12 +1,16 @@
-import Mathlib.Data.Fintype.Basic
-import Draft.Core.OneOpenSteps0
-import Draft.Core.OneOpenSteps1
-import Draft.Core.OneOpenSteps2
-import Draft.Core.OneOpenSteps3
-import Draft.Core.OneOpenSteps4
-import Draft.Core.OneOpenSteps5
-import Draft.Core.OneOpenSteps6
-import Draft.Core.OneOpenSteps7
+module
+
+public import Mathlib.Data.Fintype.Basic
+public import Draft.Core.OneOpenSteps0
+public import Draft.Core.OneOpenSteps1
+public import Draft.Core.OneOpenSteps2
+public import Draft.Core.OneOpenSteps3
+public import Draft.Core.OneOpenSteps4
+public import Draft.Core.OneOpenSteps5
+public import Draft.Core.OneOpenSteps6
+public import Draft.Core.OneOpenSteps7
+
+@[expose] public section
 
 /-!
 # The one-open-arm family is closed under all legal letters

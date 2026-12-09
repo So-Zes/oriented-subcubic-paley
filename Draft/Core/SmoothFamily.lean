@@ -1,5 +1,9 @@
-import Draft.Core.MarkGeometry
-import Draft.Core.Induction
+module
+
+public import Draft.Core.MarkGeometry
+public import Draft.Core.Induction
+
+@[expose] public section
 
 /-!
 # A family of marked through vertices

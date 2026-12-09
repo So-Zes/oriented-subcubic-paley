@@ -1,4 +1,8 @@
-import Draft.Core.GateSharedSuffix
+module
+
+public import Draft.Core.GateSharedSuffix
+
+@[expose] public section
 
 /-! # Boundary masks for one slot of a shared signed suffix -/
 

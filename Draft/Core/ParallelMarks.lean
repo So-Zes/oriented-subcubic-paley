@@ -1,5 +1,9 @@
-import Draft.Core.MoveDegree
-import Draft.Parts.Arcs.Chains
+module
+
+public import Draft.Core.MoveDegree
+public import Draft.Parts.Arcs.Chains
+
+@[expose] public section
 
 /-!
 # An obstruction avoids a repeated shore arc

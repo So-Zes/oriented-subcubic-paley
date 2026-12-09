@@ -1,5 +1,9 @@
-import Draft.Core.DrawCovariance
-import Draft.Core.WordHalves
+module
+
+public import Draft.Core.DrawCovariance
+public import Draft.Core.WordHalves
+
+@[expose] public section
 
 /-! # Selecting the same physical colour from normalised and reflected fork fronts -/
 

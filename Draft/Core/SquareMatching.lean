@@ -1,6 +1,10 @@
-import Draft.Core.FourFramePorts
-import Draft.Core.GrownCheck
-import Draft.Core.FiniteFourPole
+module
+
+public import Draft.Core.FourFramePorts
+public import Draft.Core.GrownCheck
+public import Draft.Core.FiniteFourPole
+
+@[expose] public section
 
 /-!
 # The graph outcomes for square strategies

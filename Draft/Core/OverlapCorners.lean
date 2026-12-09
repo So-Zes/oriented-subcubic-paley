@@ -1,6 +1,10 @@
-import Draft.Core.ChainCorners
-import Draft.Core.TipFrames
-import Draft.Core.TwinTips
+module
+
+public import Draft.Core.ChainCorners
+public import Draft.Core.TipFrames
+public import Draft.Core.TwinTips
+
+@[expose] public section
 
 /-!
 # A replacement obstruction meets the opposite pair of a tip square

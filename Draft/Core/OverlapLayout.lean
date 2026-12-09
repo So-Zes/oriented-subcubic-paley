@@ -1,6 +1,10 @@
-import Draft.Core.OverlapMasks
-import Draft.Core.PatchPortGraph
-import Draft.Core.PatchBoundary
+module
+
+public import Draft.Core.OverlapMasks
+public import Draft.Core.PatchPortGraph
+public import Draft.Core.PatchBoundary
+
+@[expose] public section
 
 /-!
 # Physical realisation of a two-pentagon strategy

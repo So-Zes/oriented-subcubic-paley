@@ -1,4 +1,8 @@
-import Draft.Core.ForkContacts
+module
+
+public import Draft.Core.ForkContacts
+
+@[expose] public section
 
 /-! # Directions at fork contacts and legality of a directed gate request
 

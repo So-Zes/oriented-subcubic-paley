@@ -1,6 +1,10 @@
-import Draft.Core.WindowMenus
-import Draft.Core.WindowTable
-import Draft.Core.WindowRing
+module
+
+public import Draft.Core.WindowMenus
+public import Draft.Core.WindowTable
+public import Draft.Core.WindowRing
+
+@[expose] public section
 
 /-!
 # Reading the window certificate on an actual cycle

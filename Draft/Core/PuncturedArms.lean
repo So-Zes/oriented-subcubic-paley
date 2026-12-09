@@ -1,6 +1,10 @@
-import Draft.Core.ArmTips
-import Draft.Core.JointSquare
-import Draft.Core.SeparatedCaps
+module
+
+public import Draft.Core.ArmTips
+public import Draft.Core.JointSquare
+public import Draft.Core.SeparatedCaps
+
+@[expose] public section
 
 /-!
 # Two requests puncture opposite caps

@@ -1,7 +1,11 @@
-import Draft.Core.GateRowsData.AlphaIrreducible14ModesScalarFields1327
-import Draft.Core.GateRowsData.ScalarOrbit1x1327Data
-import Draft.Core.GateRowsData.ScalarOrbit1x1327Locations
-import Draft.Core.GateRowsData.alpha1betaModesScalarFields1327
+module
+
+public import Draft.Core.GateRowsData.AlphaIrreducible14ModesScalarFields1327
+public import Draft.Core.GateRowsData.ScalarOrbit1x1327Data
+public import Draft.Core.GateRowsData.ScalarOrbit1x1327Locations
+public import Draft.Core.GateRowsData.alpha1betaModesScalarFields1327
+
+@[expose] public section
 
 /-! # Certifying consecutive physical scalar images -/
 

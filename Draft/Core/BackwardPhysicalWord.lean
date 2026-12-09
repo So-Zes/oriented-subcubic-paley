@@ -1,6 +1,10 @@
-import Draft.Core.WordHalves
-import Draft.Core.WordIntervals
-import Draft.Core.OpenExtraction
+module
+
+public import Draft.Core.WordHalves
+public import Draft.Core.WordIntervals
+public import Draft.Core.OpenExtraction
+
+@[expose] public section
 
 /-! # A prefix from the other leaf reads the oriented suffix backwards -/
 

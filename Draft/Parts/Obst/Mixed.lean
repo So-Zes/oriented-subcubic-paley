@@ -1,4 +1,8 @@
-import Draft.Parts.Obst.Pass
+module
+
+public import Draft.Parts.Obst.Pass
+
+@[expose] public section
 
 /-!
 # The least graph as a cubic graph with inequalities

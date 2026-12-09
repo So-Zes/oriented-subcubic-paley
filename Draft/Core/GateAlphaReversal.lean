@@ -1,5 +1,9 @@
-import Draft.Core.GateCoverReverse
-import Draft.Core.GatePackedModel
+module
+
+public import Draft.Core.GateCoverReverse
+public import Draft.Core.GatePackedModel
+
+@[expose] public section
 
 /-! # Reversing every arc of the numbered alpha gate -/
 

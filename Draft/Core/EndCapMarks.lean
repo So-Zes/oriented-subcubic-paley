@@ -1,5 +1,9 @@
-import Draft.Core.ModelMarks
-import Draft.Core.SmallModels
+module
+
+public import Draft.Core.ModelMarks
+public import Draft.Core.SmallModels
+
+@[expose] public section
 
 /-!
 # Marks on a single end of a chain

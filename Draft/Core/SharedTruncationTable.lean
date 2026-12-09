@@ -1,6 +1,10 @@
-import Draft.Core.TwoOpenWords
-import Draft.Core.FixedRows
-import Draft.Core.WordNormalization
+module
+
+public import Draft.Core.TwoOpenWords
+public import Draft.Core.FixedRows
+public import Draft.Core.WordNormalization
+
+@[expose] public section
 
 /-! # The E family with a shared arm and an oppositely read truncated run -/
 

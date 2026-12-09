@@ -1,11 +1,15 @@
-import Draft.Core.GateRowsData.BetaIrreducible0Book
-import Draft.Core.GateRowsData.BetaIrreducible0Expanded
-import Draft.Core.GateRowsData.BetaIrreducible2Book
-import Draft.Core.GateRowsData.BetaIrreducible2Expanded
-import Draft.Core.GateRowsData.BetaScalarPrefixes
-import Draft.Core.GateRowsData.beta1betaModesPart0
-import Draft.Core.GateScalarReceipt
-import Draft.Core.GateScalarWindows
+module
+
+public import Draft.Core.GateRowsData.BetaIrreducible0Book
+public import Draft.Core.GateRowsData.BetaIrreducible0Expanded
+public import Draft.Core.GateRowsData.BetaIrreducible2Book
+public import Draft.Core.GateRowsData.BetaIrreducible2Expanded
+public import Draft.Core.GateRowsData.BetaScalarPrefixes
+public import Draft.Core.GateRowsData.beta1betaModesPart0
+public import Draft.Core.GateScalarReceipt
+public import Draft.Core.GateScalarWindows
+
+@[expose] public section
 
 /-! # Numerical least-prefix receipts for the beta model -/
 

@@ -1,4 +1,8 @@
-import Draft.Core.FourPole
+module
+
+public import Draft.Core.FourPole
+
+@[expose] public section
 
 /-!
 # Separations inside the exterior of a four-pole

@@ -1,6 +1,10 @@
-import Draft.Core.InducedTemplate
-import Draft.Core.Induction
-import Draft.Parts.Arcs.Patch
+module
+
+public import Draft.Core.InducedTemplate
+public import Draft.Core.Induction
+public import Draft.Parts.Arcs.Patch
+
+@[expose] public section
 
 /-!
 # Reading ports of girth-five cubic patches

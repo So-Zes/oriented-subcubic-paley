@@ -1,4 +1,8 @@
-import Draft.Core.RequestTips
+module
+
+public import Draft.Core.RequestTips
+
+@[expose] public section
 
 /-!
 # A vertex-disjoint family of directed paths for inequality requests

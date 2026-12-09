@@ -1,5 +1,9 @@
-import Draft.Core.ForkLocalPositions
-import Draft.Core.FullOpenCases
+module
+
+public import Draft.Core.ForkLocalPositions
+public import Draft.Core.FullOpenCases
+
+@[expose] public section
 
 /-! # Separating the private local runs from each persistent contact -/
 

@@ -1,5 +1,9 @@
-import Draft.Core.RouteGeometry
-import Draft.Core.RunGeometry
+module
+
+public import Draft.Core.RouteGeometry
+public import Draft.Core.RunGeometry
+
+@[expose] public section
 
 /-!
 # The cycle through two adjacent arms and their tree route

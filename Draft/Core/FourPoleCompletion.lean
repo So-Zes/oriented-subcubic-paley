@@ -1,5 +1,9 @@
-import Draft.Core.SpanningRequests
-import Draft.Core.FourPoleRequests
+module
+
+public import Draft.Core.SpanningRequests
+public import Draft.Core.FourPoleRequests
+
+@[expose] public section
 
 /-!
 # The closed cases for two arcs and for a replacement tree

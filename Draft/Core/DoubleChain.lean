@@ -1,6 +1,10 @@
-import Draft.Core.FourPoleRequests
-import Draft.Core.PinEffectiveness
-import Draft.Core.TipPeel
+module
+
+public import Draft.Core.FourPoleRequests
+public import Draft.Core.PinEffectiveness
+public import Draft.Core.TipPeel
+
+@[expose] public section
 
 /-!
 # The exceptional case for two inequality requests

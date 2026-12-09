@@ -1,6 +1,10 @@
-import Draft.Core.LegMove
-import Draft.Core.OppositeRuns
-import Draft.Core.OppositeMark
+module
+
+public import Draft.Core.LegMove
+public import Draft.Core.OppositeRuns
+public import Draft.Core.OppositeMark
+
+@[expose] public section
 
 /-!
 # Orientation of the selected marked graph

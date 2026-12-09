@@ -1,4 +1,8 @@
-import Draft.Core.ThetaPaths
+module
+
+public import Draft.Core.ThetaPaths
+
+@[expose] public section
 
 /-! # Effective elements in a subdivided end piece
 

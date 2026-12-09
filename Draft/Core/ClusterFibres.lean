@@ -1,5 +1,9 @@
-import Draft.Core.ParallelMarks
-import Draft.Core.InducedClusters
+module
+
+public import Draft.Core.ParallelMarks
+public import Draft.Core.InducedClusters
+
+@[expose] public section
 
 /-!
 # Each clustered shore arc has exactly one physical move

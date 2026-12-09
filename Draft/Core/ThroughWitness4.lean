@@ -1,5 +1,9 @@
-import Draft.Core.ThroughFrameCheck
-import Draft.Core.ThroughMask4
+module
+
+public import Draft.Core.ThroughFrameCheck
+public import Draft.Core.ThroughMask4
+
+@[expose] public section
 
 /-! Explicit short circuits and shared-edge pentagon witnesses. -/
 

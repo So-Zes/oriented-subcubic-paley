@@ -1,5 +1,9 @@
-import Draft.Core.HexTrackRing
-import Draft.Core.OppositeDrawing
+module
+
+public import Draft.Core.HexTrackRing
+public import Draft.Core.OppositeDrawing
+
+@[expose] public section
 
 /-!
 # The hexagon joined to its alternating track

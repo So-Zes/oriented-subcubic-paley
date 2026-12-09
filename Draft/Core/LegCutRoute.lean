@@ -1,4 +1,8 @@
-import Draft.Core.LegCut
+module
+
+public import Draft.Core.LegCut
+
+@[expose] public section
 
 /-! # The ordered route removed by the selected reduction
 

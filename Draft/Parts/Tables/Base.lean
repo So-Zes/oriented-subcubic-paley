@@ -1,20 +1,24 @@
-import Draft.Parts.Tables.Interface
-import Draft.Parts.Kernel.Bridge
-import Draft.Parts.Tables.U_Ladder8
-import Draft.Parts.Tables.U_Theta10a
-import Draft.Parts.Tables.U_Theta10b
-import Draft.Parts.Tables.U_K4K33
-import Draft.Parts.Tables.U_K4Cube
-import Draft.Parts.Tables.U_K33Cube
-import Draft.Parts.Tables.U_CubeCube
-import Draft.Parts.Tables.U_FourK4_0
-import Draft.Parts.Tables.U_FourK4_1
-import Draft.Parts.Tables.U_FourK4_2
-import Draft.Parts.Tables.U_FourK4_3
-import Draft.Parts.Tables.U_FourK4_4
-import Draft.Parts.Tables.U_FourK4_5
-import Draft.Parts.Tables.U_FourK4_6
-import Draft.Parts.Tables.U_FourK4_7
+module
+
+public import Draft.Parts.Tables.Interface
+public import Draft.Parts.Kernel.Bridge
+public import Draft.Parts.Tables.U_Ladder8
+public import Draft.Parts.Tables.U_Theta10a
+public import Draft.Parts.Tables.U_Theta10b
+public import Draft.Parts.Tables.U_K4K33
+public import Draft.Parts.Tables.U_K4Cube
+public import Draft.Parts.Tables.U_K33Cube
+public import Draft.Parts.Tables.U_CubeCube
+public import Draft.Parts.Tables.U_FourK4_0
+public import Draft.Parts.Tables.U_FourK4_1
+public import Draft.Parts.Tables.U_FourK4_2
+public import Draft.Parts.Tables.U_FourK4_3
+public import Draft.Parts.Tables.U_FourK4_4
+public import Draft.Parts.Tables.U_FourK4_5
+public import Draft.Parts.Tables.U_FourK4_6
+public import Draft.Parts.Tables.U_FourK4_7
+
+@[expose] public section
 
 /-!
 # The base graphs and the three-sums

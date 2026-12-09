@@ -1,6 +1,10 @@
-import Draft.Core.DoubleStarGirth
-import Draft.Core.Induction
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Core.DoubleStarGirth
+public import Draft.Core.Induction
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # The signed source-sink tree on four given external names

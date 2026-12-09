@@ -1,4 +1,8 @@
-import Draft.Core.GateStarSweep
+module
+
+public import Draft.Core.GateStarSweep
+
+@[expose] public section
 
 /-! # Factored three-axis views shared by all biclique rectangles -/
 

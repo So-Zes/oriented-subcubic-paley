@@ -1,7 +1,11 @@
-import Draft.Core.SevenBits
-import Draft.Core.PentagonCharts
-import Draft.Core.OverlapLayout5
-import Draft.Core.OverlapLayout6
+module
+
+public import Draft.Core.SevenBits
+public import Draft.Core.PentagonCharts
+public import Draft.Core.OverlapLayout5
+public import Draft.Core.OverlapLayout6
+
+@[expose] public section
 
 /-!
 # Mapping the union of two pentagons sharing an edge

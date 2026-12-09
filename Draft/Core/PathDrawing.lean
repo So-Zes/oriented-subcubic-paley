@@ -1,5 +1,9 @@
-import Draft.Core.PathStateClosure
-import Draft.Parts.Arcs.Patch
+module
+
+public import Draft.Core.PathStateClosure
+public import Draft.Parts.Arcs.Patch
+
+@[expose] public section
 
 /-!
 # Reading alternating endpoint relations as actual maps of a named path

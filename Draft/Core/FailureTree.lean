@@ -1,12 +1,16 @@
-import Draft.Core.BlockingDichotomy
-import Draft.Core.CleanCycle
-import Draft.Core.SingletonTree
-import Draft.Core.TwoSiteTree
-import Draft.Core.EndFacts
-import Draft.Core.SquareConclusion
-import Draft.Core.ThetaFive
-import Draft.Core.OverlapColour
-import Draft.Core.ThroughPentagon
+module
+
+public import Draft.Core.BlockingDichotomy
+public import Draft.Core.CleanCycle
+public import Draft.Core.SingletonTree
+public import Draft.Core.TwoSiteTree
+public import Draft.Core.EndFacts
+public import Draft.Core.SquareConclusion
+public import Draft.Core.ThetaFive
+public import Draft.Core.OverlapColour
+public import Draft.Core.ThroughPentagon
+
+@[expose] public section
 
 /-! # The surviving source component of a least failure -/
 

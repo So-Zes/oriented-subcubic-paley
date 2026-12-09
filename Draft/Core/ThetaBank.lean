@@ -1,19 +1,22 @@
-import Draft.Core.ThetaRegular
-import Draft.Core.ThetaPlans0
-import Draft.Core.ThetaPlans1
-import Draft.Core.ThetaPlans2
-import Draft.Core.ThetaPlans3
-import Draft.Core.ThetaPlans4
-import Draft.Core.ThetaPlans5
-import Draft.Core.ThetaPlans6
-import Draft.Core.ThetaPlans7
-import Draft.Core.ThetaPlans8
-import Draft.Core.ThetaPlans9
-import Draft.Core.ThetaPlans10
-import Draft.Core.ThetaPlans11
-import Draft.Core.ThetaPlans12
-import Draft.Core.ThetaPlans13
+module
 
+public import Draft.Core.ThetaRegular
+public import Draft.Core.ThetaPlans0
+public import Draft.Core.ThetaPlans1
+public import Draft.Core.ThetaPlans2
+public import Draft.Core.ThetaPlans3
+public import Draft.Core.ThetaPlans4
+public import Draft.Core.ThetaPlans5
+public import Draft.Core.ThetaPlans6
+public import Draft.Core.ThetaPlans7
+public import Draft.Core.ThetaPlans8
+public import Draft.Core.ThetaPlans9
+public import Draft.Core.ThetaPlans10
+public import Draft.Core.ThetaPlans11
+public import Draft.Core.ThetaPlans12
+public import Draft.Core.ThetaPlans13
+
+@[expose] public section
 
 namespace Seven.Theta.FiveMasks
 open NamedQuery

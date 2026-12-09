@@ -1,5 +1,9 @@
-import Draft.Core.GrownCheck
-import Draft.Core.PaletteCodes
+module
+
+public import Draft.Core.GrownCheck
+public import Draft.Core.PaletteCodes
+
+@[expose] public section
 
 /-! Shared four-port colour menus for the bounded completions. -/
 

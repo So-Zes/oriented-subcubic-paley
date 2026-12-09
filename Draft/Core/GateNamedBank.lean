@@ -1,5 +1,9 @@
-import Draft.Core.GateNamedPlacement
-import Draft.Core.PackedGates
+module
+
+public import Draft.Core.GateNamedPlacement
+public import Draft.Core.PackedGates
+
+@[expose] public section
 
 /-!
 # Finite rows for elementary gates with coincident exterior names

@@ -1,8 +1,12 @@
-import Draft.Core.GatePackedModel
-import Draft.Core.GateRowsData.Compact0Level0Part0
-import Draft.Core.GateRowsData.Compact0Level0Part2
-import Draft.Core.GateRowsData.K4Modes
-import Draft.Core.GateSuppressedTable
+module
+
+public import Draft.Core.GatePackedModel
+public import Draft.Core.GateRowsData.Compact0Level0Part0
+public import Draft.Core.GateRowsData.Compact0Level0Part2
+public import Draft.Core.GateRowsData.K4Modes
+public import Draft.Core.GateSuppressedTable
+
+@[expose] public section
 
 /-! # Coverage of the elementary signed stencils -/
 

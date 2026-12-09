@@ -1,4 +1,8 @@
-import Draft.Core.OverlapMasks5_0
+module
+
+public import Draft.Core.OverlapMasks5_0
+
+@[expose] public section
 
 /-! Strategy indices and their boundary spectra for every orientation of both limbs. -/
 

@@ -1,4 +1,8 @@
-import Draft.Core.ThroughNumericCharts
+module
+
+public import Draft.Core.ThroughNumericCharts
+
+@[expose] public section
 
 /-! Finite checks for retained edges and exposed contacts of a through-pentagon. -/
 

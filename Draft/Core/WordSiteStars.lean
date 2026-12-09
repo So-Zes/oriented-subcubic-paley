@@ -1,4 +1,8 @@
-import Draft.Core.SelectedWordOrder
+module
+
+public import Draft.Core.SelectedWordOrder
+
+@[expose] public section
 
 /-! # Exact physical stars along the selected path word
 

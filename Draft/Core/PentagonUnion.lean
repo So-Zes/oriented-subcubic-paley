@@ -1,4 +1,8 @@
-import Draft.Core.ThetaChart
+module
+
+public import Draft.Core.ThetaChart
+
+@[expose] public section
 
 /-!
 # The union of two pentagons with a common edge

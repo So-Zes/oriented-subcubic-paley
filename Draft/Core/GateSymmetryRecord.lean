@@ -1,5 +1,9 @@
-import Draft.Core.GateFrameRecord
-import Draft.Core.GateG1Codes
+module
+
+public import Draft.Core.GateFrameRecord
+public import Draft.Core.GateG1Codes
+
+@[expose] public section
 
 /-! # Pure rule and slot checks for an alternative numbering of a complete G1 row -/
 

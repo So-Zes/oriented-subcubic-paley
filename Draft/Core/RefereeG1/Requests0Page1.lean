@@ -1,8 +1,12 @@
-import Draft.Core.GatePublishedPlan
-import Draft.Parts.Tables.GateG1_00
-import Draft.Parts.Tables.GateG1_01
-import Draft.Parts.Tables.GateG1_02
-import Draft.Parts.Tables.GateG1_03
+module
+
+public import Draft.Core.GatePublishedPlan
+public import Draft.Parts.Tables.GateG1_00
+public import Draft.Parts.Tables.GateG1_01
+public import Draft.Parts.Tables.GateG1_02
+public import Draft.Parts.Tables.GateG1_03
+
+@[expose] public section
 
 /-! # Published gate rows and their adjacent exterior requests -/
 

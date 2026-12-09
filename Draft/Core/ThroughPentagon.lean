@@ -1,6 +1,10 @@
-import Draft.Core.ThroughGeometry
-import Draft.Core.ThroughModelTable
-import Draft.Core.ThroughColourTable
+module
+
+public import Draft.Core.ThroughGeometry
+public import Draft.Core.ThroughModelTable
+public import Draft.Core.ThroughColourTable
+
+@[expose] public section
 
 /-! # Nonadjacent through sites on a pentagon force their outer arms to block -/
 

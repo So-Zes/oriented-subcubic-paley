@@ -1,4 +1,8 @@
-import Draft.Core.SquareStrategies
+module
+
+public import Draft.Core.SquareStrategies
+
+@[expose] public section
 
 /-!
 # Strategies for all 256 orientations of the square and its four spokes

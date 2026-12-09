@@ -1,6 +1,10 @@
-import Draft.Core.GateRowsData.doubleK4RevRows3
-import Draft.Core.GateRowsData.doubleK4RevRows4
-import Draft.Core.GateRowsData.doubleK4RevRows5
+module
+
+public import Draft.Core.GateRowsData.doubleK4RevRows3
+public import Draft.Core.GateRowsData.doubleK4RevRows4
+public import Draft.Core.GateRowsData.doubleK4RevRows5
+
+@[expose] public section
 
 /-! # Consecutive prefix spans for the printed gate placements -/
 

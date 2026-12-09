@@ -1,6 +1,10 @@
-import Draft.Core.HexSites
-import Draft.Core.RouteIntervals
-import Draft.Core.TrackWires
+module
+
+public import Draft.Core.HexSites
+public import Draft.Core.RouteIntervals
+public import Draft.Core.TrackWires
+
+@[expose] public section
 
 /-!
 # A hexagon with its four sites ordered on the actual legs

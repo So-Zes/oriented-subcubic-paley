@@ -1,6 +1,10 @@
-import Draft.Core.CapPinKeys
-import Draft.Core.LegReductionData
-import Draft.Core.PinEffectiveness
+module
+
+public import Draft.Core.CapPinKeys
+public import Draft.Core.LegReductionData
+public import Draft.Core.PinEffectiveness
+
+@[expose] public section
 
 /-! # Effective physical pins carried by an end
 

@@ -1,5 +1,9 @@
-import Draft.Core.GateRowsData.prism1Rows2
-import Draft.Core.GateRowsData.prism1Rows3
+module
+
+public import Draft.Core.GateRowsData.prism1Rows2
+public import Draft.Core.GateRowsData.prism1Rows3
+
+@[expose] public section
 
 /-! # Consecutive prefix spans for the printed gate placements -/
 

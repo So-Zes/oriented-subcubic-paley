@@ -1,5 +1,9 @@
-import Draft.Core.GateCoreNames
-import Draft.Core.BicliquePins
+module
+
+public import Draft.Core.GateCoreNames
+public import Draft.Core.BicliquePins
+
+@[expose] public section
 
 /-!
 # Giving all elementary physical clusters their directed standard names

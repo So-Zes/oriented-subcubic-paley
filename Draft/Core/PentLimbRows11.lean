@@ -1,6 +1,10 @@
-import Draft.Core.PentLimbKernel
-import Draft.Core.PentLimbDense2
-import Draft.Core.PentLimbWide11
+module
+
+public import Draft.Core.PentLimbKernel
+public import Draft.Core.PentLimbDense2
+public import Draft.Core.PentLimbWide11
+
+@[expose] public section
 
 /-! The three-site label relation for the four literal limb rows. -/
 

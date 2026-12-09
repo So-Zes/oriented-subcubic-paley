@@ -1,4 +1,8 @@
-import Draft.Core.GateMaskColumns
+module
+
+public import Draft.Core.GateMaskColumns
+
+@[expose] public section
 
 /-!
 # A checked row for a numbered cluster gate

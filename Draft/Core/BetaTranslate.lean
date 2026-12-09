@@ -1,4 +1,8 @@
-import Draft.Core.BetaChecks
+module
+
+public import Draft.Core.BetaChecks
+
+@[expose] public section
 
 /-!
 # Restoring the translation on the beta patch

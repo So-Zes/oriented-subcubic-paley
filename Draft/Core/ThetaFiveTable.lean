@@ -1,13 +1,17 @@
-import Draft.Core.ThetaBank
-import Draft.Core.LimbTable
-import Draft.Core.ThetaCover0
-import Draft.Core.ThetaCover1
-import Draft.Core.ThetaCover2
-import Draft.Core.ThetaCover3
-import Draft.Core.ThetaCover4
-import Draft.Core.ThetaCover5
-import Draft.Core.ThetaCover6
-import Draft.Core.ThetaCover7
+module
+
+public import Draft.Core.ThetaBank
+public import Draft.Core.LimbTable
+public import Draft.Core.ThetaCover0
+public import Draft.Core.ThetaCover1
+public import Draft.Core.ThetaCover2
+public import Draft.Core.ThetaCover3
+public import Draft.Core.ThetaCover4
+public import Draft.Core.ThetaCover5
+public import Draft.Core.ThetaCover6
+public import Draft.Core.ThetaCover7
+
+@[expose] public section
 
 /-! Read the checked products as extensions of the physical five-port chart. -/
 

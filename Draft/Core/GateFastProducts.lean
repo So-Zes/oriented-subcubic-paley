@@ -1,5 +1,9 @@
-import Draft.Core.GateMaskBlocks
-import Draft.Core.GateJointSpacing
+module
+
+public import Draft.Core.GateMaskBlocks
+public import Draft.Core.GateJointSpacing
+
+@[expose] public section
 
 /-!
 # Exterior products for wide and one-column biclique frames

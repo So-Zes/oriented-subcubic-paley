@@ -1,6 +1,10 @@
-import Draft.Core.BoundedGraphList
-import Draft.Core.ExteriorKeys
-import Draft.Core.PairTable
+module
+
+public import Draft.Core.BoundedGraphList
+public import Draft.Core.ExteriorKeys
+public import Draft.Core.PairTable
+
+@[expose] public section
 
 /-!
 # Decoding the admissible cuts of a bounded cubic template

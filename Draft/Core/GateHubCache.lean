@@ -1,4 +1,8 @@
-import Draft.Core.GateStarPlanes
+module
+
+public import Draft.Core.GateStarPlanes
+
+@[expose] public section
 
 /-! # Reusing the projection of one hub triple across biclique rectangles -/
 

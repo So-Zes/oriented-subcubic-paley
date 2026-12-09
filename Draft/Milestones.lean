@@ -1,13 +1,17 @@
-import Draft.Core.BlockingDichotomy
-import Draft.Core.SingletonTree
-import Draft.Core.EndRobust
-import Draft.Core.CleanCycle
-import Draft.Core.TwoSiteTree
-import Draft.Core.InductionGeometry
-import Draft.Core.GeometryStep
-import Draft.Core.ElementaryGatesFromG1
-import Draft.Core.RefereeG1.All
-import Draft.Parts.Core.All
+module
+
+public import Draft.Core.BlockingDichotomy
+public import Draft.Core.SingletonTree
+public import Draft.Core.EndRobust
+public import Draft.Core.CleanCycle
+public import Draft.Core.TwoSiteTree
+public import Draft.Core.InductionGeometry
+public import Draft.Core.GeometryStep
+public import Draft.Core.ElementaryGatesFromG1
+public import Draft.Core.RefereeG1.All
+public import Draft.Parts.Core.All
+
+@[expose] public section
 
 /-!
 # The induction step for cubic orientations

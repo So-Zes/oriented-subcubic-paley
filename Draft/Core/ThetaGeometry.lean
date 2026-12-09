@@ -1,6 +1,10 @@
-import Draft.Core.ThetaChart
-import Draft.Core.ThetaBackupMasks
-import Draft.Core.EndRobust
+module
+
+public import Draft.Core.ThetaChart
+public import Draft.Core.ThetaBackupMasks
+public import Draft.Core.EndRobust
+
+@[expose] public section
 
 /-!
 # Complete five-port reduction for Lemma 7.1

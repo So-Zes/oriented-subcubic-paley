@@ -1,4 +1,8 @@
-import Draft.Parts.Basic
+module
+
+public import Draft.Parts.Basic
+
+@[expose] public section
 
 /-!
 # Finite tables used by the proof of Theorem S (statements only)

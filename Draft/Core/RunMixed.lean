@@ -1,5 +1,9 @@
-import Draft.Core.RunPlans
-import Draft.Core.MixedRunShore
+module
+
+public import Draft.Core.RunPlans
+public import Draft.Core.MixedRunShore
+
+@[expose] public section
 
 /-!
 # A good run beginning at a mixed site

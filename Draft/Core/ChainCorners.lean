@@ -1,5 +1,9 @@
-import Draft.Core.EndPieces
-import Draft.Parts.Arcs.Short
+module
+
+public import Draft.Core.EndPieces
+public import Draft.Parts.Arcs.Short
+
+@[expose] public section
 
 /-!
 # Local corners in forcing chains

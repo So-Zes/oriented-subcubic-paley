@@ -1,4 +1,8 @@
-import Draft.Core.GateExceptionForm
+module
+
+public import Draft.Core.GateExceptionForm
+
+@[expose] public section
 
 /-! # Block numbers in the physical exception permutation -/
 

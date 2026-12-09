@@ -1,5 +1,9 @@
-import Draft.Core.OverlapProducts
-import Draft.Core.PentLimbWide10
+module
+
+public import Draft.Core.OverlapProducts
+public import Draft.Core.PentLimbWide10
+
+@[expose] public section
 
 /-! Coverage by the 21 hub products for both port layouts. -/
 

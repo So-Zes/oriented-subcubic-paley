@@ -1,5 +1,9 @@
-import Draft.Core.CapNames
-import Draft.Core.SeparatedCaps
+module
+
+public import Draft.Core.CapNames
+public import Draft.Core.SeparatedCaps
+
+@[expose] public section
 
 /-!
 # A common ten-site representation of all bounded obstructions

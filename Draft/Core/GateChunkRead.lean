@@ -1,4 +1,8 @@
-import Draft.Core.GateChunkIndex
+module
+
+public import Draft.Core.GateChunkIndex
+
+@[expose] public section
 
 /-! # Reading a checked prefix block at actual gate colours -/
 

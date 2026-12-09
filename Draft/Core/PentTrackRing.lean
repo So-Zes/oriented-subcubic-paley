@@ -1,6 +1,10 @@
-import Draft.Core.TrackWires
-import Draft.Core.OppositeTemplate
-import Draft.Core.OppositeMarkSites
+module
+
+public import Draft.Core.TrackWires
+public import Draft.Core.OppositeTemplate
+public import Draft.Core.OppositeMarkSites
+
+@[expose] public section
 
 /-!
 # Actual ring and track incidences for the opposite run and mark

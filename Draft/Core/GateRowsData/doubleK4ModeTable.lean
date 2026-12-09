@@ -1,7 +1,11 @@
-import Draft.Core.GateRowsData.doubleK4ModeSpans0
-import Draft.Core.GateRowsData.doubleK4ModeSpans1
-import Draft.Core.GateRowsData.doubleK4ModeSpans2
-import Draft.Core.GateRowsData.doubleK4ModeSpans3
+module
+
+public import Draft.Core.GateRowsData.doubleK4ModeSpans0
+public import Draft.Core.GateRowsData.doubleK4ModeSpans1
+public import Draft.Core.GateRowsData.doubleK4ModeSpans2
+public import Draft.Core.GateRowsData.doubleK4ModeSpans3
+
+@[expose] public section
 
 /-! # All unrestricted numerical charts of one elementary obstruction -/
 

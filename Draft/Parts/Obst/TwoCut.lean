@@ -1,4 +1,8 @@
-import Draft.Parts.Obst.Min
+module
+
+public import Draft.Parts.Obst.Min
+
+@[expose] public section
 
 /-!
 # Two-edge cuts of the least graph

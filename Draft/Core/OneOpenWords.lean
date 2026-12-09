@@ -1,4 +1,8 @@
-import Draft.Core.OpenRowRules
+module
+
+public import Draft.Core.OpenRowRules
+
+@[expose] public section
 
 /-!
 # Arbitrary-length words with one open arm

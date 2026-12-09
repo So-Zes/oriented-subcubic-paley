@@ -1,6 +1,10 @@
-import Draft.Core.ThetaGeometry
-import Draft.Core.ThetaFiveTable
-import Draft.Core.ThetaBackups
+module
+
+public import Draft.Core.ThetaGeometry
+public import Draft.Core.ThetaFiveTable
+public import Draft.Core.ThetaBackups
+
+@[expose] public section
 
 /-! # Exclusion of the seven-vertex theta in a least failure -/
 

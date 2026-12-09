@@ -1,4 +1,8 @@
-import Draft.Core.GateStarProfiles
+module
+
+public import Draft.Core.GateStarProfiles
+
+@[expose] public section
 
 /-! # The simultaneous exterior-colouring criterion for three stars -/
 

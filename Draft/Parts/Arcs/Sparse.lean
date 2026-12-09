@@ -1,4 +1,8 @@
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # The sparse criterion of the library for arc sets; Lemma 4.1

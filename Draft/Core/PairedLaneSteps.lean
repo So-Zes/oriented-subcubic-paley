@@ -1,4 +1,8 @@
-import Draft.Core.TwoOpenBank
+module
+
+public import Draft.Core.TwoOpenBank
+
+@[expose] public section
 
 /-! Whole-word comparisons for the nine seven-colour lanes. -/
 

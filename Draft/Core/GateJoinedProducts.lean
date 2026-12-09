@@ -1,4 +1,8 @@
-import Draft.Core.GateFastProducts
+module
+
+public import Draft.Core.GateFastProducts
+
+@[expose] public section
 
 /-!
 # Joining two grids of exterior inputs along the first coordinate

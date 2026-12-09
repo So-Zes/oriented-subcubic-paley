@@ -1,4 +1,8 @@
-import Draft.Parts.Kernel.Slice
+module
+
+public import Draft.Parts.Kernel.Slice
+
+@[expose] public section
 
 /-!
 # Bit-sliced budget and cycle screening of ternary gate placements

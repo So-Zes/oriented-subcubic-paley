@@ -1,5 +1,9 @@
-import Draft.Core.GateColumnBlocks
-import Draft.Parts.Kernel.RowCache
+module
+
+public import Draft.Core.GateColumnBlocks
+public import Draft.Parts.Kernel.RowCache
+
+@[expose] public section
 
 /-! # Constructing a port's shared column chart from its 49 endpoint colours -/
 

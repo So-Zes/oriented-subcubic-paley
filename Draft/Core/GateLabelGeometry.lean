@@ -1,4 +1,8 @@
-import Draft.Core.GateRowBank
+module
+
+public import Draft.Core.GateRowBank
+
+@[expose] public section
 
 /-!
 # Distinct exterior names from paths inside the numbered gate

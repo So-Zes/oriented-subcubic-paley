@@ -1,7 +1,11 @@
-import Draft.Core.SharedTruncationTable
-import Draft.Core.TruncatedSuffix
-import Draft.Core.PairOpenEnds
-import Draft.Core.WordHalves
+module
+
+public import Draft.Core.SharedTruncationTable
+public import Draft.Core.TruncatedSuffix
+public import Draft.Core.PairOpenEnds
+public import Draft.Core.WordHalves
+
+@[expose] public section
 
 /-! # Reading the E suffix on the original shared arm and run ports -/
 

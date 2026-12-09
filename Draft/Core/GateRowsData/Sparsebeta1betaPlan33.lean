@@ -1,7 +1,11 @@
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan33Points0
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan33Points1
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan33Points2
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan33Points3
+module
+
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan33Points0
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan33Points1
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan33Points2
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan33Points3
+
+@[expose] public section
 
 namespace Seven.GateBits.Sparsebeta1betaPlan33
 

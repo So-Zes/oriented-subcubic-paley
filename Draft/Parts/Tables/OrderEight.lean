@@ -1,8 +1,12 @@
-import Draft.Parts.Contract
-import Draft.Parts.Arcs.Calc
-import Draft.Parts.Kernel.Bridge
-import Draft.Parts.Tables.U_Ladder8
-import Draft.Parts.Tables.CubeCopies
+module
+
+public import Draft.Parts.Contract
+public import Draft.Parts.Arcs.Calc
+public import Draft.Parts.Kernel.Bridge
+public import Draft.Parts.Tables.U_Ladder8
+public import Draft.Parts.Tables.CubeCopies
+
+@[expose] public section
 
 /-!
 # Order eight

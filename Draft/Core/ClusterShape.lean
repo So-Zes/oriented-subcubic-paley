@@ -1,6 +1,10 @@
-import Draft.Core.BicliqueFrame
-import Draft.Core.ClusterExchange
-import Draft.Core.CommonSupport
+module
+
+public import Draft.Core.BicliqueFrame
+public import Draft.Core.ClusterExchange
+public import Draft.Core.CommonSupport
+
+@[expose] public section
 
 /-!
 # Classification of a nonsingle obstruction cluster

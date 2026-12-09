@@ -1,5 +1,9 @@
-import Draft.Core.ThroughNumericCharts
-import Draft.Core.ThroughPatternCover
+module
+
+public import Draft.Core.ThroughNumericCharts
+public import Draft.Core.ThroughPatternCover
+
+@[expose] public section
 
 /-! # Port orders realising each of the thirty possible contacts -/
 

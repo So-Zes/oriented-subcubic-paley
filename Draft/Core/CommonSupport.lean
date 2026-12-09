@@ -1,8 +1,12 @@
-import Draft.Core.ClusterCrossing
-import Draft.Core.CutPorts
-import Draft.Core.ForcedEqualSquare
-import Draft.Core.TwinTips
-import Draft.Core.ObstructionClusters
+module
+
+public import Draft.Core.ClusterCrossing
+public import Draft.Core.CutPorts
+public import Draft.Core.ForcedEqualSquare
+public import Draft.Core.TwinTips
+public import Draft.Core.ObstructionClusters
+
+@[expose] public section
 
 /-!
 # Two obstructions meeting at a vertex have equal support

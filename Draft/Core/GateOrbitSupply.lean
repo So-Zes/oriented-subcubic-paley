@@ -1,6 +1,10 @@
-import Draft.Core.GateRankedSpan
-import Draft.Core.GateScale
-import Draft.Core.GateChunkCover
+module
+
+public import Draft.Core.GateRankedSpan
+public import Draft.Core.GateScale
+public import Draft.Core.GateChunkCover
+
+@[expose] public section
 
 /-! # Restoring every boundary from one of three scalar-equivalent prefixes -/
 

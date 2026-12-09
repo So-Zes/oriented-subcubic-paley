@@ -1,5 +1,9 @@
-import Draft.Core.LimbWordReading
-import Draft.Core.LimbWordIndex
+module
+
+public import Draft.Core.LimbWordReading
+public import Draft.Core.LimbWordIndex
+
+@[expose] public section
 
 /-! The complete checked library for every two-site limb. -/
 

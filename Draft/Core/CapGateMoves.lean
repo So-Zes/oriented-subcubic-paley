@@ -1,7 +1,11 @@
-import Draft.Core.CapMoveKeys
-import Draft.Core.MoveGate
-import Draft.Core.ClusterFibres
-import Draft.Core.EndGateLabels
+module
+
+public import Draft.Core.CapMoveKeys
+public import Draft.Core.MoveGate
+public import Draft.Core.ClusterFibres
+public import Draft.Core.EndGateLabels
+
+@[expose] public section
 
 /-! # Labelling the direct, marked and run arcs of a cap
 

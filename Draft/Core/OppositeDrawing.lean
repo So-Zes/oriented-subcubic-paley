@@ -1,5 +1,9 @@
-import Draft.Core.OppositeTemplate
-import Draft.Core.OppositeColours
+module
+
+public import Draft.Core.OppositeTemplate
+public import Draft.Core.OppositeColours
+
+@[expose] public section
 
 /-!
 # Gluing the path and the directed cycle to an exterior map

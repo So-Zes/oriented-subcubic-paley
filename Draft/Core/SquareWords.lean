@@ -1,6 +1,10 @@
-import Draft.Core.SquareChainTable
-import Draft.Core.EndPieces
-import Draft.Parts.Arcs.Patch
+module
+
+public import Draft.Core.SquareChainTable
+public import Draft.Core.EndPieces
+public import Draft.Parts.Arcs.Patch
+
+@[expose] public section
 
 /-!
 # Maps of a sequence of joined squares

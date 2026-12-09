@@ -1,5 +1,9 @@
-import Draft.Parts.Arcs.Calc
-import Draft.Parts.Arcs.ObsTransport
+module
+
+public import Draft.Parts.Arcs.Calc
+public import Draft.Parts.Arcs.ObsTransport
+
+@[expose] public section
 
 /-!
 # Chains with a β end; the pivot lemma

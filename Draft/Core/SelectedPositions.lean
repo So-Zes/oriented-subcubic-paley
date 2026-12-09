@@ -1,5 +1,9 @@
-import Draft.Core.LegPositions
-import Draft.Core.SelectedPairs
+module
+
+public import Draft.Core.LegPositions
+public import Draft.Core.SelectedPairs
+
+@[expose] public section
 
 /-!
 # Positions of the actual moves at each selected cut

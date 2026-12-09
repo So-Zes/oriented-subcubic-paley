@@ -1,4 +1,8 @@
-import Draft.Core.LegRunIndex
+module
+
+public import Draft.Core.LegRunIndex
+
+@[expose] public section
 
 /-! # Reversing the order of a full choice of legs
 

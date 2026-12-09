@@ -1,5 +1,9 @@
-import Draft.Parts.Kernel.Slice
-import Draft.Core.SlicedCounts
+module
+
+public import Draft.Parts.Kernel.Slice
+public import Draft.Core.SlicedCounts
+
+@[expose] public section
 
 /-!
 # Bit-sliced computation for the two ends of a chain

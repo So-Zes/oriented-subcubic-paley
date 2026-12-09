@@ -1,39 +1,43 @@
-import Draft.Core.GateRowsData.BetaIrreducible21Rows16
-import Draft.Core.GateRowsData.BetaIrreducible21Rows17
-import Draft.Core.GateRowsData.BetaIrreducible21Rows18
-import Draft.Core.GateRowsData.BetaIrreducible21Rows19
-import Draft.Core.GateRowsData.BetaIrreducible21Rows20
-import Draft.Core.GateRowsData.BetaIrreducible21Rows21
-import Draft.Core.GateRowsData.BetaIrreducible21Rows22
-import Draft.Core.GateRowsData.BetaIrreducible21Rows23
-import Draft.Core.GateRowsData.BetaIrreducible21Rows24
-import Draft.Core.GateRowsData.BetaIrreducible21Rows25
-import Draft.Core.GateRowsData.BetaIrreducible21Rows26
-import Draft.Core.GateRowsData.BetaIrreducible21Rows27
-import Draft.Core.GateRowsData.BetaIrreducible21Rows28
-import Draft.Core.GateRowsData.BetaIrreducible21Rows29
-import Draft.Core.GateRowsData.BetaIrreducible21Rows30
-import Draft.Core.GateRowsData.BetaIrreducible21Rows31
-import Draft.Core.GateRowsData.BetaIrreducible21Rows32
-import Draft.Core.GateRowsData.BetaIrreducible21Rows33
-import Draft.Core.GateRowsData.BetaIrreducible21Rows34
-import Draft.Core.GateRowsData.BetaIrreducible21Rows35
-import Draft.Core.GateRowsData.BetaIrreducible21Rows36
-import Draft.Core.GateRowsData.BetaIrreducible21Rows37
-import Draft.Core.GateRowsData.BetaIrreducible21Rows38
-import Draft.Core.GateRowsData.BetaIrreducible21Rows39
-import Draft.Core.GateRowsData.BetaIrreducible21Rows40
-import Draft.Core.GateRowsData.BetaIrreducible21Rows41
-import Draft.Core.GateRowsData.BetaIrreducible21Rows42
-import Draft.Core.GateRowsData.BetaIrreducible21Rows43
-import Draft.Core.GateRowsData.BetaIrreducible21Rows44
-import Draft.Core.GateRowsData.BetaIrreducible21Rows45
-import Draft.Core.GateRowsData.BetaIrreducible21Rows46
-import Draft.Core.GateRowsData.BetaIrreducible21Rows47
-import Draft.Core.GateRowsData.BetaIrreducible21Rows48
-import Draft.Core.GateRowsData.BetaIrreducible21Rows49
-import Draft.Core.GateRowsData.BetaIrreducible21Rows50
-import Draft.Core.GateRowsData.BetaIrreducible21Rows51
+module
+
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows16
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows17
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows18
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows19
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows20
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows21
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows22
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows23
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows24
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows25
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows26
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows27
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows28
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows29
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows30
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows31
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows32
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows33
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows34
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows35
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows36
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows37
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows38
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows39
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows40
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows41
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows42
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows43
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows44
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows45
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows46
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows47
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows48
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows49
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows50
+public import Draft.Core.GateRowsData.BetaIrreducible21Rows51
+
+@[expose] public section
 
 /-! # Consecutive ranks of the checked scalar prefixes -/
 

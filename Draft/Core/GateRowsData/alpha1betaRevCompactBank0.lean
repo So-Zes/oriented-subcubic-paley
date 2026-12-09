@@ -1,15 +1,20 @@
-import Draft.Core.GateChunkCover
-import Draft.Core.GateRowsData.Sparsealpha1betaRevPlan28
-import Draft.Core.GateRowsData.Sparsealpha1betaRevPlan31
-import Draft.Core.GateRowsData.Sparsealpha1betaRevPlan52
-import Draft.Core.GateRowsData.alpha1betaRevModes
-import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read1
-import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read2
-import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read3
-import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read4
-import Draft.Core.GateSinglePlan
-import Draft.Core.GateSparseChart
-import Draft.Core.GateSparsePlan
+module
+
+public import Draft.Core.GateChunkCover
+public import Draft.Core.GateRowsData.Sparsealpha1betaRevPlan28
+public import Draft.Core.GateRowsData.Sparsealpha1betaRevPlan31
+public import Draft.Core.GateRowsData.Sparsealpha1betaRevPlan52
+public import Draft.Core.GateRowsData.alpha1betaRevModes
+public import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read1
+public import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read2
+public import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read3
+public import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read4
+public import Draft.Core.GateSinglePlan
+public import Draft.Core.GateSparseChart
+public import Draft.Core.GateSparsePlan
+import all Init.Data.Array.Basic
+
+@[expose] public section
 
 /-! # Local elementary rows beyond the delivered G1 tables -/
 

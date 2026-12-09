@@ -1,4 +1,8 @@
-import Draft.Core.SelectedPositions
+module
+
+public import Draft.Core.SelectedPositions
+
+@[expose] public section
 
 /-!
 # Which arm of a run becomes its physical pin

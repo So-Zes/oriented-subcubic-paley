@@ -1,6 +1,10 @@
-import Draft.Core.ResolvedOpenRows
-import Draft.Core.TwoOpenTables
-import Draft.Core.PairRowRules
+module
+
+public import Draft.Core.ResolvedOpenRows
+public import Draft.Core.TwoOpenTables
+public import Draft.Core.PairRowRules
+
+@[expose] public section
 
 /-! # The verified B and E rows realize the pair-front interface -/
 

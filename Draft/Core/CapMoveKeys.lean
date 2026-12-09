@@ -1,4 +1,8 @@
-import Draft.Core.CapNumbering
+module
+
+public import Draft.Core.CapNumbering
+
+@[expose] public section
 
 /-! # The cost of a labelled cap arc is its true physical width
 

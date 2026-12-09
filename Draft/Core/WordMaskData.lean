@@ -1,5 +1,9 @@
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Tactic.FinCases
+module
+
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 /-! Finite Paley colour masks and the arithmetic definitions used by the path tables. -/
 

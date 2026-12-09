@@ -1,5 +1,9 @@
-import Draft.Core.OpenMoveVariables
-import Draft.Core.ChoicePalettes
+module
+
+public import Draft.Core.OpenMoveVariables
+public import Draft.Core.ChoicePalettes
+
+@[expose] public section
 
 /-! # Transporting a choice of pins and its word data across equal deletion sets -/
 

@@ -1,4 +1,8 @@
-import Draft.Parts.Kernel.MapsObs
+module
+
+public import Draft.Parts.Kernel.MapsObs
+
+@[expose] public section
 
 /-!
 # Maps or members of the list: K4

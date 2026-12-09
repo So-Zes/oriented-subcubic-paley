@@ -1,8 +1,12 @@
-import Draft.Core.DoubleChain
-import Draft.Core.FourPoleCompletion
-import Draft.Core.SignedTree
-import Draft.Core.SquareSpikes
-import Draft.Core.GrownSquare
+module
+
+public import Draft.Core.DoubleChain
+public import Draft.Core.FourPoleCompletion
+public import Draft.Core.SignedTree
+public import Draft.Core.SquareSpikes
+public import Draft.Core.GrownSquare
+
+@[expose] public section
 
 /-!
 # Using the four-port surgeries with a prescribed port order

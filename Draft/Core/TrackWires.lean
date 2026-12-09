@@ -1,5 +1,9 @@
-import Draft.Core.IndexedPath
-import Draft.Core.RouteIndex
+module
+
+public import Draft.Core.IndexedPath
+public import Draft.Core.RouteIndex
+
+@[expose] public section
 
 /-!
 # The actual arcs of a track and its two end incidences

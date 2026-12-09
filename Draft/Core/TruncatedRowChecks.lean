@@ -1,4 +1,8 @@
-import Draft.Core.TruncatedScalar
+module
+
+public import Draft.Core.TruncatedScalar
+
+@[expose] public section
 
 /-! # Closure of the 324 fixed-suffix frontiers in consecutive groups of 32 -/
 

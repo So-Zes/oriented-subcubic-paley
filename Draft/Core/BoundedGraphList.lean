@@ -1,4 +1,8 @@
-import Draft.Core.BoundedBits
+module
+
+public import Draft.Core.BoundedBits
+
+@[expose] public section
 
 /-! Cubic model masks and the dense subdrawings excluded by cyclic connectivity. -/
 

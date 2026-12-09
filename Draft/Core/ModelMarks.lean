@@ -1,4 +1,8 @@
-import Draft.Core.MarkTransfer
+module
+
+public import Draft.Core.MarkTransfer
+
+@[expose] public section
 
 /-!
 # The mark lower bound on every small model

@@ -1,4 +1,8 @@
-import Draft.Parts.Obst.Pivot
+module
+
+public import Draft.Parts.Obst.Pivot
+
+@[expose] public section
 
 /-!
 # Degrees in chains

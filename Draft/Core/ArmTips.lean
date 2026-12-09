@@ -1,5 +1,9 @@
-import Draft.Core.ClosedArms
-import Draft.Core.OneArcFourPole
+module
+
+public import Draft.Core.ClosedArms
+public import Draft.Core.OneArcFourPole
+
+@[expose] public section
 
 /-!
 # The last square and the common neighbours at a free pair

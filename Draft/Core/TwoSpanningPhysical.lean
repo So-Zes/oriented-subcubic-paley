@@ -1,7 +1,11 @@
-import Draft.Core.TwoRunPlacement
-import Draft.Core.SharedPhysicalWord
-import Draft.Core.SpanningPhysicalWord
-import Draft.Core.ClosedPhysicalWord
+module
+
+public import Draft.Core.TwoRunPlacement
+public import Draft.Core.SharedPhysicalWord
+public import Draft.Core.SpanningPhysicalWord
+public import Draft.Core.ClosedPhysicalWord
+
+@[expose] public section
 
 /-! # Every full unbranched selection extends the actual prescribed colouring -/
 

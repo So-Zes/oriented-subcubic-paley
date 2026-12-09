@@ -1,4 +1,8 @@
-import Draft.Parts.Obst.LeafTab
+module
+
+public import Draft.Parts.Obst.LeafTab
+
+@[expose] public section
 
 /-!
 # The leaf table: meaning

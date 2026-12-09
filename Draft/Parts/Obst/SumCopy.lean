@@ -1,4 +1,8 @@
-import Draft.Parts.Obst.Contract
+module
+
+public import Draft.Parts.Obst.Contract
+
+@[expose] public section
 
 /-!
 # Copies of three-sums

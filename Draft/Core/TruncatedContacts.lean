@@ -1,5 +1,9 @@
-import Draft.Core.SelectedWordSigns
-import Draft.Core.OpenCoordinates
+module
+
+public import Draft.Core.SelectedWordSigns
+public import Draft.Core.OpenCoordinates
+
+@[expose] public section
 
 /-! # The two terminal contacts in a truncated physical word -/
 

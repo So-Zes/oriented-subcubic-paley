@@ -1,7 +1,11 @@
-import Draft.Parts.Arcs.Relations
-import Draft.Parts.Arcs.Short
-import Draft.Parts.Arcs.ObsTransport
-import Draft.Parts.Arcs.Collapse
+module
+
+public import Draft.Parts.Arcs.Relations
+public import Draft.Parts.Arcs.Short
+public import Draft.Parts.Arcs.ObsTransport
+public import Draft.Parts.Arcs.Collapse
+
+@[expose] public section
 
 /-!
 # Interface of the arc-set library

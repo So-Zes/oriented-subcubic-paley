@@ -1,6 +1,10 @@
-import Draft.Core.SquareTable
-import Draft.Core.SquarePorts
-import Draft.Core.FourPoleRequests
+module
+
+public import Draft.Core.SquareTable
+public import Draft.Core.SquarePorts
+public import Draft.Core.FourPoleRequests
+
+@[expose] public section
 
 /-!
 # Transferring the 256 square strategies to a concrete cubic graph

@@ -1,6 +1,10 @@
-import Draft.Core.RunTable
-import Draft.Core.RunSurgery
-import Draft.Core.PairTransfer
+module
+
+public import Draft.Core.RunTable
+public import Draft.Core.RunSurgery
+public import Draft.Core.PairTransfer
+
+@[expose] public section
 
 /-!
 # Transporting the two substituted paths to the original graph

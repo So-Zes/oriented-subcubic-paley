@@ -1,5 +1,9 @@
-import Draft.Parts.Obst.Search
-import Draft.Parts.Contract
+module
+
+public import Draft.Parts.Obst.Search
+public import Draft.Parts.Contract
+
+@[expose] public section
 
 /-!
 # No member of the list has a map

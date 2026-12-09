@@ -1,5 +1,9 @@
-import Draft.Core.LegMove
-import Draft.Core.WordArm
+module
+
+public import Draft.Core.LegMove
+public import Draft.Core.WordArm
+
+@[expose] public section
 
 /-!
 # The exact residual mark of a physical pin or run conversion

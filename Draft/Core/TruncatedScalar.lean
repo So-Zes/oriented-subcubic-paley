@@ -1,4 +1,8 @@
-import Draft.Core.TruncatedOpenData
+module
+
+public import Draft.Core.TruncatedOpenData
+
+@[expose] public section
 
 /-!
 # An open run along the fixed-letter segment of a truncation

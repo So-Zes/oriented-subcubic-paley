@@ -1,7 +1,11 @@
-import Draft.Core.GateJointCover
-import Draft.Core.GateHubCache
-import Draft.Core.GateStarPlaneRead
-import Draft.Core.GateStarPaintable
+module
+
+public import Draft.Core.GateJointCover
+public import Draft.Core.GateHubCache
+public import Draft.Core.GateStarPlaneRead
+public import Draft.Core.GateStarPaintable
+
+@[expose] public section
 
 /-!
 # Intersecting the two exterior masks before taking their product

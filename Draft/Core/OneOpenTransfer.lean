@@ -1,5 +1,9 @@
-import Draft.Core.OneOpenWords
-import Draft.Core.OpenFront
+module
+
+public import Draft.Core.OneOpenWords
+public import Draft.Core.OpenFront
+
+@[expose] public section
 
 /-!
 # Passing one-open states to the actual signed path

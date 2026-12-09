@@ -1,5 +1,9 @@
-import Draft.Parts.Kernel.Slice
-import Draft.Core.PrimarySquareBits
+module
+
+public import Draft.Parts.Kernel.Slice
+public import Draft.Core.PrimarySquareBits
+
+@[expose] public section
 
 /-!
 # Checking the boundary masks against the four edges of a square

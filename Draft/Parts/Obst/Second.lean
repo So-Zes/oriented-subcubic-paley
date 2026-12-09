@@ -1,5 +1,9 @@
-import Draft.Parts.Obst.Pivot
-import Draft.Parts.Obst.Search
+module
+
+public import Draft.Parts.Obst.Pivot
+public import Draft.Parts.Obst.Search
+
+@[expose] public section
 
 /-!
 # Chains without β end and the tournament `second`

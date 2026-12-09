@@ -1,5 +1,9 @@
-import Draft.Core.LegPorts
-import Draft.Core.PinPullback
+module
+
+public import Draft.Core.LegPorts
+public import Draft.Core.PinPullback
+
+@[expose] public section
 
 /-!
 # A single physical replacement in a selected leg reduction

@@ -1,7 +1,11 @@
-import Draft.Core.GateModeSpanRecord
-import Draft.Core.GatePrintedStencil
-import Draft.Core.GateChunkCover
-import Draft.Core.GateStrategies
+module
+
+public import Draft.Core.GateModeSpanRecord
+public import Draft.Core.GatePrintedStencil
+public import Draft.Core.GateChunkCover
+public import Draft.Core.GateStrategies
+
+@[expose] public section
 
 /-! # Reading an unrestricted numerical span on a physical elementary cluster -/
 

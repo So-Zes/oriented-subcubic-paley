@@ -1,7 +1,11 @@
-import Draft.Core.GateScalarReceipt
-import Draft.Core.GatePrintedStencil
-import Draft.Core.GateOrbitSupply
-import Draft.Core.GateSuppressedTable
+module
+
+public import Draft.Core.GateScalarReceipt
+public import Draft.Core.GatePrintedStencil
+public import Draft.Core.GateOrbitSupply
+public import Draft.Core.GateSuppressedTable
+
+@[expose] public section
 
 /-! # Colouring a physical elementary stencil from its least-prefix receipt -/
 

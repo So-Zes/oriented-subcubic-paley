@@ -1,5 +1,9 @@
-import Draft.Core.MoveDegree
-import Draft.Core.ThetaPaths
+module
+
+public import Draft.Core.MoveDegree
+public import Draft.Core.ThetaPaths
+
+@[expose] public section
 
 /-! # Paths that replace edges of the exterior
 

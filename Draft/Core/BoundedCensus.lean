@@ -1,8 +1,12 @@
-import Draft.Core.FiniteNames
-import Draft.Core.BoundedCatalogue
-import Draft.Core.BoundedModelChecks
-import Draft.Core.ExteriorTable
-import Draft.Core.ExteriorPalette
+module
+
+public import Draft.Core.FiniteNames
+public import Draft.Core.BoundedCatalogue
+public import Draft.Core.BoundedModelChecks
+public import Draft.Core.ExteriorTable
+public import Draft.Core.ExteriorPalette
+
+@[expose] public section
 
 /-!
 # A colour menu on every bounded four-pole

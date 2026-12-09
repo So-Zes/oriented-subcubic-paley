@@ -1,4 +1,8 @@
-import Draft.Lemmas.L25_CubicShore
+module
+
+public import Draft.Lemmas.L25_CubicShore
+
+@[expose] public section
 
 /-!
 # Basic definitions (interface file, frozen)

@@ -1,4 +1,8 @@
-import Draft.Core.OpenWordPatch
+module
+
+public import Draft.Core.OpenWordPatch
+
+@[expose] public section
 
 /-!
 # Exact front propagation for words with open arms

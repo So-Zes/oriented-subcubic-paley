@@ -1,4 +1,8 @@
-import Draft.Core.BoundedEntry
+module
+
+public import Draft.Core.BoundedEntry
+
+@[expose] public section
 
 /-!
 # Bit operations for finite exterior drawings

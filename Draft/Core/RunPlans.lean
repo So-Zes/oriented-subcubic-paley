@@ -1,4 +1,8 @@
-import Draft.Core.RunIncidences
+module
+
+public import Draft.Core.RunIncidences
+
+@[expose] public section
 
 /-!
 # The two predecessor pins of a good run

@@ -1,5 +1,9 @@
-import Draft.Core.CycleGlue
-import Draft.Core.WindowChoices
+module
+
+public import Draft.Core.CycleGlue
+public import Draft.Core.WindowChoices
+
+@[expose] public section
 
 /-!
 # Restoring the three selected origins

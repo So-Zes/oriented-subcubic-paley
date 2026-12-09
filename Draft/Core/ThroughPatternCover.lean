@@ -1,6 +1,10 @@
-import Draft.Core.ThroughPatternNumeric
-import Draft.Core.ThroughContactMask
-import Draft.Core.ThroughPortList
+module
+
+public import Draft.Core.ThroughPatternNumeric
+public import Draft.Core.ThroughContactMask
+public import Draft.Core.ThroughPortList
+
+@[expose] public section
 
 /-! # Excluding every physical port order by a cover of required contacts -/
 

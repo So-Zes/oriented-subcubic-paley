@@ -1,5 +1,9 @@
-import Draft.Core.HexLeaf
-import Draft.Core.RunOrderChoice
+module
+
+public import Draft.Core.HexLeaf
+public import Draft.Core.RunOrderChoice
+
+@[expose] public section
 
 /-!
 # Normalizing the positions of the two opposite physical run arcs

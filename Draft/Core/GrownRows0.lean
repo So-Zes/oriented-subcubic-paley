@@ -1,6 +1,10 @@
-import Draft.Core.SecondaryRows0A
-import Draft.Core.SecondaryRows0B
-import Draft.Core.SecondaryPhysical
+module
+
+public import Draft.Core.SecondaryRows0A
+public import Draft.Core.SecondaryRows0B
+public import Draft.Core.SecondaryPhysical
+
+@[expose] public section
 
 /-! Both halves of the physical secondary strategy table. -/
 

@@ -1,5 +1,9 @@
-import Draft.Core.MovePlacement
-import Draft.Core.TruncatedSlots
+module
+
+public import Draft.Core.MovePlacement
+public import Draft.Core.TruncatedSlots
+
+@[expose] public section
 
 /-! # The budgets of the actual reduced graph
 

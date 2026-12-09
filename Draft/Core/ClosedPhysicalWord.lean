@@ -1,5 +1,9 @@
-import Draft.Core.ClosedSiteSpacing
-import Draft.Core.SelectedWordSigns
+module
+
+public import Draft.Core.ClosedSiteSpacing
+public import Draft.Core.SelectedWordSigns
+
+@[expose] public section
 
 /-! # The closed full-path and fork word from the selected physical pins
 

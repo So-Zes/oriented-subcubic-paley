@@ -1,6 +1,10 @@
-import Draft.Core.ThroughNumericData
-import Draft.Core.ThroughPatternChart4
-import Draft.Core.ThroughPatternChart6
+module
+
+public import Draft.Core.ThroughNumericData
+public import Draft.Core.ThroughPatternChart4
+public import Draft.Core.ThroughPatternChart6
+
+@[expose] public section
 
 /-! The numerical retained-edge and contact tests produce a witness on the actual graph. -/
 

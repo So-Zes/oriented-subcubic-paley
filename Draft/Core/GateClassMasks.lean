@@ -1,4 +1,8 @@
-import Draft.Core.GateClassQueries
+module
+
+public import Draft.Core.GateClassQueries
+
+@[expose] public section
 
 /-! # Testing port-name compatibility and exterior requests against all exceptional words at once -/
 

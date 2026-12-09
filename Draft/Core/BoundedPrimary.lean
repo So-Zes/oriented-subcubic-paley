@@ -1,5 +1,9 @@
-import Draft.Core.BoundedMenuMasks
-import Draft.Core.SquareMaskPhysical
+module
+
+public import Draft.Core.BoundedMenuMasks
+public import Draft.Core.SquareMaskPhysical
+
+@[expose] public section
 
 /-! Every bounded exterior palette of order at least six meets the requested square. -/
 

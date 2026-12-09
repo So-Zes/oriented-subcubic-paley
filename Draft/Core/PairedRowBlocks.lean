@@ -1,5 +1,9 @@
-import Draft.Core.PairedLaneSteps
-import Draft.Core.PairedTerminalMasks
+module
+
+public import Draft.Core.PairedLaneSteps
+public import Draft.Core.PairedTerminalMasks
+
+@[expose] public section
 
 /-! # Reading 32-row blocks of the paired-front certificate -/
 

@@ -1,4 +1,9 @@
-import Lean
+module
+
+public import Lean
+
+@[expose] public section
+
 open Lean
 
 /-!
@@ -9,7 +14,8 @@ The batch must be a contiguous segment of a topological order of the imports
 (every import of a batch module is either in the batch or before the batch),
 so the imports from outside the batch never bring a batch module in again.
 
-It reads the `.olean` of every batch module directly, imports exactly the imports from outside
+It reads the compiled data of every batch module directly (for a `module` file all three parts,
+see `readFull`), imports exactly the imports from outside
 the batch (their constants are re-checked in their own batches), and replays every constant
 of the batch through the kernel on top of them (dependencies inside the batch first).
 It prints one line per module, `OK <module> <constants> <milliseconds of the batch> ...`,
@@ -48,6 +54,20 @@ def secondProof (a b : ConstantInfo) (fresh : Name) : Option ConstantInfo :=
     else none
   | _, _ => none
 
+/-- The compiled data of a module with every one of its kernel constants.  A `module` file is
+compiled into three parts: `.olean` holds only what the module exports (there a theorem may be
+weakened to an axiom), `.olean.server` adds what the language server needs, and `.olean.private`
+holds every constant of the kernel environment with its value.  The parts are read together,
+in this order, as Lean itself reads them; the last one is returned.  A plain file has one part. -/
+def readFull (olean : System.FilePath) : IO ModuleData := do
+  let priv := OLeanLevel.private.adjustFileName olean
+  unless (← priv.pathExists) do
+    return (← readModuleData olean).1
+  let parts ← readModuleDataParts #[olean, OLeanLevel.server.adjustFileName olean, priv]
+  match parts.back? with
+  | some (mod, _) => return mod
+  | none => throw <| IO.userError s!"no data in {olean}"
+
 unsafe def main (args : List String) : IO UInt32 := do
   let [listFile] := args | do IO.println "usage: CheckMods.lean <module list>"; return 2
   initSearchPath (← findSysroot)
@@ -66,7 +86,7 @@ unsafe def main (args : List String) : IO UInt32 := do
   for m in names do
     let olean ← findOLean m
     unless (← olean.pathExists) do return (← failAll s!"no olean for {m} at {olean}")
-    let (mod, _region) ← readModuleData olean
+    let mod ← readFull olean
     for c in mod.constants do
       match consts.get? c.name with
       | none => consts := consts.insert c.name c

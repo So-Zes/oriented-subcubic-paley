@@ -1,25 +1,29 @@
-import Draft.Core.GatePublishedFull
-import Draft.Parts.Tables.GateG1_59
-import Draft.Parts.Tables.GateG1_60
-import Draft.Parts.Tables.GateG1_61
-import Draft.Parts.Tables.GateG1_62
-import Draft.Parts.Tables.GateG1_63
-import Draft.Parts.Tables.GateG1_64
-import Draft.Parts.Tables.GateG1_65
-import Draft.Parts.Tables.GateG1_66
-import Draft.Parts.Tables.GateG1_67
-import Draft.Parts.Tables.GateG1_68
-import Draft.Parts.Tables.GateG1_69
-import Draft.Parts.Tables.GateG1_70
-import Draft.Parts.Tables.GateG1_71
-import Draft.Parts.Tables.GateG1_72
-import Draft.Parts.Tables.GateG1_73
-import Draft.Parts.Tables.GateG1_74
-import Draft.Parts.Tables.GateG1_75
-import Draft.Parts.Tables.GateG1_76
-import Draft.Parts.Tables.GateG1_77
-import Draft.Parts.Tables.GateG1_78
-import Draft.Parts.Tables.GateG1_79
+module
+
+public import Draft.Core.GatePublishedFull
+public import Draft.Parts.Tables.GateG1_59
+public import Draft.Parts.Tables.GateG1_60
+public import Draft.Parts.Tables.GateG1_61
+public import Draft.Parts.Tables.GateG1_62
+public import Draft.Parts.Tables.GateG1_63
+public import Draft.Parts.Tables.GateG1_64
+public import Draft.Parts.Tables.GateG1_65
+public import Draft.Parts.Tables.GateG1_66
+public import Draft.Parts.Tables.GateG1_67
+public import Draft.Parts.Tables.GateG1_68
+public import Draft.Parts.Tables.GateG1_69
+public import Draft.Parts.Tables.GateG1_70
+public import Draft.Parts.Tables.GateG1_71
+public import Draft.Parts.Tables.GateG1_72
+public import Draft.Parts.Tables.GateG1_73
+public import Draft.Parts.Tables.GateG1_74
+public import Draft.Parts.Tables.GateG1_75
+public import Draft.Parts.Tables.GateG1_76
+public import Draft.Parts.Tables.GateG1_77
+public import Draft.Parts.Tables.GateG1_78
+public import Draft.Parts.Tables.GateG1_79
+
+@[expose] public section
 
 /-! # Published coverage for unrestricted numbered gate rows -/
 

@@ -1,4 +1,8 @@
-import Draft.Core.LegCut
+module
+
+public import Draft.Core.LegCut
+
+@[expose] public section
 
 /-!
 # Each paired move of the cut is one of the selected runs

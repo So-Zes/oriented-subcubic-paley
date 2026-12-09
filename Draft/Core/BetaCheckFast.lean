@@ -1,4 +1,8 @@
-import Draft.Core.BetaOpenBasis
+module
+
+public import Draft.Core.BetaOpenBasis
+
+@[expose] public section
 
 /-!
 # Certifying a single beta key

@@ -1,4 +1,8 @@
-import Draft.Core.NamedQueries
+module
+
+public import Draft.Core.NamedQueries
+
+@[expose] public section
 
 /-!
 # One-arc request trees for a finite patch

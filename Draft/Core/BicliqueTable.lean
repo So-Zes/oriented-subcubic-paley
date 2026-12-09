@@ -1,6 +1,10 @@
-import Draft.Core.PaletteBridge
-import Draft.Parts.Arcs.Labels
-import Draft.Parts.Arcs.Patch
+module
+
+public import Draft.Core.PaletteBridge
+public import Draft.Parts.Arcs.Labels
+public import Draft.Parts.Arcs.Patch
+
+@[expose] public section
 
 /-!
 # Effective punctures of an oriented complete bipartite graph on six vertices

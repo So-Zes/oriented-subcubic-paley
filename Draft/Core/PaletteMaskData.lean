@@ -1,4 +1,8 @@
-import Draft.Core.GrowthColours
+module
+
+public import Draft.Core.GrowthColours
+
+@[expose] public section
 
 /-!
 # Four boundary indices for each exterior palette

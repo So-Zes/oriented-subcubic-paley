@@ -1,5 +1,9 @@
-import Draft.Core.NormalizedSegment
-import Draft.Core.WordSegments
+module
+
+public import Draft.Core.NormalizedSegment
+public import Draft.Core.WordSegments
+
+@[expose] public section
 
 /-! # The first and last signs of the normalized physical path -/
 

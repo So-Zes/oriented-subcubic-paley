@@ -1,5 +1,9 @@
-import Draft.Core.ThroughFrameCheck
-import Draft.Core.DirectRequests
+module
+
+public import Draft.Core.ThroughFrameCheck
+public import Draft.Core.DirectRequests
+
+@[expose] public section
 
 /-!
 # Recovering the deleted edges and their named ports

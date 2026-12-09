@@ -1,5 +1,9 @@
-import Draft.Core.GatePackedExceptions
-import Draft.Core.GateTransferReceipt
+module
+
+public import Draft.Core.GatePackedExceptions
+public import Draft.Core.GateTransferReceipt
+
+@[expose] public section
 
 /-! # Checking a signed transfer by reading its source, destination and index blocks -/
 

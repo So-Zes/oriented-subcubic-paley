@@ -1,4 +1,8 @@
-import Draft.Core.OneOpenData
+module
+
+public import Draft.Core.OneOpenData
+
+@[expose] public section
 
 /-! Right-state bit slices for the one-open fork checks. Digit j of a
 slice says that the indicated right front contains the indicated colour.

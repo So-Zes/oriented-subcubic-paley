@@ -1,5 +1,9 @@
-import Draft.Core.SpanningFrame
-import Draft.Core.TruncatedPhysical
+module
+
+public import Draft.Core.SpanningFrame
+public import Draft.Core.TruncatedPhysical
+
+@[expose] public section
 
 /-! # A physical truncation with its distinguished run alone -/
 

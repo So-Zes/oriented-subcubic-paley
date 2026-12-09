@@ -1,4 +1,8 @@
-import Draft.Core.DoubleQuery
+module
+
+public import Draft.Core.DoubleQuery
+
+@[expose] public section
 
 /-!
 # Checkable strategies with crossed and nested refusals

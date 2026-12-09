@@ -1,4 +1,8 @@
-import Draft.Parts.Basic
+module
+
+public import Draft.Parts.Basic
+
+@[expose] public section
 
 /-!
 # Sets of digit vectors as bits of one number

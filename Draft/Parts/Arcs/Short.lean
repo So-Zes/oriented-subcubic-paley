@@ -1,4 +1,8 @@
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # Short cycles

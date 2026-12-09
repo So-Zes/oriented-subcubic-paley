@@ -1,5 +1,9 @@
-import Draft.Core.GateBits
-import Draft.Core.GateMixedDigits
+module
+
+public import Draft.Core.GateBits
+public import Draft.Core.GateMixedDigits
+
+@[expose] public section
 
 /-! # Intersecting the individual digit columns of a boundary suffix -/
 

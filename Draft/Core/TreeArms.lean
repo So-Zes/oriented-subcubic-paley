@@ -1,4 +1,8 @@
-import Draft.Core.BlockingDichotomy
+module
+
+public import Draft.Core.BlockingDichotomy
+
+@[expose] public section
 
 /-!
 # The arms and internal edges of a closed blocking tree

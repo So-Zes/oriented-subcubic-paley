@@ -1,5 +1,9 @@
-import Draft.Core.PureCycle
-import Draft.Core.SourceComponent
+module
+
+public import Draft.Core.PureCycle
+public import Draft.Core.SourceComponent
+
+@[expose] public section
 
 /-!
 # Source components containing a pure vertex

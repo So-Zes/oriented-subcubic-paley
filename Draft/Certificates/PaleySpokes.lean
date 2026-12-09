@@ -1,4 +1,8 @@
-import Draft.Lemmas.L02_Paley
+module
+
+public import Draft.Lemmas.L02_Paley
+
+@[expose] public section
 
 namespace Seven.SpokeCertificate
 

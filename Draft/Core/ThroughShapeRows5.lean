@@ -1,15 +1,19 @@
-import Draft.Core.ThroughNumericSound
-import Draft.Core.ThroughShapes
-import Draft.Core.ThroughNumericRows5_0
-import Draft.Core.ThroughNumericRows5_1
-import Draft.Core.ThroughNumericRows5_2
-import Draft.Core.ThroughNumericRows5_3
-import Draft.Core.ThroughNumericRows5_4
-import Draft.Core.ThroughNumericRows5_5
-import Draft.Core.ThroughNumericRows5_6
-import Draft.Core.ThroughNumericRows5_7
-import Draft.Core.ThroughNumericRows5_8
-import Draft.Core.ThroughNumericRows5_9
+module
+
+public import Draft.Core.ThroughNumericSound
+public import Draft.Core.ThroughShapes
+public import Draft.Core.ThroughNumericRows5_0
+public import Draft.Core.ThroughNumericRows5_1
+public import Draft.Core.ThroughNumericRows5_2
+public import Draft.Core.ThroughNumericRows5_3
+public import Draft.Core.ThroughNumericRows5_4
+public import Draft.Core.ThroughNumericRows5_5
+public import Draft.Core.ThroughNumericRows5_6
+public import Draft.Core.ThroughNumericRows5_7
+public import Draft.Core.ThroughNumericRows5_8
+public import Draft.Core.ThroughNumericRows5_9
+
+@[expose] public section
 
 namespace Seven.Through.Frame
 open PairTable

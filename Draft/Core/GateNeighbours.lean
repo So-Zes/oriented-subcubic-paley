@@ -1,6 +1,10 @@
-import Draft.Core.GateStrategies
-import Draft.Core.GateMatches
-import Draft.Core.ShortGateRow
+module
+
+public import Draft.Core.GateStrategies
+public import Draft.Core.GateMatches
+public import Draft.Core.ShortGateRow
+
+@[expose] public section
 
 /-!
 # The graph neighbours of the numbered boundary slots

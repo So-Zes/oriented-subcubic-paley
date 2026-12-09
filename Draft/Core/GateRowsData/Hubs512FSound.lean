@@ -1,10 +1,14 @@
-import Draft.Core.GateRowsData.Hubs512FCheck0
-import Draft.Core.GateRowsData.Hubs512FCheck1
-import Draft.Core.GateRowsData.Hubs512FCheck2
-import Draft.Core.GateRowsData.Hubs512FCheck3
-import Draft.Core.GateRowsData.Hubs512FCheck4
-import Draft.Core.GateRowsData.Hubs512FCheck5
-import Draft.Core.GateRowsData.Hubs512FCheck6
+module
+
+public import Draft.Core.GateRowsData.Hubs512FCheck0
+public import Draft.Core.GateRowsData.Hubs512FCheck1
+public import Draft.Core.GateRowsData.Hubs512FCheck2
+public import Draft.Core.GateRowsData.Hubs512FCheck3
+public import Draft.Core.GateRowsData.Hubs512FCheck4
+public import Draft.Core.GateRowsData.Hubs512FCheck5
+public import Draft.Core.GateRowsData.Hubs512FCheck6
+
+@[expose] public section
 
 /-! # Agreement at every triple of shared colours -/
 

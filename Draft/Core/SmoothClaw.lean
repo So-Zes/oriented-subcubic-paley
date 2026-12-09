@@ -1,6 +1,10 @@
-import Draft.Core.SmoothFamily
-import Draft.Core.MarkPalette
-import Draft.Parts.Arcs.Patch
+module
+
+public import Draft.Core.SmoothFamily
+public import Draft.Core.MarkPalette
+public import Draft.Parts.Arcs.Patch
+
+@[expose] public section
 
 /-!
 # The smooth three-arm claw

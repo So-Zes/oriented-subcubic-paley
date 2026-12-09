@@ -1,4 +1,8 @@
-import Draft.Core.OpenExtraction
+module
+
+public import Draft.Core.OpenExtraction
+
+@[expose] public section
 
 /-!
 # Reading an actual path palette at a named site

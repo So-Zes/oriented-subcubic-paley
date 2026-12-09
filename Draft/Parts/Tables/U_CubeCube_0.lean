@@ -1,4 +1,8 @@
-import Draft.Parts.Kernel.Split
+module
+
+public import Draft.Parts.Kernel.Split
+
+@[expose] public section
 
 /-!
 # The three-sum of two cubes: part 0

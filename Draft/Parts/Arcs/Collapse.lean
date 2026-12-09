@@ -1,4 +1,8 @@
-import Draft.Parts.Arcs.Vertex
+module
+
+public import Draft.Parts.Arcs.Vertex
+
+@[expose] public section
 
 /-!
 # Contraction of a vertex set to one new vertex

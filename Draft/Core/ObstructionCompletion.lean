@@ -1,4 +1,8 @@
-import Draft.Parts.Arcs.ObsTransport
+module
+
+public import Draft.Parts.Arcs.ObsTransport
+
+@[expose] public section
 
 /-!
 # Counting missing arcs in a spanning obstruction

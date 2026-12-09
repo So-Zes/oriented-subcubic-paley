@@ -1,4 +1,8 @@
-import Draft.Parts.Kernel.Slice
+module
+
+public import Draft.Parts.Kernel.Slice
+
+@[expose] public section
 
 /-!
 # The cube

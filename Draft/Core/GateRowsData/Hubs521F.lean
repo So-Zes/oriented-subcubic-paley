@@ -1,10 +1,14 @@
-import Draft.Core.GateRowsData.Hubs521FPage0
-import Draft.Core.GateRowsData.Hubs521FPage1
-import Draft.Core.GateRowsData.Hubs521FPage2
-import Draft.Core.GateRowsData.Hubs521FPage3
-import Draft.Core.GateRowsData.Hubs521FPage4
-import Draft.Core.GateRowsData.Hubs521FPage5
-import Draft.Core.GateRowsData.Hubs521FPage6
+module
+
+public import Draft.Core.GateRowsData.Hubs521FPage0
+public import Draft.Core.GateRowsData.Hubs521FPage1
+public import Draft.Core.GateRowsData.Hubs521FPage2
+public import Draft.Core.GateRowsData.Hubs521FPage3
+public import Draft.Core.GateRowsData.Hubs521FPage4
+public import Draft.Core.GateRowsData.Hubs521FPage5
+public import Draft.Core.GateRowsData.Hubs521FPage6
+
+@[expose] public section
 
 /-! # Boundary assignments for each of the 343 hub triples -/
 

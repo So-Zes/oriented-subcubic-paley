@@ -25,8 +25,8 @@ step() { echo; echo "== $* =="; }
 step "1/4 keyword scan"
 python3 verify/keywords.py . || fail "forbidden keyword found"
 
-step "2/4 lake build --wfail Draft.Milestones Draft.Parts.Contract"
-lake build --wfail Draft.Milestones Draft.Parts.Contract > "$OUT/build.log" 2>&1
+step "2/4 lake build --wfail Draft.Milestones Draft.Parts.Contract Solution"
+lake build --wfail Draft.Milestones Draft.Parts.Contract Solution > "$OUT/build.log" 2>&1
 rc=$?
 tail -n 3 "$OUT/build.log"
 [ $rc -eq 0 ] || fail "build failed (exit $rc), see $OUT/build.log"

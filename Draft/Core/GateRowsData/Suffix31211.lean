@@ -1,4 +1,8 @@
-import Draft.Core.GateRowsData.Suffix21211
+module
+
+public import Draft.Core.GateRowsData.Suffix21211
+
+@[expose] public section
 
 /-! # Reusing an exterior chart at another positive prefix length -/
 

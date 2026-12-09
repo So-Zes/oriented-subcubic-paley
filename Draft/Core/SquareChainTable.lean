@@ -1,4 +1,8 @@
-import Draft.Core.SquareMasks
+module
+
+public import Draft.Core.SquareMasks
+
+@[expose] public section
 
 /-!
 # The seven boundary relations of a chain of alternating squares

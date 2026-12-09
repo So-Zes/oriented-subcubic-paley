@@ -1,4 +1,8 @@
-import Draft.Core.CapRows
+module
+
+public import Draft.Core.CapRows
+
+@[expose] public section
 
 /-! # Normalizing the orientations of the two cap hubs
 

@@ -1,5 +1,9 @@
-import Draft.Core.GateModeSpanRecord
-import Draft.Core.GateRankedSpan
+module
+
+public import Draft.Core.GateModeSpanRecord
+public import Draft.Core.GateRankedSpan
+
+@[expose] public section
 
 /-! # Numerical receipts for elementary rows checked on least scalar prefixes -/
 

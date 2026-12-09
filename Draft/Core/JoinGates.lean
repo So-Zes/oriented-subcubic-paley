@@ -1,6 +1,10 @@
-import Draft.Core.CapGateMoves
-import Draft.Core.GateDegree
-import Draft.Core.GateRows
+module
+
+public import Draft.Core.CapGateMoves
+public import Draft.Core.GateDegree
+public import Draft.Core.GateRows
+
+@[expose] public section
 
 /-! # Restoring a cluster from its labelled internal arcs and residual tips
 

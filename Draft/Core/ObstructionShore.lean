@@ -1,5 +1,9 @@
-import Draft.Core.ObstructionCompletion
-import Draft.Core.PinGeometry
+module
+
+public import Draft.Core.ObstructionCompletion
+public import Draft.Core.PinGeometry
+
+@[expose] public section
 
 /-!
 # An unused internal arc isolates an obstruction shore

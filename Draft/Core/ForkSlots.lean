@@ -1,4 +1,8 @@
-import Draft.Core.ForkContacts
+module
+
+public import Draft.Core.ForkContacts
+
+@[expose] public section
 
 /-! # Exact occupancy of the four fork positions
 

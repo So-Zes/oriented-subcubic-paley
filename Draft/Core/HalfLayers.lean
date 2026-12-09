@@ -1,4 +1,8 @@
-import Draft.Core.HalfTransfer
+module
+
+public import Draft.Core.HalfTransfer
+
+@[expose] public section
 
 /-!
 # The actual layers of a forcing chain

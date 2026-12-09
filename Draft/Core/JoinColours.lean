@@ -1,4 +1,8 @@
-import Draft.Core.CapJoinRows
+module
+
+public import Draft.Core.CapJoinRows
+
+@[expose] public section
 
 /-! # Overlaying two physical cap restorations
 

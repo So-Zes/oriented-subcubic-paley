@@ -1,32 +1,36 @@
-import Draft.Core.GateRowsData.BetaScalarReceipts32
-import Draft.Core.GateRowsData.BetaScalarReceipts33
-import Draft.Core.GateRowsData.BetaScalarReceipts34
-import Draft.Core.GateRowsData.BetaScalarReceipts35
-import Draft.Core.GateRowsData.BetaScalarReceipts36
-import Draft.Core.GateRowsData.BetaScalarReceipts37
-import Draft.Core.GateRowsData.BetaScalarReceipts38
-import Draft.Core.GateRowsData.BetaScalarReceipts39
-import Draft.Core.GateRowsData.BetaScalarReceipts40
-import Draft.Core.GateRowsData.BetaScalarReceipts41
-import Draft.Core.GateRowsData.BetaScalarReceipts42
-import Draft.Core.GateRowsData.BetaScalarReceipts43
-import Draft.Core.GateRowsData.BetaScalarReceipts44
-import Draft.Core.GateRowsData.BetaScalarReceipts45
-import Draft.Core.GateRowsData.BetaScalarReceipts46
-import Draft.Core.GateRowsData.BetaScalarReceipts47
-import Draft.Core.GateRowsData.BetaScalarReceipts48
-import Draft.Core.GateRowsData.BetaScalarReceipts49
-import Draft.Core.GateRowsData.BetaScalarReceipts50
-import Draft.Core.GateRowsData.BetaScalarReceipts51
-import Draft.Core.GateRowsData.BetaScalarReceipts52
-import Draft.Core.GateRowsData.BetaScalarReceipts53
-import Draft.Core.GateRowsData.BetaScalarReceipts54
-import Draft.Core.GateRowsData.BetaScalarReceipts55
-import Draft.Core.GateRowsData.BetaScalarReceipts56
-import Draft.Core.GateRowsData.BetaScalarReceipts57
-import Draft.Core.GateRowsData.BetaScalarReceipts58
-import Draft.Core.GateRowsData.BetaScalarReceipts59
-import Draft.Core.GateScalarReading
+module
+
+public import Draft.Core.GateRowsData.BetaScalarReceipts32
+public import Draft.Core.GateRowsData.BetaScalarReceipts33
+public import Draft.Core.GateRowsData.BetaScalarReceipts34
+public import Draft.Core.GateRowsData.BetaScalarReceipts35
+public import Draft.Core.GateRowsData.BetaScalarReceipts36
+public import Draft.Core.GateRowsData.BetaScalarReceipts37
+public import Draft.Core.GateRowsData.BetaScalarReceipts38
+public import Draft.Core.GateRowsData.BetaScalarReceipts39
+public import Draft.Core.GateRowsData.BetaScalarReceipts40
+public import Draft.Core.GateRowsData.BetaScalarReceipts41
+public import Draft.Core.GateRowsData.BetaScalarReceipts42
+public import Draft.Core.GateRowsData.BetaScalarReceipts43
+public import Draft.Core.GateRowsData.BetaScalarReceipts44
+public import Draft.Core.GateRowsData.BetaScalarReceipts45
+public import Draft.Core.GateRowsData.BetaScalarReceipts46
+public import Draft.Core.GateRowsData.BetaScalarReceipts47
+public import Draft.Core.GateRowsData.BetaScalarReceipts48
+public import Draft.Core.GateRowsData.BetaScalarReceipts49
+public import Draft.Core.GateRowsData.BetaScalarReceipts50
+public import Draft.Core.GateRowsData.BetaScalarReceipts51
+public import Draft.Core.GateRowsData.BetaScalarReceipts52
+public import Draft.Core.GateRowsData.BetaScalarReceipts53
+public import Draft.Core.GateRowsData.BetaScalarReceipts54
+public import Draft.Core.GateRowsData.BetaScalarReceipts55
+public import Draft.Core.GateRowsData.BetaScalarReceipts56
+public import Draft.Core.GateRowsData.BetaScalarReceipts57
+public import Draft.Core.GateRowsData.BetaScalarReceipts58
+public import Draft.Core.GateRowsData.BetaScalarReceipts59
+public import Draft.Core.GateScalarReading
+
+@[expose] public section
 
 /-! # Reading the checked beta placements on a numbered stencil -/
 

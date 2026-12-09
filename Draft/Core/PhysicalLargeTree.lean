@@ -1,6 +1,10 @@
-import Draft.Core.PhysicalInduction
-import Draft.Core.PhysicalWordRows
-import Draft.Core.EndGateAllRows
+module
+
+public import Draft.Core.PhysicalInduction
+public import Draft.Core.PhysicalWordRows
+public import Draft.Core.EndGateAllRows
+
+@[expose] public section
 
 /-! # Excluding the large closed tree using its physical boundary -/
 

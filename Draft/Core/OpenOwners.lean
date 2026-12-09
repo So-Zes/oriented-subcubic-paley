@@ -1,4 +1,8 @@
-import Draft.Core.MoveWords
+module
+
+public import Draft.Core.MoveWords
+
+@[expose] public section
 
 /-! # The exact free variables of the physical open word
 

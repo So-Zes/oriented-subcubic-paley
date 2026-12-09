@@ -1,5 +1,9 @@
-import Draft.Core.HexPairOrder
-import Draft.Core.LegRunIndex
+module
+
+public import Draft.Core.HexPairOrder
+public import Draft.Core.LegRunIndex
+
+@[expose] public section
 
 /-!
 # Two marked run arcs cannot be opposite in the selected reduction

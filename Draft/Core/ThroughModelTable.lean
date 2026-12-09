@@ -1,12 +1,15 @@
-import Draft.Core.ThroughWitnesses
-import Draft.Core.ThroughShapeRows0
-import Draft.Core.ThroughShapeRows1
-import Draft.Core.ThroughShapeRows2
-import Draft.Core.ThroughShapeRows3
-import Draft.Core.ThroughShapeRows4
-import Draft.Core.ThroughShapeRows5
-import Draft.Core.ThroughShapeRows6
+module
 
+public import Draft.Core.ThroughWitnesses
+public import Draft.Core.ThroughShapeRows0
+public import Draft.Core.ThroughShapeRows1
+public import Draft.Core.ThroughShapeRows2
+public import Draft.Core.ThroughShapeRows3
+public import Draft.Core.ThroughShapeRows4
+public import Draft.Core.ThroughShapeRows5
+public import Draft.Core.ThroughShapeRows6
+
+@[expose] public section
 
 namespace Seven.Through.Frame
 open PairTable

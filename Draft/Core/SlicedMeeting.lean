@@ -1,4 +1,9 @@
-import Draft.Core.SlicedCounts
+module
+
+public import Draft.Core.SlicedCounts
+public import Mathlib.Order.Basic
+
+@[expose] public section
 
 /-!
 # Joining a dense or explicitly listed pair of boundary relations

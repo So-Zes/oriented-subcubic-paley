@@ -1,5 +1,9 @@
-import Draft.Core.ThetaCodes
-import Draft.Core.ThetaFiveMasks
+module
+
+public import Draft.Core.ThetaCodes
+public import Draft.Core.ThetaFiveMasks
+
+@[expose] public section
 
 /-! Identify the four exceptional signed orientations by their selected strategy. -/
 

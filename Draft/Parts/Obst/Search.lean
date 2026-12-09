@@ -1,4 +1,8 @@
-import Draft.Parts.Basic
+module
+
+public import Draft.Parts.Basic
+
+@[expose] public section
 
 /-!
 # A verified search for maps of small explicit graphs

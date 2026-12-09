@@ -1,7 +1,11 @@
-import Draft.Core.GateSymmetryRecord
-import Draft.Core.GateFrameAttachment
-import Draft.Core.GateG1Renaming
-import Draft.Core.GateG1Supply
+module
+
+public import Draft.Core.GateSymmetryRecord
+public import Draft.Core.GateFrameAttachment
+public import Draft.Core.GateG1Renaming
+public import Draft.Core.GateG1Supply
+
+@[expose] public section
 
 /-! # Reading a complete G1 row after a checked vertex and port permutation -/
 

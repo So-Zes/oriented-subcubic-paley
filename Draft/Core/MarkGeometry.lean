@@ -1,4 +1,8 @@
-import Draft.Core.Pentagon
+module
+
+public import Draft.Core.Pentagon
+
+@[expose] public section
 
 /-!
 # Simultaneous smoothings

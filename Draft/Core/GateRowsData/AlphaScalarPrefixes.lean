@@ -1,5 +1,9 @@
-import Draft.Core.GateRowsData.AlphaPrefixLists
-import Draft.Core.GateScalarReceipt
+module
+
+public import Draft.Core.GateRowsData.AlphaPrefixLists
+public import Draft.Core.GateScalarReceipt
+
+@[expose] public section
 
 /-! # The least numbered prefixes of the elementary alpha rows -/
 

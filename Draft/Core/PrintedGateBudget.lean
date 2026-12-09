@@ -1,6 +1,10 @@
-import Draft.Core.GateBudgetData
-import Draft.Core.PrintedCounts
-import Draft.Core.LegGateShapes
+module
+
+public import Draft.Core.GateBudgetData
+public import Draft.Core.PrintedCounts
+public import Draft.Core.LegGateShapes
+
+@[expose] public section
 
 /-! # The six counts to be checked by the elementary gate rows
 

@@ -1,4 +1,8 @@
-import Draft.Core.EndGateTypes
+module
+
+public import Draft.Core.EndGateTypes
+
+@[expose] public section
 
 /-! # All signed tight square ends -/
 

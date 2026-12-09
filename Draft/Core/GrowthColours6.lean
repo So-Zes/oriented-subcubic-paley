@@ -1,4 +1,8 @@
-import Draft.Core.GrowthColours
+module
+
+public import Draft.Core.GrowthColours
+
+@[expose] public section
 
 /-! The explicit extra six-vertex colourings in group 7. -/
 

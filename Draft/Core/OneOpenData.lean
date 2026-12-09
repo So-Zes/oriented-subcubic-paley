@@ -1,4 +1,8 @@
-import Draft.Core.WordMaskData
+module
+
+public import Draft.Core.WordMaskData
+
+@[expose] public section
 
 /-! The 265 printed one-arm states have 791 distinct actual rotations.
 The start witnesses and the terminal-size checks refer to these physical

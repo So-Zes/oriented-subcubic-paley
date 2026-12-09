@@ -1,9 +1,13 @@
-import Draft.Core.RetainedBranch
-import Draft.Core.ForkContacts
-import Draft.Core.ForkLocalPositions
-import Draft.Core.SelectedWordSigns
-import Draft.Core.WordSiteStars
-import Draft.Core.ChoicePalettes
+module
+
+public import Draft.Core.RetainedBranch
+public import Draft.Core.ForkContacts
+public import Draft.Core.ForkLocalPositions
+public import Draft.Core.SelectedWordSigns
+public import Draft.Core.WordSiteStars
+public import Draft.Core.ChoicePalettes
+
+@[expose] public section
 
 /-! # The single surviving contact at the central vertex of the retained fork -/
 

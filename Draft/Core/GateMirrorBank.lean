@@ -1,5 +1,9 @@
-import Draft.Core.GateMirrorRead
-import Draft.Core.GateStrategies
+module
+
+public import Draft.Core.GateMirrorRead
+public import Draft.Core.GateStrategies
+
+@[expose] public section
 
 /-!
 # Restoring the geometric requests of the referees' gate rows

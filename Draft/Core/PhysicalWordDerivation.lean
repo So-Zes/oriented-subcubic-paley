@@ -1,6 +1,10 @@
-import Draft.Core.TruncationRows
-import Draft.Core.ForkSharedWord
-import Draft.Core.ForkSpanningWord
+module
+
+public import Draft.Core.TruncationRows
+public import Draft.Core.ForkSharedWord
+public import Draft.Core.ForkSpanningWord
+
+@[expose] public section
 
 /-! # The physical extension words of a selected blocking tree -/
 

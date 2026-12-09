@@ -1,5 +1,9 @@
-import Draft.Core.GateG1Codes
-import Draft.Core.GateStrategies
+module
+
+public import Draft.Core.GateG1Codes
+public import Draft.Core.GateStrategies
+
+@[expose] public section
 
 /-! # Physical statements of the published elementary gate rows -/
 

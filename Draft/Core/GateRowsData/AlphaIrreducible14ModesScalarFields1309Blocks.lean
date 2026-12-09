@@ -1,4 +1,8 @@
-import Draft.Core.GateExceptionForm
+module
+
+public import Draft.Core.GateExceptionForm
+
+@[expose] public section
 
 /-! # The physical boundary words of the scalar row -/
 

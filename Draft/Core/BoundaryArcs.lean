@@ -1,4 +1,8 @@
-import Draft.Core.QueryMasks
+module
+
+public import Draft.Core.QueryMasks
+
+@[expose] public section
 
 /-! # Recovering every inequality from the two Paley arcs -/
 

@@ -1,5 +1,9 @@
-import Draft.Core.GateStarPlanes
-import Draft.Core.GateStarProfiles
+module
+
+public import Draft.Core.GateStarPlanes
+public import Draft.Core.GateStarProfiles
+
+@[expose] public section
 
 /-! # Soundness of the factored hub-colour projections -/
 

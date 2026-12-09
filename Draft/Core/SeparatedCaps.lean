@@ -1,6 +1,10 @@
-import Draft.Core.PairedArms
-import Draft.Core.OneArcFourPole
-import Draft.Core.FourPoleCompletion
+module
+
+public import Draft.Core.PairedArms
+public import Draft.Core.OneArcFourPole
+public import Draft.Core.FourPoleCompletion
+
+@[expose] public section
 
 /-!
 # Adjacent end caps leave no intervening square

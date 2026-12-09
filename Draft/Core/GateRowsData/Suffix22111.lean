@@ -1,7 +1,11 @@
-import Draft.Core.GateRowsData.Suffix22111Slot0
-import Draft.Core.GateRowsData.Suffix22111Slot1
-import Draft.Core.GateRowsData.Suffix22111Slot2
-import Draft.Core.GateRowsData.Suffix22111Slot3
+module
+
+public import Draft.Core.GateRowsData.Suffix22111Slot0
+public import Draft.Core.GateRowsData.Suffix22111Slot1
+public import Draft.Core.GateRowsData.Suffix22111Slot2
+public import Draft.Core.GateRowsData.Suffix22111Slot3
+
+@[expose] public section
 
 /-! # Port kinds and stored tables for the full exterior suffix -/
 

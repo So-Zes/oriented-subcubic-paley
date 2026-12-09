@@ -1,6 +1,10 @@
-import Draft.Core.WordSegments
-import Draft.Core.DrawCovariance
-import Draft.Core.OrdinaryFront
+module
+
+public import Draft.Core.WordSegments
+public import Draft.Core.DrawCovariance
+public import Draft.Core.OrdinaryFront
+
+@[expose] public section
 
 /-! # Extending a prefix while fixing all its unused physical arms -/
 

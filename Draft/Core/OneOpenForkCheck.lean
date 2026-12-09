@@ -1,5 +1,9 @@
-import Draft.Core.OneOpenForkBits
-import Draft.Lemmas.L02_Paley
+module
+
+public import Draft.Core.OneOpenForkBits
+public import Draft.Lemmas.L02_Paley
+
+@[expose] public section
 
 /-! Interpret a successful physical fork check at the actual off-route neighbour. -/
 

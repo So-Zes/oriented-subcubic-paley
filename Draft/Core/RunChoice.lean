@@ -1,4 +1,8 @@
-import Draft.Core.ClusterReduction
+module
+
+public import Draft.Core.ClusterReduction
+
+@[expose] public section
 
 /-!
 # Choosing the reduction of a path in section 11

@@ -1,7 +1,11 @@
-import Draft.Parts.Basic
-import Draft.Parts.Kernel.Bridge
-import Draft.Parts.Tables.U_Cube
-import Draft.Parts.Tables.Eight
+module
+
+public import Draft.Parts.Basic
+public import Draft.Parts.Kernel.Bridge
+public import Draft.Parts.Tables.U_Cube
+public import Draft.Parts.Tables.Eight
+
+@[expose] public section
 
 /-!
 # The orientations of the cube without map are sporadic members

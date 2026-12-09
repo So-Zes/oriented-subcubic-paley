@@ -1,25 +1,29 @@
-import Draft.Core.WordTables.B1Rows0
-import Draft.Core.WordTables.B1Rows1
-import Draft.Core.WordTables.B1Rows2
-import Draft.Core.WordTables.B1Rows3
-import Draft.Core.WordTables.B1Rows4
-import Draft.Core.WordTables.B1Rows5
-import Draft.Core.WordTables.B1Rows6
-import Draft.Core.WordTables.B1Rows7
-import Draft.Core.WordTables.B1Rows8
-import Draft.Core.WordTables.B1Rows9
-import Draft.Core.WordTables.B1Rows10
-import Draft.Core.WordTables.B1Rows11
-import Draft.Core.WordTables.B1Rows12
-import Draft.Core.WordTables.B1Rows13
-import Draft.Core.WordTables.B1Rows14
-import Draft.Core.WordTables.B1Rows15
-import Draft.Core.WordTables.B1Rows16
-import Draft.Core.WordTables.B1Rows17
-import Draft.Core.WordTables.B1Rows18
-import Draft.Core.WordTables.B1Rows19
-import Draft.Core.WordTables.B1Rows20
-import Draft.Core.WordTables.B1Data
+module
+
+public import Draft.Core.WordTables.B1Rows0
+public import Draft.Core.WordTables.B1Rows1
+public import Draft.Core.WordTables.B1Rows2
+public import Draft.Core.WordTables.B1Rows3
+public import Draft.Core.WordTables.B1Rows4
+public import Draft.Core.WordTables.B1Rows5
+public import Draft.Core.WordTables.B1Rows6
+public import Draft.Core.WordTables.B1Rows7
+public import Draft.Core.WordTables.B1Rows8
+public import Draft.Core.WordTables.B1Rows9
+public import Draft.Core.WordTables.B1Rows10
+public import Draft.Core.WordTables.B1Rows11
+public import Draft.Core.WordTables.B1Rows12
+public import Draft.Core.WordTables.B1Rows13
+public import Draft.Core.WordTables.B1Rows14
+public import Draft.Core.WordTables.B1Rows15
+public import Draft.Core.WordTables.B1Rows16
+public import Draft.Core.WordTables.B1Rows17
+public import Draft.Core.WordTables.B1Rows18
+public import Draft.Core.WordTables.B1Rows19
+public import Draft.Core.WordTables.B1Rows20
+public import Draft.Core.WordTables.B1Data
+
+@[expose] public section
 
 /-! Every state in the B family at port 1 is certified. -/
 

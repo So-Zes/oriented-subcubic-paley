@@ -1,7 +1,11 @@
-import Draft.Parts.Obst.CubicStep
-import Draft.Parts.Tables.O_K4
-import Draft.Parts.Tables.O_Prism
-import Draft.Parts.Tables.O_Chain3
+module
+
+public import Draft.Parts.Obst.CubicStep
+public import Draft.Parts.Tables.O_K4
+public import Draft.Parts.Tables.O_Prism
+public import Draft.Parts.Tables.O_Chain3
+
+@[expose] public section
 
 /-!
 # Theorem S and checkpoint C, with the tables

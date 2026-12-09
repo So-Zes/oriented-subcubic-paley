@@ -1,4 +1,8 @@
-import Draft.Core.GateFrameRecord
+module
+
+public import Draft.Core.GateFrameRecord
+
+@[expose] public section
 
 /-! # Unrestricted coverage on a printed gate with its numbered boundary slots -/
 

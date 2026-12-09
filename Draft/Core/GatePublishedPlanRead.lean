@@ -1,5 +1,9 @@
-import Draft.Core.GatePublishedPlan
-import Draft.Core.GatePublishedFullRead
+module
+
+public import Draft.Core.GatePublishedPlan
+public import Draft.Core.GatePublishedFullRead
+
+@[expose] public section
 
 /-! # Reading every requested pair in the subdivided physical gate -/
 

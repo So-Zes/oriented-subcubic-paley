@@ -1,6 +1,10 @@
-import Draft.Core.GatePrintedStencil
-import Draft.Core.GateStarReversal
-import Draft.Core.GateStrategies
+module
+
+public import Draft.Core.GatePrintedStencil
+public import Draft.Core.GateStarReversal
+public import Draft.Core.GateStrategies
+
+@[expose] public section
 
 /-! # Applying a checked six-vertex receipt to its actual numbered stencil -/
 

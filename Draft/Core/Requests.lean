@@ -1,4 +1,8 @@
-import Draft.Core.DirectRequests
+module
+
+public import Draft.Core.DirectRequests
+
+@[expose] public section
 
 /-!
 # Requests in a graph of girth at least five

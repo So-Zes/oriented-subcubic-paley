@@ -1,8 +1,12 @@
-import Draft.Core.OverlapCodes5
-import Draft.Core.OverlapPlans5_0
-import Draft.Core.OverlapPlans5_1
-import Draft.Core.OverlapPlans5_2
-import Draft.Core.OverlapPlans5_3
+module
+
+public import Draft.Core.OverlapCodes5
+public import Draft.Core.OverlapPlans5_0
+public import Draft.Core.OverlapPlans5_1
+public import Draft.Core.OverlapPlans5_2
+public import Draft.Core.OverlapPlans5_3
+
+@[expose] public section
 
 /-! Select the checked strategy for the two limb orientations. -/
 

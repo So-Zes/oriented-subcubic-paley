@@ -1,6 +1,10 @@
-import Draft.Parts.Obst.SumCopy
-import Draft.Parts.Obst.TablesNeeded
-import Draft.Parts.Tables.Interface
+module
+
+public import Draft.Parts.Obst.SumCopy
+public import Draft.Parts.Obst.TablesNeeded
+public import Draft.Parts.Tables.Interface
+
+@[expose] public section
 
 /-!
 # Data of the three-sums: the underlying graphs of the sporadic lists, the relabellings of the table graphs, and

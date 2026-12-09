@@ -1,4 +1,8 @@
-import Draft.Core.GrownWordWitness
+module
+
+public import Draft.Core.GrownWordWitness
+
+@[expose] public section
 
 /-!
 # Enlarged-square witnesses for square words, group 1 of 4

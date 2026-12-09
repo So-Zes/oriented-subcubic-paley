@@ -1,4 +1,8 @@
-import Draft.Core.GateReading
+module
+
+public import Draft.Core.GateReading
+
+@[expose] public section
 
 /-!
 # Gate rows as products of local lists

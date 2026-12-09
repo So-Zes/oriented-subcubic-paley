@@ -1,6 +1,10 @@
-import Draft.Core.ForkPhysicalJoin
-import Draft.Core.ForkBranchPort
-import Draft.Core.ForkScans
+module
+
+public import Draft.Core.ForkPhysicalJoin
+public import Draft.Core.ForkBranchPort
+public import Draft.Core.ForkScans
+
+@[expose] public section
 
 /-! # A fork with private short runs and at most one shared arm -/
 

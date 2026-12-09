@@ -1,5 +1,9 @@
-import Draft.Core.DoubleLeafHistory
-import Draft.Core.TruncationHistory
+module
+
+public import Draft.Core.DoubleLeafHistory
+public import Draft.Core.TruncationHistory
+
+@[expose] public section
 
 /-! # The two earlier runs of a truncation, listed in closing order -/
 

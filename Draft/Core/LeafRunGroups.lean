@@ -1,5 +1,9 @@
-import Draft.Core.RunSitePositions
-import Draft.Core.SpanningFrame
+module
+
+public import Draft.Core.RunSitePositions
+public import Draft.Core.SpanningFrame
+
+@[expose] public section
 
 /-! # The physical moves and shared contacts at either leaf -/
 

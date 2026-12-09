@@ -1,6 +1,10 @@
-import Draft.Core.TruncatedContacts
-import Draft.Core.FixedRunReading
-import Draft.Core.WordSegments
+module
+
+public import Draft.Core.TruncatedContacts
+public import Draft.Core.FixedRunReading
+public import Draft.Core.WordSegments
+
+@[expose] public section
 
 /-! # Reading the fixed suffix after a truncated run opens -/
 

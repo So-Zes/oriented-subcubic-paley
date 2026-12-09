@@ -1,6 +1,10 @@
-import Draft.Parts.Obst.Deg
-import Draft.Parts.Arcs.Short
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Parts.Obst.Deg
+public import Draft.Parts.Arcs.Short
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # A vertex of degree two in a member of the list

@@ -1,6 +1,10 @@
-import Draft.Core.TruncatedOpenTable
-import Draft.Core.OneOpenLetters
-import Draft.Core.FixedRunReading
+module
+
+public import Draft.Core.TruncatedOpenTable
+public import Draft.Core.OneOpenLetters
+public import Draft.Core.FixedRunReading
+
+@[expose] public section
 
 /-! # The F table on actual fixed-letter segments of arbitrary length -/
 

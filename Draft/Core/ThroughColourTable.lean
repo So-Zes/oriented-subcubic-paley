@@ -1,11 +1,15 @@
-import Draft.Core.ThroughColours0
-import Draft.Core.ThroughColours1
-import Draft.Core.ThroughColours2
-import Draft.Core.ThroughColours3
-import Draft.Core.ThroughColours4
-import Draft.Core.ThroughColours5
-import Draft.Core.ThroughColours6
-import Draft.Core.ThroughColours7
+module
+
+public import Draft.Core.ThroughColours0
+public import Draft.Core.ThroughColours1
+public import Draft.Core.ThroughColours2
+public import Draft.Core.ThroughColours3
+public import Draft.Core.ThroughColours4
+public import Draft.Core.ThroughColours5
+public import Draft.Core.ThroughColours6
+public import Draft.Core.ThroughColours7
+
+@[expose] public section
 
 /-! The three choices cover the complete seven-bit orientation word. -/
 

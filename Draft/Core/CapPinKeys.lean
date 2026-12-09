@@ -1,5 +1,9 @@
-import Draft.Core.CapLengths
-import Draft.Core.CapTriangles
+module
+
+public import Draft.Core.CapLengths
+public import Draft.Core.CapTriangles
+
+@[expose] public section
 
 /-! # Distinct physical moves counted on one cap
 

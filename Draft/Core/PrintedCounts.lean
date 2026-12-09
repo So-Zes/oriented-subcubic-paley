@@ -1,5 +1,9 @@
-import Draft.Core.PrintedPuncture
-import Draft.Core.ForkEffective
+module
+
+public import Draft.Core.PrintedPuncture
+public import Draft.Core.ForkEffective
+
+@[expose] public section
 
 /-! # Counts of physical run and effective elementary-gate arcs
 

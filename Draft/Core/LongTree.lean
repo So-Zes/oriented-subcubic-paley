@@ -1,9 +1,13 @@
-import Draft.Core.LegReduction
-import Draft.Core.ClusterFibres
-import Draft.Core.MoveWords
-import Draft.Core.GateCases
-import Draft.Core.GoodRun
-import Draft.Core.PinEffectiveness
+module
+
+public import Draft.Core.LegReduction
+public import Draft.Core.ClusterFibres
+public import Draft.Core.MoveWords
+public import Draft.Core.GateCases
+public import Draft.Core.GoodRun
+public import Draft.Core.PinEffectiveness
+
+@[expose] public section
 
 /-! # Applying separated physical pins to a nonsingleton tree
 

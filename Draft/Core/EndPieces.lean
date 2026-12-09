@@ -1,4 +1,8 @@
-import Draft.Parts.Arcs.ObsTransport
+module
+
+public import Draft.Parts.Arcs.ObsTransport
+
+@[expose] public section
 
 /-!
 # The two ends of a chain

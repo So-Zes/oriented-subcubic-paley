@@ -1,5 +1,9 @@
-import Draft.Core.GatePackedScalar
-import Draft.Core.GateRowsData.BetaIrreducible17ModesScalarFields3484
+module
+
+public import Draft.Core.GatePackedScalar
+public import Draft.Core.GateRowsData.BetaIrreducible17ModesScalarFields3484
+
+@[expose] public section
 
 /-! # The scalar map on the ordered boundary of the printed graph -/
 

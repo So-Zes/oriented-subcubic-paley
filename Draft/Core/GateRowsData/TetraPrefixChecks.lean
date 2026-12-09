@@ -1,5 +1,9 @@
-import Draft.Core.GateOrbitSupply
-import Draft.Core.GateRowsData.TetraPrefixLists
+module
+
+public import Draft.Core.GateOrbitSupply
+public import Draft.Core.GateRowsData.TetraPrefixLists
+
+@[expose] public section
 
 /-! # Completeness of each of the five scalar prefix lists -/
 

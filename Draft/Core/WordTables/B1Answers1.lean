@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 
 /-! The seven witness packets in paired-path block 1. -/
 

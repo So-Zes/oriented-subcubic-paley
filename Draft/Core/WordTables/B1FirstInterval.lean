@@ -1,6 +1,10 @@
-import Draft.Core.WordTables.B1Answers0
-import Draft.Core.WordTables.B1Packets
-import Draft.Core.PairedRankIntervals
+module
+
+public import Draft.Core.WordTables.B1Answers0
+public import Draft.Core.WordTables.B1Packets
+public import Draft.Core.PairedRankIntervals
+
+@[expose] public section
 
 /-! The first eight physical states of the two-open-run bank at origin one. -/
 

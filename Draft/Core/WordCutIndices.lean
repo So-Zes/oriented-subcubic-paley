@@ -1,5 +1,9 @@
-import Draft.Core.SelectedWordOrder
-import Draft.Core.SelectedPositions
+module
+
+public import Draft.Core.SelectedWordOrder
+public import Draft.Core.SelectedPositions
+
+@[expose] public section
 
 /-! # The distinguished run at the start of a truncated word
 

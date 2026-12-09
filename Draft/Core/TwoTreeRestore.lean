@@ -1,6 +1,10 @@
-import Draft.Core.TwoTreeClaw
-import Draft.Core.TwoLeafColours
-import Draft.Parts.Arcs.Patch
+module
+
+public import Draft.Core.TwoTreeClaw
+public import Draft.Core.TwoLeafColours
+public import Draft.Parts.Arcs.Patch
+
+@[expose] public section
 
 /-!
 # Restoring the four smoothed arms of an adjacent pair

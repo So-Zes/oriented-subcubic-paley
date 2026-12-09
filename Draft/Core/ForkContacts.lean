@@ -1,4 +1,8 @@
-import Draft.Core.LegBudget
+module
+
+public import Draft.Core.LegBudget
+
+@[expose] public section
 
 /-! # Positions and coincidences of boundary contacts in a fork
 

@@ -1,4 +1,8 @@
-import Draft.Core.PinWeakening
+module
+
+public import Draft.Core.PinWeakening
+
+@[expose] public section
 
 /-!
 # The arc set after a family of pins

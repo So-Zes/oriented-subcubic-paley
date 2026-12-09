@@ -1,4 +1,8 @@
-import Draft.Core.SlicedMeeting
+module
+
+public import Draft.Core.SlicedMeeting
+
+@[expose] public section
 
 /-!
 # Checks on finite catalogues of boundary relations

@@ -1,7 +1,11 @@
-import Draft.Core.PairTransfer
-import Draft.Core.ShapeNames
-import Draft.Core.FourPole
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Core.PairTransfer
+public import Draft.Core.ShapeNames
+public import Draft.Core.FourPole
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # The exceptional cubic component

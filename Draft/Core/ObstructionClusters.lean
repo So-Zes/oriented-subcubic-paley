@@ -1,4 +1,8 @@
-import Draft.Core.ClusterReduction
+module
+
+public import Draft.Core.ClusterReduction
+
+@[expose] public section
 
 /-!
 # The obstruction clusters of a finite exterior

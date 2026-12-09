@@ -1,6 +1,10 @@
-import Draft.Core.SingleOpenEnd
-import Draft.Core.PairOpenEnds
-import Draft.Core.TwoOpenTransfer
+module
+
+public import Draft.Core.SingleOpenEnd
+public import Draft.Core.PairOpenEnds
+public import Draft.Core.TwoOpenTransfer
+
+@[expose] public section
 
 /-! # Installing the four auxiliary colours selected by the B table -/
 

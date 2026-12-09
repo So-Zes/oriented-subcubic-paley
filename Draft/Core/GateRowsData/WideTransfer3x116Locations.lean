@@ -1,4 +1,8 @@
-import Draft.Core.GatePackedExceptions
+module
+
+public import Draft.Core.GatePackedExceptions
+
+@[expose] public section
 
 /-! # Positions of the real permuted exceptional boundary words -/
 

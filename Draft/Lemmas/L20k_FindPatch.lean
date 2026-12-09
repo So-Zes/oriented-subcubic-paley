@@ -1,7 +1,11 @@
-import Draft.Lemmas.L20f_LowVertex
-import Draft.Lemmas.L20h_VertexUpdate
-import Draft.Lemmas.L20i_ThreePath
-import Draft.Lemmas.L20j_SplicePatch
+module
+
+public import Draft.Lemmas.L20f_LowVertex
+public import Draft.Lemmas.L20h_VertexUpdate
+public import Draft.Lemmas.L20i_ThreePath
+public import Draft.Lemmas.L20j_SplicePatch
+
+@[expose] public section
 
 namespace Seven
 

@@ -1,4 +1,8 @@
-import Draft.Core.PathStateMasks
+module
+
+public import Draft.Core.PathStateMasks
+
+@[expose] public section
 
 /-!
 # Mask semantics for the one-open-arm invariant

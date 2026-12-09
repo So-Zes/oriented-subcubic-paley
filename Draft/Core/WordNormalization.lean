@@ -1,4 +1,8 @@
-import Draft.Core.WordSymmetry
+module
+
+public import Draft.Core.WordSymmetry
+
+@[expose] public section
 
 /-!
 # Transporting the actual terminal front through normalization

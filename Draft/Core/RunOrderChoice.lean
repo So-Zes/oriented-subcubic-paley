@@ -1,4 +1,8 @@
-import Draft.Core.RunChoice
+module
+
+public import Draft.Core.RunChoice
+
+@[expose] public section
 
 /-!
 # The relative order of two disjoint surviving run arcs

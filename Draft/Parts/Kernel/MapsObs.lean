@@ -1,7 +1,11 @@
-import Draft.Parts.Obst.TablesNeeded
-import Draft.Parts.Kernel.Bridge
-import Draft.Parts.Kernel.ObsMap
-import Draft.Parts.Kernel.TernMask
+module
+
+public import Draft.Parts.Obst.TablesNeeded
+public import Draft.Parts.Kernel.Bridge
+public import Draft.Parts.Kernel.ObsMap
+public import Draft.Parts.Kernel.TernMask
+
+@[expose] public section
 
 /-!
 # Tables of maps or members of the list

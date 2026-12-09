@@ -1,26 +1,30 @@
-import Draft.Core.GateRowsData.alpha1betaProbeWalks
-import Draft.Core.GateProbeReading
-import Draft.Core.GateScreenRead
-import Draft.Core.GateG1Supply
-import Draft.Core.GateRowsData.alpha1betaScreen
-import Draft.Core.GateRowsData.alpha1betaCompactBank0
-import Draft.Core.GateRowsData.alpha1betaCompactBank1
-import Draft.Core.GateRowsData.alpha1betaCompactBank2
-import Draft.Core.GateRowsData.alpha1betaCompactBank3
-import Draft.Core.GateRowsData.alpha1betaCompactBank4
-import Draft.Core.GateRowsData.alpha1betaCompactBank5
-import Draft.Core.GateRowsData.alpha1betaCompactBank6
-import Draft.Core.GateRowsData.alpha1betaCompactBank7
-import Draft.Core.GateRowsData.alpha1betaCompactBank8
-import Draft.Core.GateRowsData.alpha1betaCompactBank9
-import Draft.Core.GateRowsData.alpha1betaCompactBank10
-import Draft.Core.GateRowsData.alpha1betaCompactBank11
-import Draft.Core.GateRowsData.alpha1betaCompactBank12
-import Draft.Core.GateRowsData.alpha1betaCompactBank13
-import Draft.Core.GateRowsData.alpha1betaCompactBank14
-import Draft.Core.GateRowsData.alpha1betaCompactBank15
-import Draft.Core.GateRowsData.alpha1betaCompactBank16
-import Draft.Core.GateRowsData.alpha1betaCompactBank17
+module
+
+public import Draft.Core.GateRowsData.alpha1betaProbeWalks
+public import Draft.Core.GateProbeReading
+public import Draft.Core.GateScreenRead
+public import Draft.Core.GateG1Supply
+public import Draft.Core.GateRowsData.alpha1betaScreen
+public import Draft.Core.GateRowsData.alpha1betaCompactBank0
+public import Draft.Core.GateRowsData.alpha1betaCompactBank1
+public import Draft.Core.GateRowsData.alpha1betaCompactBank2
+public import Draft.Core.GateRowsData.alpha1betaCompactBank3
+public import Draft.Core.GateRowsData.alpha1betaCompactBank4
+public import Draft.Core.GateRowsData.alpha1betaCompactBank5
+public import Draft.Core.GateRowsData.alpha1betaCompactBank6
+public import Draft.Core.GateRowsData.alpha1betaCompactBank7
+public import Draft.Core.GateRowsData.alpha1betaCompactBank8
+public import Draft.Core.GateRowsData.alpha1betaCompactBank9
+public import Draft.Core.GateRowsData.alpha1betaCompactBank10
+public import Draft.Core.GateRowsData.alpha1betaCompactBank11
+public import Draft.Core.GateRowsData.alpha1betaCompactBank12
+public import Draft.Core.GateRowsData.alpha1betaCompactBank13
+public import Draft.Core.GateRowsData.alpha1betaCompactBank14
+public import Draft.Core.GateRowsData.alpha1betaCompactBank15
+public import Draft.Core.GateRowsData.alpha1betaCompactBank16
+public import Draft.Core.GateRowsData.alpha1betaCompactBank17
+
+@[expose] public section
 
 /-! # Separate the published G1 entries from the remaining elementary gate rows -/
 

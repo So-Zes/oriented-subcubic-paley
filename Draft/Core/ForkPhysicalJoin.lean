@@ -1,8 +1,12 @@
-import Draft.Core.ForkBands
-import Draft.Core.ReverseWordData
-import Draft.Core.WordHalves
-import Draft.Core.WordIntervals
-import Draft.Core.WordLinkCover
+module
+
+public import Draft.Core.ForkBands
+public import Draft.Core.ReverseWordData
+public import Draft.Core.WordHalves
+public import Draft.Core.WordIntervals
+public import Draft.Core.WordLinkCover
+
+@[expose] public section
 
 /-! # Combining two independently restored runs of private arms at a common branch colour -/
 

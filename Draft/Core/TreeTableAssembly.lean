@@ -1,6 +1,10 @@
-import Draft.Core.GateNamedBank
-import Draft.Core.EndGateJoinRule
-import Draft.Core.LongTree
+module
+
+public import Draft.Core.GateNamedBank
+public import Draft.Core.EndGateJoinRule
+public import Draft.Core.LongTree
+
+@[expose] public section
 
 /-!
 # Colouring the physical cut of a large closed tree

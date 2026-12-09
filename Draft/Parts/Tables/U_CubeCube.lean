@@ -1,7 +1,11 @@
-import Draft.Parts.Tables.U_CubeCube_0
-import Draft.Parts.Tables.U_CubeCube_1
-import Draft.Parts.Tables.U_CubeCube_2
-import Draft.Parts.Tables.U_CubeCube_3
+module
+
+public import Draft.Parts.Tables.U_CubeCube_0
+public import Draft.Parts.Tables.U_CubeCube_1
+public import Draft.Parts.Tables.U_CubeCube_2
+public import Draft.Parts.Tables.U_CubeCube_3
+
+@[expose] public section
 
 /-!
 # The three-sum of two cubes

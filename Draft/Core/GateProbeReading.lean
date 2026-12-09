@@ -1,6 +1,10 @@
-import Draft.Core.GateProbeNumbers
-import Draft.Core.GateCycleWitness
-import Draft.Core.GateMarkedBudget
+module
+
+public import Draft.Core.GateProbeNumbers
+public import Draft.Core.GateCycleWitness
+public import Draft.Core.GateMarkedBudget
+
+@[expose] public section
 
 /-! # Interpreting integral witnesses for short cycles of a partially marked printed gate -/
 

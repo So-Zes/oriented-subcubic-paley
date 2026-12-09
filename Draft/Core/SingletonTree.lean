@@ -1,6 +1,10 @@
-import Draft.Core.FourMarks
-import Draft.Core.SmoothClaw
-import Draft.Core.ClosedComponent
+module
+
+public import Draft.Core.FourMarks
+public import Draft.Core.SmoothClaw
+public import Draft.Core.ClosedComponent
+
+@[expose] public section
 
 /-!
 # Exclusion of a singleton closed tree

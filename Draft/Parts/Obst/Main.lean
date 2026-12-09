@@ -1,6 +1,10 @@
-import Draft.Parts.Obst.NoMap
-import Draft.Parts.Arcs.Relations
-import Draft.Parts.Arcs.ObsTransport
+module
+
+public import Draft.Parts.Obst.NoMap
+public import Draft.Parts.Arcs.Relations
+public import Draft.Parts.Arcs.ObsTransport
+
+@[expose] public section
 
 /-!
 # The main theorem from Theorem S

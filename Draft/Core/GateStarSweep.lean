@@ -1,4 +1,8 @@
-import Draft.Core.GateBits
+module
+
+public import Draft.Core.GateBits
+
+@[expose] public section
 
 /-!
 # Testing a three-star gate on the 343 possible labels of its shared vertices

@@ -1,4 +1,8 @@
-import Draft.Core.PairTable
+module
+
+public import Draft.Core.PairTable
+
+@[expose] public section
 
 /-!
 # Names for the elementary and sporadic obstructions

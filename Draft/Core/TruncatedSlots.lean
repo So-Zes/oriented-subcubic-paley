@@ -1,4 +1,8 @@
-import Draft.Core.SlotCounts
+module
+
+public import Draft.Core.SlotCounts
+
+@[expose] public section
 
 /-!
 # The three bounds for a truncated reduction

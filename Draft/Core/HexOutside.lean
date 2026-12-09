@@ -1,4 +1,8 @@
-import Draft.Core.HexSites
+module
+
+public import Draft.Core.HexSites
+
+@[expose] public section
 
 /-!
 # The surviving contacts of a six-cycle

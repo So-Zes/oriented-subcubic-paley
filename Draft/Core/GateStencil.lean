@@ -1,5 +1,9 @@
-import Draft.Core.GateReading
-import Draft.Core.GateSkeleton
+module
+
+public import Draft.Core.GateReading
+public import Draft.Core.GateSkeleton
+
+@[expose] public section
 
 /-!
 # Giving each boundary slot of a small gate an index

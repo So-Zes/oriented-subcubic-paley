@@ -1,4 +1,8 @@
-import Draft.Core.PairTable
+module
+
+public import Draft.Core.PairTable
+
+@[expose] public section
 
 /-! # Numbering, directed edges and thin tips of the thirteen elementary gates -/
 

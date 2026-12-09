@@ -1,5 +1,9 @@
-import Draft.Parts.Contract
-import Draft.Parts.Arcs.Calc
+module
+
+public import Draft.Parts.Contract
+public import Draft.Parts.Arcs.Calc
+
+@[expose] public section
 
 /-!
 # The exact-order induction in section 4

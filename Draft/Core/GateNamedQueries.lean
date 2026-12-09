@@ -1,7 +1,11 @@
-import Draft.Core.GateRepresentatives
-import Draft.Core.GateBoxes
-import Draft.Core.RequestTree
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Core.GateRepresentatives
+public import Draft.Core.GateBoxes
+public import Draft.Core.RequestTree
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # Signed gate rows with several named requests

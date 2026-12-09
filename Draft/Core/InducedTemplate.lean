@@ -1,5 +1,9 @@
-import Draft.Core.Pentagon
-import Draft.Parts.Arcs.Vertex
+module
+
+public import Draft.Core.Pentagon
+public import Draft.Parts.Arcs.Vertex
+
+@[expose] public section
 
 /-!
 # Short paths forbid chords of a named patch

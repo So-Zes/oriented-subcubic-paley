@@ -1,6 +1,10 @@
-import Draft.Core.ExteriorCodes
-import Draft.Core.BoundedMenus
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Core.ExteriorCodes
+public import Draft.Core.BoundedMenus
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # Explicit palettes on a bounded exterior drawing

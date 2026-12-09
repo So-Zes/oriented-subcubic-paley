@@ -1,4 +1,8 @@
-import Draft.Core.GateChunkBits
+module
+
+public import Draft.Core.GateChunkBits
+
+@[expose] public section
 
 /-! # Reading a numbered exception directly from its sixty-word blocks -/
 

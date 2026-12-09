@@ -1,4 +1,8 @@
-import Draft.Core.BlockingOrder
+module
+
+public import Draft.Core.BlockingOrder
+
+@[expose] public section
 
 /-!
 # Recolouring the cycle through a good-oriented run

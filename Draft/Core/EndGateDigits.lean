@@ -1,5 +1,9 @@
-import Draft.Core.EndGateLabels
-import Draft.Core.EndGateCompute
+module
+
+public import Draft.Core.EndGateLabels
+public import Draft.Core.EndGateCompute
+
+@[expose] public section
 
 /-!
 # Mixed-radix inputs of an end

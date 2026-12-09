@@ -1,4 +1,8 @@
-import Draft.Parts.Obst.ChainCubic
+module
+
+public import Draft.Parts.Obst.ChainCubic
+
+@[expose] public section
 
 /-!
 # Members of the list in cubic graphs without small cuts: the three shapes

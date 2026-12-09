@@ -1,5 +1,9 @@
-import Draft.Parts.Obst.TwoCut
-import Draft.Lemmas.L20i_ThreePath
+module
+
+public import Draft.Parts.Obst.TwoCut
+public import Draft.Lemmas.L20i_ThreePath
+
+@[expose] public section
 
 /-!
 # Vertices of degree two in the least graph

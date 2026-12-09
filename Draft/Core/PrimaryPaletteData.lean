@@ -1,4 +1,8 @@
-import Draft.Core.PaletteMaskData
+module
+
+public import Draft.Core.PaletteMaskData
+
+@[expose] public section
 
 /-!
 # The bounded four-port masks

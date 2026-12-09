@@ -1,4 +1,8 @@
-import Draft.Core.ThroughFrameCheck
+module
+
+public import Draft.Core.ThroughFrameCheck
+
+@[expose] public section
 
 /-!
 # Edge masks for pentagon deletion witnesses

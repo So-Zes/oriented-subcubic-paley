@@ -1,6 +1,10 @@
-import Draft.Core.ForkSlots
-import Draft.Core.ForkTypes
-import Draft.Core.ChargePins
+module
+
+public import Draft.Core.ForkSlots
+public import Draft.Core.ForkTypes
+public import Draft.Core.ChargePins
+
+@[expose] public section
 
 /-! # Four actual boundary positions of the fork gate
 

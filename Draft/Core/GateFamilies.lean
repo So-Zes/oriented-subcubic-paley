@@ -1,4 +1,8 @@
-import Draft.Core.GatePlacement
+module
+
+public import Draft.Core.GatePlacement
+
+@[expose] public section
 
 /-!
 # Combining marked arms and paired runs into one gate

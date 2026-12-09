@@ -1,4 +1,8 @@
-import Draft.Parts.Kernel.Rows
+module
+
+public import Draft.Parts.Kernel.Rows
+
+@[expose] public section
 
 /-!
 # Checking the coverage of a gate row with cached columns

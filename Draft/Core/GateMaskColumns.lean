@@ -1,6 +1,10 @@
-import Draft.Core.GatePieces
-import Draft.Core.PaletteBridge
-import Draft.Core.GateDigits
+module
+
+public import Draft.Core.GatePieces
+public import Draft.Core.PaletteBridge
+public import Draft.Core.GateDigits
+
+@[expose] public section
 
 /-!
 # The three local masks of a numbered gate

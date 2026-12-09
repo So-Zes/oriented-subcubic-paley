@@ -1,5 +1,9 @@
-import Draft.Parts.Kernel.Slice
-import Draft.Parts.Arcs.Labels
+module
+
+public import Draft.Parts.Kernel.Slice
+public import Draft.Parts.Arcs.Labels
+
+@[expose] public section
 
 /-!
 # Boundary relations for a square

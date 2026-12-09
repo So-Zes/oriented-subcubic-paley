@@ -1,4 +1,8 @@
-import Draft.Core.OneOpenMasks
+module
+
+public import Draft.Core.OneOpenMasks
+
+@[expose] public section
 
 /-! The 324 rotations of the 108 truncation states. Each block stores 32 consecutive states at 23 bits each, or their seven nine-bit transition witnesses. -/
 

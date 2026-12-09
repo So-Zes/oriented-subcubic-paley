@@ -1,4 +1,8 @@
-import Draft.Core.GateStarPlaneRead
+module
+
+public import Draft.Core.GateStarPlaneRead
+
+@[expose] public section
 
 /-!
 # Spacing the bits of an exterior mask by one multiplication

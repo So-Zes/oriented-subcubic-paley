@@ -1,4 +1,8 @@
-import Draft.Core.EndGateDiagrams
+module
+
+public import Draft.Core.EndGateDiagrams
+
+@[expose] public section
 
 /-!
 # Exhaustion of the signed tight width diagrams

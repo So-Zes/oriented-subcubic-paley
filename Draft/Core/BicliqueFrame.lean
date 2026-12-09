@@ -1,4 +1,8 @@
-import Draft.Core.OverlapCorners
+module
+
+public import Draft.Core.OverlapCorners
+
+@[expose] public section
 
 /-!
 # Saturation of six vertices at meeting tip frames

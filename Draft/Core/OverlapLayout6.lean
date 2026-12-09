@@ -1,4 +1,8 @@
-import Draft.Core.OverlapPalette
+module
+
+public import Draft.Core.OverlapPalette
+
+@[expose] public section
 
 /-! Finite witnesses for the forbidden adjacencies and all impossible branches. -/
 

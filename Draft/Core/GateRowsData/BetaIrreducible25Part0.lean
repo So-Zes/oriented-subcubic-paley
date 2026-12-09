@@ -1,20 +1,24 @@
-import Draft.Core.GateRowsData.BetaIrreducible25Rows0
-import Draft.Core.GateRowsData.BetaIrreducible25Rows1
-import Draft.Core.GateRowsData.BetaIrreducible25Rows10
-import Draft.Core.GateRowsData.BetaIrreducible25Rows11
-import Draft.Core.GateRowsData.BetaIrreducible25Rows12
-import Draft.Core.GateRowsData.BetaIrreducible25Rows13
-import Draft.Core.GateRowsData.BetaIrreducible25Rows14
-import Draft.Core.GateRowsData.BetaIrreducible25Rows15
-import Draft.Core.GateRowsData.BetaIrreducible25Rows16
-import Draft.Core.GateRowsData.BetaIrreducible25Rows2
-import Draft.Core.GateRowsData.BetaIrreducible25Rows3
-import Draft.Core.GateRowsData.BetaIrreducible25Rows4
-import Draft.Core.GateRowsData.BetaIrreducible25Rows5
-import Draft.Core.GateRowsData.BetaIrreducible25Rows6
-import Draft.Core.GateRowsData.BetaIrreducible25Rows7
-import Draft.Core.GateRowsData.BetaIrreducible25Rows8
-import Draft.Core.GateRowsData.BetaIrreducible25Rows9
+module
+
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows0
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows1
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows10
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows11
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows12
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows13
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows14
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows15
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows16
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows2
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows3
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows4
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows5
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows6
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows7
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows8
+public import Draft.Core.GateRowsData.BetaIrreducible25Rows9
+
+@[expose] public section
 
 /-! # Consecutive ranks of the checked scalar prefixes -/
 

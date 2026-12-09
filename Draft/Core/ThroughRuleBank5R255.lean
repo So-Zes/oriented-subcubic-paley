@@ -1,4 +1,8 @@
-import Draft.Core.ThroughPatternNumeric
+module
+
+public import Draft.Core.ThroughPatternNumeric
+
+@[expose] public section
 
 /-! Required contact edges for one actual removed matching. -/
 

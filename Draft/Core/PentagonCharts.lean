@@ -1,4 +1,8 @@
-import Draft.Core.PatchFault
+module
+
+public import Draft.Core.PatchFault
+
+@[expose] public section
 
 /-! Kernel witnesses for every inadmissible chord and repeated port in the two pentagon charts. -/
 

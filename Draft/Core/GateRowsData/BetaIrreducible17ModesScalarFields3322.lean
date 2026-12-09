@@ -1,5 +1,9 @@
-import Draft.Core.GateRowsData.BetaIrreducible17Modes
-import Draft.Core.GateRowsData.BetaIrreducible17ModesScalarFields3322Blocks
+module
+
+public import Draft.Core.GateRowsData.BetaIrreducible17Modes
+public import Draft.Core.GateRowsData.BetaIrreducible17ModesScalarFields3322Blocks
+
+@[expose] public section
 
 /-! # Reading the original scalar mode without expanding its boundary words -/
 

@@ -1,4 +1,8 @@
-import Draft.Core.ClosedRunPrefix
+module
+
+public import Draft.Core.ClosedRunPrefix
+
+@[expose] public section
 
 /-! # Continuing a six-colour prefix after its short runs have closed -/
 

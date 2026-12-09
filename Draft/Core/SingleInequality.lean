@@ -1,4 +1,8 @@
-import Draft.Core.Induction
+module
+
+public import Draft.Core.Induction
+
+@[expose] public section
 
 /-!
 # One inequality on a proper shore

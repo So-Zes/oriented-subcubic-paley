@@ -1,4 +1,8 @@
-import Draft.Core.PathStateMasks
+module
+
+public import Draft.Core.PathStateMasks
+
+@[expose] public section
 
 /-!
 # Four exterior colour coordinates of the opposite-mark patches

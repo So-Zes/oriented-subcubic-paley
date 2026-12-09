@@ -1,5 +1,9 @@
-import Draft.Core.MoveChoices
-import Draft.Core.MoveCatalog
+module
+
+public import Draft.Core.MoveChoices
+public import Draft.Core.MoveCatalog
+
+@[expose] public section
 
 /-!
 # The actual ordinary marks left by all pins and run conversions

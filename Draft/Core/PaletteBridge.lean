@@ -1,5 +1,9 @@
-import Draft.Parts.Basic
-import Draft.Parts.Kernel.Slice
+module
+
+public import Draft.Parts.Basic
+public import Draft.Parts.Kernel.Slice
+
+@[expose] public section
 
 /-! Read a bit in the Paley arc table in graph modules which also use arc-set transport. -/
 

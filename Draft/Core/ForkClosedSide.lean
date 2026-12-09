@@ -1,5 +1,9 @@
-import Draft.Core.DoubleLeafHistory
-import Draft.Core.ForkRunSets
+module
+
+public import Draft.Core.DoubleLeafHistory
+public import Draft.Core.ForkRunSets
+
+@[expose] public section
 
 /-! # Six possible branch colours from a leaf with no spanning contact -/
 

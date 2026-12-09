@@ -1,5 +1,9 @@
-import Draft.Core.OverlapLayout6
-import Draft.Core.OverlapMasks6_0
+module
+
+public import Draft.Core.OverlapLayout6
+public import Draft.Core.OverlapMasks6_0
+
+@[expose] public section
 
 /-! Certified patch strategies and their boundary spectra. -/
 

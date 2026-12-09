@@ -1,7 +1,11 @@
-import Draft.Core.WordTables.B1FirstInterval
-import Draft.Core.WordTables.B1Answers0
-import Draft.Core.WordTables.B1Packets
-import Draft.Core.PairedRankIntervals
+module
+
+public import Draft.Core.WordTables.B1FirstInterval
+public import Draft.Core.WordTables.B1Answers0
+public import Draft.Core.WordTables.B1Packets
+public import Draft.Core.PairedRankIntervals
+
+@[expose] public section
 
 /-! The 32-state groups at ranks 0 through 1 in paired-path block 0.
 Each eight-state interval is checked independently. -/

@@ -1,4 +1,8 @@
-import Draft.Lemmas.L20a_RestrictSparse
+module
+
+public import Draft.Lemmas.L20a_RestrictSparse
+
+@[expose] public section
 
 namespace Seven
 

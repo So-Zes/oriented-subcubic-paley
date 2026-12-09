@@ -1,4 +1,8 @@
-import Draft.Core.GatePrintedModels
+module
+
+public import Draft.Core.GatePrintedModels
+
+@[expose] public section
 
 /-! # Exceptional assignments in scalar-orbit order -/
 

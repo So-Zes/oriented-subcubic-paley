@@ -1,5 +1,9 @@
-import Draft.Core.BoundedEntry
-import Draft.Core.FourFramePorts
+module
+
+public import Draft.Core.BoundedEntry
+public import Draft.Core.FourFramePorts
+
+@[expose] public section
 
 /-!
 # Transporting a bounded palette to the genuine four boundary vertices

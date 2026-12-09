@@ -1,7 +1,11 @@
-import Draft.Core.GateRowsData.prism1RevModeSpans0
-import Draft.Core.GateRowsData.prism1RevModeSpans1
-import Draft.Core.GateRowsData.prism1RevModeSpans2
-import Draft.Core.GateRowsData.prism1RevModeSpans3
+module
+
+public import Draft.Core.GateRowsData.prism1RevModeSpans0
+public import Draft.Core.GateRowsData.prism1RevModeSpans1
+public import Draft.Core.GateRowsData.prism1RevModeSpans2
+public import Draft.Core.GateRowsData.prism1RevModeSpans3
+
+@[expose] public section
 
 /-! # All unrestricted numerical charts of one elementary obstruction -/
 

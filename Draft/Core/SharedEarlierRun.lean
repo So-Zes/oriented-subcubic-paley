@@ -1,5 +1,9 @@
-import Draft.Core.RetainedLeafArm
-import Draft.Core.SharedTruncationHistory
+module
+
+public import Draft.Core.RetainedLeafArm
+public import Draft.Core.SharedTruncationHistory
+
+@[expose] public section
 
 /-! # Closing the earlier run of a shared-arm truncation -/
 

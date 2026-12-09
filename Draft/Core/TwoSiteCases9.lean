@@ -1,4 +1,8 @@
-import Draft.Core.TwoSiteFilter
+module
+
+public import Draft.Core.TwoSiteFilter
+
+@[expose] public section
 
 /-! Kernel checks for attachments of four marked edges to a pair of sites. -/
 

@@ -1,4 +1,8 @@
-import Draft.Core.WindowMasks
+module
+
+public import Draft.Core.WindowMasks
+
+@[expose] public section
 
 /-!
 # Checking a five-site window

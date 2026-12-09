@@ -1,4 +1,8 @@
-import Draft.Core.GateStarPlanes
+module
+
+public import Draft.Core.GateStarPlanes
+
+@[expose] public section
 
 /-! # Mixed-radix weights for one oriented gate slot -/
 

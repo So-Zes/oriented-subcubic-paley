@@ -1,4 +1,8 @@
-import Draft.Core.LegArms
+module
+
+public import Draft.Core.LegArms
+
+@[expose] public section
 
 /-!
 # Directed paths at single arms and ordered pairs

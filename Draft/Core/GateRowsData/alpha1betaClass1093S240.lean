@@ -1,5 +1,9 @@
-import Draft.Core.GateClassMaskBank
-import Draft.Core.GateChunkBits
+module
+
+public import Draft.Core.GateClassMaskBank
+public import Draft.Core.GateChunkBits
+
+@[expose] public section
 
 /-! # Signed named exceptions of the alpha1beta gate -/
 

@@ -1,5 +1,9 @@
-import Draft.Core.WordTrace
-import Draft.Core.TreeRoute
+module
+
+public import Draft.Core.WordTrace
+public import Draft.Core.TreeRoute
+
+@[expose] public section
 
 /-!
 # The signed word of an induced tree route

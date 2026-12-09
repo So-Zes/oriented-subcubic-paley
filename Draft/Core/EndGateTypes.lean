@@ -1,5 +1,9 @@
-import Draft.Core.EndGateCompute
-import Draft.Core.EndGateBankRules
+module
+
+public import Draft.Core.EndGateCompute
+public import Draft.Core.EndGateBankRules
+
+@[expose] public section
 
 /-!
 # Numbering the tight cases and the twelve views of their boundaries

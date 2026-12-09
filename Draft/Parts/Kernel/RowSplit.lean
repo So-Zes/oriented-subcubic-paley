@@ -1,4 +1,8 @@
-import Draft.Parts.Kernel.RowCache
+module
+
+public import Draft.Parts.Kernel.RowCache
+
+@[expose] public section
 
 /-!
 # Gate rows checked in slices of their leading digits

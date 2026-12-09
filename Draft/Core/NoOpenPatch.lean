@@ -1,4 +1,8 @@
-import Draft.Core.WordTrace
+module
+
+public import Draft.Core.WordTrace
+
+@[expose] public section
 
 /-!
 # Extend a graph map along a path with no open arm

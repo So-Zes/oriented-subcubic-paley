@@ -1,4 +1,10 @@
-import Std
+module
+
+public import Std
+import all Init.Data.Array.Basic
+
+@[expose] public section
+
 set_option Elab.async false
 
 /-! Sixteen 49-bit exterior relations per page. The seven sets of four positions

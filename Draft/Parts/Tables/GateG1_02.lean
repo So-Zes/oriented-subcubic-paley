@@ -1,4 +1,8 @@
-import Draft.Parts.Kernel.RowSplit
+module
+
+public import Draft.Parts.Kernel.RowSplit
+
+@[expose] public section
 
 /-!
 # Gate tables of the single clusters, part 2

@@ -1,17 +1,21 @@
-import Draft.Core.GateNamedBank
-import Draft.Core.GateRowsData.K4CompactDispatch
-import Draft.Core.GateRowsData.alpha1betaCompactDispatch
-import Draft.Core.GateRowsData.gamma0betaCompactDispatch
-import Draft.Core.GateRowsData.beta1betaCompactDispatch
-import Draft.Core.GateRowsData.prism0G1Dispatch
-import Draft.Core.GateRowsData.prism1G1Dispatch
-import Draft.Core.GateRowsData.doubleK4G1Dispatch
-import Draft.Core.GateRowsData.cubeG1Dispatch
-import Draft.Core.GateRowsData.K33_0ReceiptDispatch
-import Draft.Core.GateRowsData.K33_1ReceiptDispatch
-import Draft.Core.GateRowsData.alpha1betaRevCompactDispatch
-import Draft.Core.GateRowsData.prism1RevG1Dispatch
-import Draft.Core.GateRowsData.doubleK4RevG1Dispatch
+module
+
+public import Draft.Core.GateNamedBank
+public import Draft.Core.GateRowsData.K4CompactDispatch
+public import Draft.Core.GateRowsData.alpha1betaCompactDispatch
+public import Draft.Core.GateRowsData.gamma0betaCompactDispatch
+public import Draft.Core.GateRowsData.beta1betaCompactDispatch
+public import Draft.Core.GateRowsData.prism0G1Dispatch
+public import Draft.Core.GateRowsData.prism1G1Dispatch
+public import Draft.Core.GateRowsData.doubleK4G1Dispatch
+public import Draft.Core.GateRowsData.cubeG1Dispatch
+public import Draft.Core.GateRowsData.K33_0ReceiptDispatch
+public import Draft.Core.GateRowsData.K33_1ReceiptDispatch
+public import Draft.Core.GateRowsData.alpha1betaRevCompactDispatch
+public import Draft.Core.GateRowsData.prism1RevG1Dispatch
+public import Draft.Core.GateRowsData.doubleK4RevG1Dispatch
+
+@[expose] public section
 
 /-! # The thirteen numbered elementary cases of the long-tree gate -/
 

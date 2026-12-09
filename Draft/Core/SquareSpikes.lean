@@ -1,5 +1,9 @@
-import Draft.Core.SquareWords
-import Draft.Core.SquareChart
+module
+
+public import Draft.Core.SquareWords
+public import Draft.Core.SquareChart
+
+@[expose] public section
 
 /-!
 # A common boundary colouring for square words

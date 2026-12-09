@@ -1,4 +1,8 @@
-import Draft.Core.GateBlockSpan
+module
+
+public import Draft.Core.GateBlockSpan
+
+@[expose] public section
 
 /-! # Checked centre-word blocks indexed by a smaller list of boundary prefixes -/
 

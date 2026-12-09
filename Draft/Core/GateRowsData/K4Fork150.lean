@@ -1,5 +1,9 @@
-import Draft.Core.GateOrbitSupply
-import Draft.Core.GateStrategies
+module
+
+public import Draft.Core.GateOrbitSupply
+public import Draft.Core.GateStrategies
+
+@[expose] public section
 
 /-! # A full four-site fork gate with two paired runs -/
 

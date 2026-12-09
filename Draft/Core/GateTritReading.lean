@@ -1,4 +1,8 @@
-import Draft.Core.GateBucketRead
+module
+
+public import Draft.Core.GateBucketRead
+
+@[expose] public section
 
 /-! # Reading a guarded mode pattern at its little-endian ternary number -/
 

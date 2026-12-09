@@ -1,4 +1,8 @@
-import Draft.Core.EndGateProfiles
+module
+
+public import Draft.Core.EndGateProfiles
+
+@[expose] public section
 
 /-!
 # Ordinary ends counted on the seven difference diagonals

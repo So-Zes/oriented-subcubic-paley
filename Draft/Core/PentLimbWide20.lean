@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-! Wide boundary words, indexed by the 21 possible hub pairs. -/
 

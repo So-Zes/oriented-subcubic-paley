@@ -1,6 +1,10 @@
-import Draft.Core.RunUniqueness
-import Draft.Core.SmallModels
-import Draft.Core.EndRobust
+module
+
+public import Draft.Core.RunUniqueness
+public import Draft.Core.SmallModels
+public import Draft.Core.EndRobust
+
+@[expose] public section
 
 /-!
 # The unique obstruction to mapping a pair of detours

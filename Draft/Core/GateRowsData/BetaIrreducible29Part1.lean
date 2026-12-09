@@ -1,19 +1,23 @@
-import Draft.Core.GateRowsData.BetaIrreducible29Rows19
-import Draft.Core.GateRowsData.BetaIrreducible29Rows20
-import Draft.Core.GateRowsData.BetaIrreducible29Rows21
-import Draft.Core.GateRowsData.BetaIrreducible29Rows22
-import Draft.Core.GateRowsData.BetaIrreducible29Rows23
-import Draft.Core.GateRowsData.BetaIrreducible29Rows24
-import Draft.Core.GateRowsData.BetaIrreducible29Rows25
-import Draft.Core.GateRowsData.BetaIrreducible29Rows26
-import Draft.Core.GateRowsData.BetaIrreducible29Rows27
-import Draft.Core.GateRowsData.BetaIrreducible29Rows28
-import Draft.Core.GateRowsData.BetaIrreducible29Rows29
-import Draft.Core.GateRowsData.BetaIrreducible29Rows30
-import Draft.Core.GateRowsData.BetaIrreducible29Rows31
-import Draft.Core.GateRowsData.BetaIrreducible29Rows32
-import Draft.Core.GateRowsData.BetaIrreducible29Rows33
-import Draft.Core.GateRowsData.BetaIrreducible29Rows34
+module
+
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows19
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows20
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows21
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows22
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows23
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows24
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows25
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows26
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows27
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows28
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows29
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows30
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows31
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows32
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows33
+public import Draft.Core.GateRowsData.BetaIrreducible29Rows34
+
+@[expose] public section
 
 /-! # Consecutive ranks of the checked scalar prefixes -/
 

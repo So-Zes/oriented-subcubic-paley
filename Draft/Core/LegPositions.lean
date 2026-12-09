@@ -1,5 +1,9 @@
-import Draft.Core.LegCapacity
-import Draft.Core.MoveCharges
+module
+
+public import Draft.Core.LegCapacity
+public import Draft.Core.MoveCharges
+
+@[expose] public section
 
 /-!
 # Numbering the selected path from its active leaf

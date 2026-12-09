@@ -1,4 +1,8 @@
-import Draft.Core.OppositePlanes
+module
+
+public import Draft.Core.OppositePlanes
+
+@[expose] public section
 
 /-!
 # The local pentagon and hexagon around an opposite pair of requests

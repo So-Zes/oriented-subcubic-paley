@@ -1,6 +1,10 @@
-import Draft.Core.TwoSiteCubePart0
-import Draft.Core.TwoSiteCubePart1
-import Draft.Core.TwoSiteCubePart2
+module
+
+public import Draft.Core.TwoSiteCubePart0
+public import Draft.Core.TwoSiteCubePart1
+public import Draft.Core.TwoSiteCubePart2
+
+@[expose] public section
 
 /-! Combine the three verified pieces of the reversed-cube certificate. -/
 

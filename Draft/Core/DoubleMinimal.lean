@@ -1,5 +1,9 @@
-import Draft.Core.DoubleSparsity
-import Draft.Core.RequestTips
+module
+
+public import Draft.Core.DoubleSparsity
+public import Draft.Core.RequestTips
+
+@[expose] public section
 
 /-!
 # The proper subgraphs of a four-pole with two inequality paths

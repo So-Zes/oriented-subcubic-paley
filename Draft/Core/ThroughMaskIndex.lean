@@ -1,13 +1,16 @@
-import Draft.Core.ThroughMask0
-import Draft.Core.ThroughMask1
-import Draft.Core.ThroughMask2
-import Draft.Core.ThroughMask3
-import Draft.Core.ThroughMask4
-import Draft.Core.ThroughMask5
-import Draft.Core.ThroughMask6
-import Draft.Core.ThroughMask7
-import Draft.Core.ThroughMask8
+module
 
+public import Draft.Core.ThroughMask0
+public import Draft.Core.ThroughMask1
+public import Draft.Core.ThroughMask2
+public import Draft.Core.ThroughMask3
+public import Draft.Core.ThroughMask4
+public import Draft.Core.ThroughMask5
+public import Draft.Core.ThroughMask6
+public import Draft.Core.ThroughMask7
+public import Draft.Core.ThroughMask8
+
+@[expose] public section
 
 namespace Seven.Through.Frame
 

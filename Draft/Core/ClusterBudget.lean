@@ -1,4 +1,8 @@
-import Draft.Core.ClusterPositions
+module
+
+public import Draft.Core.ClusterPositions
+
+@[expose] public section
 
 /-!
 # Effective elements and the run budget

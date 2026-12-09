@@ -1,5 +1,9 @@
-import Draft.Core.OpenFront
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Core.OpenFront
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # Simultaneous changes of labels and directions for path words

@@ -1,6 +1,10 @@
-import Draft.Core.GateDegree
-import Draft.Core.ClusterFibres
-import Draft.Core.MoveCatalog
+module
+
+public import Draft.Core.GateDegree
+public import Draft.Core.ClusterFibres
+public import Draft.Core.MoveCatalog
+
+@[expose] public section
 
 /-!
 # The exterior edge of every degree-two gate vertex

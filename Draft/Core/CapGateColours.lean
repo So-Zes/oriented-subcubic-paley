@@ -1,4 +1,8 @@
-import Draft.Core.CapSignature
+module
+
+public import Draft.Core.CapSignature
+
+@[expose] public section
 
 /-! # Restoring the physical end from a numbered end row
 

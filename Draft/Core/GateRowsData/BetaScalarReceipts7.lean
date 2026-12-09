@@ -1,13 +1,17 @@
-import Draft.Core.GateRowsData.ScalarOrbit3x1072Join
-import Draft.Core.GateRowsData.BetaIrreducible15Book
-import Draft.Core.GateRowsData.BetaIrreducible15Expanded
-import Draft.Core.GateRowsData.BetaIrreducible23Book
-import Draft.Core.GateRowsData.BetaIrreducible23Expanded
-import Draft.Core.GateRowsData.BetaScalarPrefixes
-import Draft.Core.GateRowsData.beta1betaModesPart1
-import Draft.Core.GateRowsData.beta1betaModesPart2
-import Draft.Core.GateScalarReceipt
-import Draft.Core.GateScalarWindows
+module
+
+public import Draft.Core.GateRowsData.ScalarOrbit3x1072Join
+public import Draft.Core.GateRowsData.BetaIrreducible15Book
+public import Draft.Core.GateRowsData.BetaIrreducible15Expanded
+public import Draft.Core.GateRowsData.BetaIrreducible23Book
+public import Draft.Core.GateRowsData.BetaIrreducible23Expanded
+public import Draft.Core.GateRowsData.BetaScalarPrefixes
+public import Draft.Core.GateRowsData.beta1betaModesPart1
+public import Draft.Core.GateRowsData.beta1betaModesPart2
+public import Draft.Core.GateScalarReceipt
+public import Draft.Core.GateScalarWindows
+
+@[expose] public section
 
 /-! # Numerical least-prefix receipts for the beta model -/
 

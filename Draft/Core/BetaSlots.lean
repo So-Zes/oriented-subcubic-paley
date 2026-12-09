@@ -1,5 +1,9 @@
-import Draft.Core.BetaChart
-import Draft.Core.SquareChart
+module
+
+public import Draft.Core.BetaChart
+public import Draft.Core.SquareChart
+
+@[expose] public section
 
 /-!
 # Boundary slots of the punctured beta patch

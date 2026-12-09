@@ -1,6 +1,10 @@
-import Draft.Core.GateRowsData.GammaIrreducible0Rows0
-import Draft.Core.GateRowsData.GammaIrreducible0Rows1
-import Draft.Core.GateRowsData.GammaIrreducible0Rows2
+module
+
+public import Draft.Core.GateRowsData.GammaIrreducible0Rows0
+public import Draft.Core.GateRowsData.GammaIrreducible0Rows1
+public import Draft.Core.GateRowsData.GammaIrreducible0Rows2
+
+@[expose] public section
 
 /-! # Consecutive ranks of the checked scalar prefixes -/
 

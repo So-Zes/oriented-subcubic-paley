@@ -1,4 +1,8 @@
-import Draft.Core.ArcRequest
+module
+
+public import Draft.Core.ArcRequest
+
+@[expose] public section
 
 /-!
 # Excluding the middle vertices of inequality requests

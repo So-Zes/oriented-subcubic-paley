@@ -1,7 +1,11 @@
-import Draft.Core.EndRobust
-import Draft.Core.SmallModels
-import Draft.Core.ExceptionalCut
-import Draft.Core.Requests
+module
+
+public import Draft.Core.EndRobust
+public import Draft.Core.SmallModels
+public import Draft.Core.ExceptionalCut
+public import Draft.Core.Requests
+
+@[expose] public section
 
 /-!
 # Two disjoint arc requests

@@ -1,69 +1,73 @@
-import Draft.Core.GateRowsData.beta1betaProbeWalks
-import Draft.Core.GateProbeReading
-import Draft.Core.GateScreenRead
-import Draft.Core.GateG1Supply
-import Draft.Core.GateRowsData.beta1betaScreen
-import Draft.Core.GateRowsData.beta1betaCompactBank0
-import Draft.Core.GateRowsData.beta1betaCompactBank1
-import Draft.Core.GateRowsData.beta1betaCompactBank2
-import Draft.Core.GateRowsData.beta1betaCompactBank3
-import Draft.Core.GateRowsData.beta1betaCompactBank4
-import Draft.Core.GateRowsData.beta1betaCompactBank5
-import Draft.Core.GateRowsData.beta1betaCompactBank6
-import Draft.Core.GateRowsData.beta1betaCompactBank7
-import Draft.Core.GateRowsData.beta1betaCompactBank8
-import Draft.Core.GateRowsData.beta1betaCompactBank9
-import Draft.Core.GateRowsData.beta1betaCompactBank10
-import Draft.Core.GateRowsData.beta1betaCompactBank11
-import Draft.Core.GateRowsData.beta1betaCompactBank12
-import Draft.Core.GateRowsData.beta1betaCompactBank13
-import Draft.Core.GateRowsData.beta1betaCompactBank14
-import Draft.Core.GateRowsData.beta1betaCompactBank15
-import Draft.Core.GateRowsData.beta1betaCompactBank16
-import Draft.Core.GateRowsData.beta1betaCompactBank17
-import Draft.Core.GateRowsData.beta1betaCompactBank18
-import Draft.Core.GateRowsData.beta1betaCompactBank19
-import Draft.Core.GateRowsData.beta1betaCompactBank20
-import Draft.Core.GateRowsData.beta1betaCompactBank21
-import Draft.Core.GateRowsData.beta1betaCompactBank22
-import Draft.Core.GateRowsData.beta1betaCompactBank23
-import Draft.Core.GateRowsData.beta1betaCompactBank24
-import Draft.Core.GateRowsData.beta1betaCompactBank25
-import Draft.Core.GateRowsData.beta1betaCompactBank26
-import Draft.Core.GateRowsData.beta1betaCompactBank27
-import Draft.Core.GateRowsData.beta1betaCompactBank28
-import Draft.Core.GateRowsData.beta1betaCompactBank29
-import Draft.Core.GateRowsData.beta1betaCompactBank30
-import Draft.Core.GateRowsData.beta1betaCompactBank31
-import Draft.Core.GateRowsData.beta1betaCompactBank32
-import Draft.Core.GateRowsData.beta1betaCompactBank33
-import Draft.Core.GateRowsData.beta1betaCompactBank34
-import Draft.Core.GateRowsData.beta1betaCompactBank35
-import Draft.Core.GateRowsData.beta1betaCompactBank36
-import Draft.Core.GateRowsData.beta1betaCompactBank37
-import Draft.Core.GateRowsData.beta1betaCompactBank38
-import Draft.Core.GateRowsData.beta1betaCompactBank39
-import Draft.Core.GateRowsData.beta1betaCompactBank40
-import Draft.Core.GateRowsData.beta1betaCompactBank41
-import Draft.Core.GateRowsData.beta1betaCompactBank42
-import Draft.Core.GateRowsData.beta1betaCompactBank43
-import Draft.Core.GateRowsData.beta1betaCompactBank44
-import Draft.Core.GateRowsData.beta1betaCompactBank45
-import Draft.Core.GateRowsData.beta1betaCompactBank46
-import Draft.Core.GateRowsData.beta1betaCompactBank47
-import Draft.Core.GateRowsData.beta1betaCompactBank48
-import Draft.Core.GateRowsData.beta1betaCompactBank49
-import Draft.Core.GateRowsData.beta1betaCompactBank50
-import Draft.Core.GateRowsData.beta1betaCompactBank51
-import Draft.Core.GateRowsData.beta1betaCompactBank52
-import Draft.Core.GateRowsData.beta1betaCompactBank53
-import Draft.Core.GateRowsData.beta1betaCompactBank54
-import Draft.Core.GateRowsData.beta1betaCompactBank55
-import Draft.Core.GateRowsData.beta1betaCompactBank56
-import Draft.Core.GateRowsData.beta1betaCompactBank57
-import Draft.Core.GateRowsData.beta1betaCompactBank58
-import Draft.Core.GateRowsData.beta1betaCompactBank59
-import Draft.Core.GateRowsData.beta1betaCompactBank60
+module
+
+public import Draft.Core.GateRowsData.beta1betaProbeWalks
+public import Draft.Core.GateProbeReading
+public import Draft.Core.GateScreenRead
+public import Draft.Core.GateG1Supply
+public import Draft.Core.GateRowsData.beta1betaScreen
+public import Draft.Core.GateRowsData.beta1betaCompactBank0
+public import Draft.Core.GateRowsData.beta1betaCompactBank1
+public import Draft.Core.GateRowsData.beta1betaCompactBank2
+public import Draft.Core.GateRowsData.beta1betaCompactBank3
+public import Draft.Core.GateRowsData.beta1betaCompactBank4
+public import Draft.Core.GateRowsData.beta1betaCompactBank5
+public import Draft.Core.GateRowsData.beta1betaCompactBank6
+public import Draft.Core.GateRowsData.beta1betaCompactBank7
+public import Draft.Core.GateRowsData.beta1betaCompactBank8
+public import Draft.Core.GateRowsData.beta1betaCompactBank9
+public import Draft.Core.GateRowsData.beta1betaCompactBank10
+public import Draft.Core.GateRowsData.beta1betaCompactBank11
+public import Draft.Core.GateRowsData.beta1betaCompactBank12
+public import Draft.Core.GateRowsData.beta1betaCompactBank13
+public import Draft.Core.GateRowsData.beta1betaCompactBank14
+public import Draft.Core.GateRowsData.beta1betaCompactBank15
+public import Draft.Core.GateRowsData.beta1betaCompactBank16
+public import Draft.Core.GateRowsData.beta1betaCompactBank17
+public import Draft.Core.GateRowsData.beta1betaCompactBank18
+public import Draft.Core.GateRowsData.beta1betaCompactBank19
+public import Draft.Core.GateRowsData.beta1betaCompactBank20
+public import Draft.Core.GateRowsData.beta1betaCompactBank21
+public import Draft.Core.GateRowsData.beta1betaCompactBank22
+public import Draft.Core.GateRowsData.beta1betaCompactBank23
+public import Draft.Core.GateRowsData.beta1betaCompactBank24
+public import Draft.Core.GateRowsData.beta1betaCompactBank25
+public import Draft.Core.GateRowsData.beta1betaCompactBank26
+public import Draft.Core.GateRowsData.beta1betaCompactBank27
+public import Draft.Core.GateRowsData.beta1betaCompactBank28
+public import Draft.Core.GateRowsData.beta1betaCompactBank29
+public import Draft.Core.GateRowsData.beta1betaCompactBank30
+public import Draft.Core.GateRowsData.beta1betaCompactBank31
+public import Draft.Core.GateRowsData.beta1betaCompactBank32
+public import Draft.Core.GateRowsData.beta1betaCompactBank33
+public import Draft.Core.GateRowsData.beta1betaCompactBank34
+public import Draft.Core.GateRowsData.beta1betaCompactBank35
+public import Draft.Core.GateRowsData.beta1betaCompactBank36
+public import Draft.Core.GateRowsData.beta1betaCompactBank37
+public import Draft.Core.GateRowsData.beta1betaCompactBank38
+public import Draft.Core.GateRowsData.beta1betaCompactBank39
+public import Draft.Core.GateRowsData.beta1betaCompactBank40
+public import Draft.Core.GateRowsData.beta1betaCompactBank41
+public import Draft.Core.GateRowsData.beta1betaCompactBank42
+public import Draft.Core.GateRowsData.beta1betaCompactBank43
+public import Draft.Core.GateRowsData.beta1betaCompactBank44
+public import Draft.Core.GateRowsData.beta1betaCompactBank45
+public import Draft.Core.GateRowsData.beta1betaCompactBank46
+public import Draft.Core.GateRowsData.beta1betaCompactBank47
+public import Draft.Core.GateRowsData.beta1betaCompactBank48
+public import Draft.Core.GateRowsData.beta1betaCompactBank49
+public import Draft.Core.GateRowsData.beta1betaCompactBank50
+public import Draft.Core.GateRowsData.beta1betaCompactBank51
+public import Draft.Core.GateRowsData.beta1betaCompactBank52
+public import Draft.Core.GateRowsData.beta1betaCompactBank53
+public import Draft.Core.GateRowsData.beta1betaCompactBank54
+public import Draft.Core.GateRowsData.beta1betaCompactBank55
+public import Draft.Core.GateRowsData.beta1betaCompactBank56
+public import Draft.Core.GateRowsData.beta1betaCompactBank57
+public import Draft.Core.GateRowsData.beta1betaCompactBank58
+public import Draft.Core.GateRowsData.beta1betaCompactBank59
+public import Draft.Core.GateRowsData.beta1betaCompactBank60
+
+@[expose] public section
 
 /-! # Separate the published G1 entries from the remaining elementary gate rows -/
 

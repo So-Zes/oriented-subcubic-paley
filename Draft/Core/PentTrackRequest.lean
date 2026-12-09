@@ -1,4 +1,8 @@
-import Draft.Core.PentTrackLayout
+module
+
+public import Draft.Core.PentTrackLayout
+
+@[expose] public section
 
 /-!
 # Obtaining each pentagon request on the true exterior

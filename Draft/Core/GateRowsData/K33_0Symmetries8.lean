@@ -1,4 +1,8 @@
-import Draft.Core.GateSymmetryRecord
+module
+
+public import Draft.Core.GateSymmetryRecord
+
+@[expose] public section
 
 /-! # Actual vertex and port permutations restoring complete G1 rows -/
 

@@ -1,5 +1,9 @@
-import Draft.Core.OppositeCycle
-import Draft.Core.IndexedPath
+module
+
+public import Draft.Core.OppositeCycle
+public import Draft.Core.IndexedPath
+
+@[expose] public section
 
 /-!
 # A graph template for the two opposite-mark contradictions

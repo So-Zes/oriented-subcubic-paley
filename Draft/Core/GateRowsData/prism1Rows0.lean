@@ -1,5 +1,9 @@
-import Draft.Core.GateRowsData.prism1Modes
-import Draft.Core.GateBlockSpan
+module
+
+public import Draft.Core.GateRowsData.prism1Modes
+public import Draft.Core.GateBlockSpan
+
+@[expose] public section
 
 /-! # Checked boundary blocks for the prism1 elementary gate -/
 

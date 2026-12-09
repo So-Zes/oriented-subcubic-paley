@@ -1,4 +1,8 @@
-import Draft.Core.TwoSiteData
+module
+
+public import Draft.Core.TwoSiteData
+
+@[expose] public section
 
 /-!
 # Testing witnesses before adding the attachment edges

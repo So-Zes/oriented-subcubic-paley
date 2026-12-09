@@ -1,4 +1,8 @@
-import Draft.Parts.Obst.CubLeaf
+module
+
+public import Draft.Parts.Obst.CubLeaf
+
+@[expose] public section
 
 /-!
 # A necklace has a leaf avoiding any given vertex

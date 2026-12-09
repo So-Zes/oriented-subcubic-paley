@@ -1,4 +1,8 @@
-import Draft.Core.OpenFront
+module
+
+public import Draft.Core.OpenFront
+
+@[expose] public section
 
 /-! # Joining the two directed path searches at a common branch colour -/
 

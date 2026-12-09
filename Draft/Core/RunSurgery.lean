@@ -1,4 +1,8 @@
-import Draft.Core.ArcRequest
+module
+
+public import Draft.Core.ArcRequest
+
+@[expose] public section
 
 /-!
 # The two-request surgery for good-oriented runs

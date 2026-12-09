@@ -1,5 +1,9 @@
-import Draft.Core.GrownSquare
-import Draft.Core.SquareChainTable
+module
+
+public import Draft.Core.GrownSquare
+public import Draft.Core.SquareChainTable
+
+@[expose] public section
 
 /-!
 # Checking a certificate for an enlarged square

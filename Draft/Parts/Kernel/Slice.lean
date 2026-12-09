@@ -1,3 +1,7 @@
+module
+
+@[expose] public section
+
 /-!
 # Bit-sliced finite checks
 

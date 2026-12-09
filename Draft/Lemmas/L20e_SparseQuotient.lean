@@ -1,6 +1,10 @@
-import Draft.Lemmas.L20b_CutIncidence
-import Draft.Lemmas.L20c_ContractDegree
-import Draft.Lemmas.L20d_ContractInside
+module
+
+public import Draft.Lemmas.L20b_CutIncidence
+public import Draft.Lemmas.L20c_ContractDegree
+public import Draft.Lemmas.L20d_ContractInside
+
+@[expose] public section
 
 namespace Seven
 

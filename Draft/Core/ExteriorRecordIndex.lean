@@ -1,7 +1,11 @@
-import Draft.Core.ExteriorKeyBlocks0
-import Draft.Core.ExteriorKeyBlocks1
-import Draft.Core.ExteriorKeyBlocks2
-import Draft.Core.ExteriorKeyBlocks3
+module
+
+public import Draft.Core.ExteriorKeyBlocks0
+public import Draft.Core.ExteriorKeyBlocks1
+public import Draft.Core.ExteriorKeyBlocks2
+public import Draft.Core.ExteriorKeyBlocks3
+
+@[expose] public section
 
 /-! Recovering a certified numerical row from the checked mask dictionary. -/
 

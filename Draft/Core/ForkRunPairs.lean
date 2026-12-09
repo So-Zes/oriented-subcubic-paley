@@ -1,4 +1,8 @@
-import Draft.Core.ForkOccupancy
+module
+
+public import Draft.Core.ForkOccupancy
+
+@[expose] public section
 
 /-! # The three possible pairs of effective forbidden runs
 

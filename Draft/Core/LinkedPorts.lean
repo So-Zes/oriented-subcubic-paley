@@ -1,6 +1,10 @@
-import Draft.Core.FourPole
-import Draft.Core.Induction
-import Draft.Parts.Arcs.Vertex
+module
+
+public import Draft.Core.FourPole
+public import Draft.Core.Induction
+public import Draft.Parts.Arcs.Vertex
+
+@[expose] public section
 
 /-!
 # Enlarging a four-pole across two adjacent exterior vertices

@@ -1,5 +1,9 @@
-import Draft.Core.PortTemplate
-import Draft.Core.TwoRequests
+module
+
+public import Draft.Core.PortTemplate
+public import Draft.Core.TwoRequests
+
+@[expose] public section
 
 /-!
 # The cut of a named patch

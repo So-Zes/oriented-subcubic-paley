@@ -1,5 +1,9 @@
-import Draft.Core.RequestTips
-import Draft.Parts.Arcs.Chains
+module
+
+public import Draft.Core.RequestTips
+public import Draft.Parts.Arcs.Chains
+
+@[expose] public section
 
 /-!
 # The obstruction-end inputs to the request lemmas

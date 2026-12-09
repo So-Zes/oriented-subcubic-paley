@@ -1,4 +1,8 @@
-import Draft.Core.OpenFront
+module
+
+public import Draft.Core.OpenFront
+
+@[expose] public section
 
 /-! # Fixed-letter sweeps for any finite set of live arm assignments -/
 

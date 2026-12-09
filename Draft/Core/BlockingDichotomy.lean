@@ -1,5 +1,9 @@
-import Draft.Core.ClosedComponent
-import Draft.Core.FunctionalComponent
+module
+
+public import Draft.Core.ClosedComponent
+public import Draft.Core.FunctionalComponent
+
+@[expose] public section
 
 /-!
 # The clean-cycle and closed-tree alternatives

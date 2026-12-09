@@ -1,5 +1,9 @@
-import Draft.Core.OneArcFourPole
-import Draft.Core.SquarePorts
+module
+
+public import Draft.Core.OneArcFourPole
+public import Draft.Core.SquarePorts
+
+@[expose] public section
 
 /-!
 # A directed request between ports with a common exterior neighbour

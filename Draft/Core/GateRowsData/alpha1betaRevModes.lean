@@ -1,6 +1,10 @@
-import Draft.Core.GateRowsData.alpha1betaModes
-import Draft.Core.GateCoverReverse
-import Draft.Core.GatePackedModel
+module
+
+public import Draft.Core.GateRowsData.alpha1betaModes
+public import Draft.Core.GateCoverReverse
+public import Draft.Core.GatePackedModel
+
+@[expose] public section
 
 /-! # The reversed exceptional indices of the alpha–beta gate -/
 

@@ -1,4 +1,8 @@
-import Draft.Core.SquareMasks
+module
+
+public import Draft.Core.SquareMasks
+
+@[expose] public section
 
 /-!
 # Paley relations along the limbs of a theta

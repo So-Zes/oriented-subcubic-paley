@@ -1,12 +1,16 @@
-import Draft.Core.GateMirrorBank
-import Draft.Core.GatePackedModel
-import Draft.Core.GateRowsData.alpha1betaModesPart0
-import Draft.Core.GateRowsData.alpha1betaModesPart1
-import Draft.Core.GateRowsData.alpha1betaModesPart3
-import Draft.Core.GateRowsData.alpha1betaModesPart5
-import Draft.Core.GateSuppressedTable
-import Draft.Parts.Tables.GateG1_10
-import Draft.Parts.Tables.GateG1_11
+module
+
+public import Draft.Core.GateMirrorBank
+public import Draft.Core.GatePackedModel
+public import Draft.Core.GateRowsData.alpha1betaModesPart0
+public import Draft.Core.GateRowsData.alpha1betaModesPart1
+public import Draft.Core.GateRowsData.alpha1betaModesPart3
+public import Draft.Core.GateRowsData.alpha1betaModesPart5
+public import Draft.Core.GateSuppressedTable
+public import Draft.Parts.Tables.GateG1_10
+public import Draft.Parts.Tables.GateG1_11
+
+@[expose] public section
 
 /-! # Coverage of the elementary signed stencils -/
 

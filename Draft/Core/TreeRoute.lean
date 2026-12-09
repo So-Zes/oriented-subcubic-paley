@@ -1,4 +1,8 @@
-import Draft.Core.TreeArms
+module
+
+public import Draft.Core.TreeArms
+
+@[expose] public section
 
 /-!
 # The induced route between two vertices of a closed tree

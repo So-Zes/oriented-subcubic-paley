@@ -1,9 +1,13 @@
-import Draft.Core.SquareRequestKeys
-import Draft.Core.GrownWordRows0
-import Draft.Core.GrownWordRows1
-import Draft.Core.GrownWordRows2
-import Draft.Core.GrownWordRows3
-import Draft.Core.GrownCheck
+module
+
+public import Draft.Core.SquareRequestKeys
+public import Draft.Core.GrownWordRows0
+public import Draft.Core.GrownWordRows1
+public import Draft.Core.GrownWordRows2
+public import Draft.Core.GrownWordRows3
+public import Draft.Core.GrownCheck
+
+@[expose] public section
 
 /-!
 # Colouring the enlarged square against any exterior word

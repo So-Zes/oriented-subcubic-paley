@@ -1,5 +1,9 @@
-import Draft.Core.QuerySpectrum
-import Draft.Core.SquareMasks
+module
+
+public import Draft.Core.QuerySpectrum
+public import Draft.Core.SquareMasks
+
+@[expose] public section
 
 /-!
 # Bit masks for request spectra

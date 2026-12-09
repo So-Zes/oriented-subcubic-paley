@@ -1,4 +1,8 @@
-import Draft.Core.BoundedBits
+module
+
+public import Draft.Core.BoundedBits
+
+@[expose] public section
 
 /-!
 # Recovering graph colourings from the short arc certificates

@@ -1,11 +1,15 @@
-import Draft.Core.BlockingDichotomy
-import Draft.Core.ThetaGeometry
-import Draft.Core.OverlapGeometry
-import Draft.Core.ThroughGeometry
-import Draft.Core.CleanCycle
-import Draft.Core.SingletonTree
-import Draft.Core.TwoSiteTree
-import Draft.Core.EndFacts
+module
+
+public import Draft.Core.BlockingDichotomy
+public import Draft.Core.ThetaGeometry
+public import Draft.Core.OverlapGeometry
+public import Draft.Core.ThroughGeometry
+public import Draft.Core.CleanCycle
+public import Draft.Core.SingletonTree
+public import Draft.Core.TwoSiteTree
+public import Draft.Core.EndFacts
+
+@[expose] public section
 
 /-!
 # The source component in the induction step

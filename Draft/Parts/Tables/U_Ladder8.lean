@@ -1,4 +1,8 @@
-import Draft.Parts.Kernel.Slice
+module
+
+public import Draft.Parts.Kernel.Slice
+
+@[expose] public section
 
 /-!
 # The cycle of length 8 with its four long diagonals

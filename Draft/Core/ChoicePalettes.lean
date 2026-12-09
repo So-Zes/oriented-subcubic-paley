@@ -1,6 +1,10 @@
-import Draft.Core.MoveWords
-import Draft.Core.StarPalettes
-import Draft.Core.ClosedFront
+module
+
+public import Draft.Core.MoveWords
+public import Draft.Core.StarPalettes
+public import Draft.Core.ClosedFront
+
+@[expose] public section
 
 /-!
 # Reading closed letters directly on the physical pinned reduction

@@ -1,4 +1,8 @@
-import Draft.Core.GateSinglePlan
+module
+
+public import Draft.Core.GateSinglePlan
+
+@[expose] public section
 
 /-!
 # Reading an elementary request once for each exceptional word

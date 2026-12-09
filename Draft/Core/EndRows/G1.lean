@@ -1,4 +1,8 @@
-import Draft.Core.EndGateProtocol
+module
+
+public import Draft.Core.EndGateProtocol
+
+@[expose] public section
 
 /-! # Difference and tip slices for tight ends 4 through 7 -/
 

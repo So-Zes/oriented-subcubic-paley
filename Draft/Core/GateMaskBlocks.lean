@@ -1,4 +1,8 @@
-import Draft.Core.GateMaskRectangles
+module
+
+public import Draft.Core.GateMaskRectangles
+
+@[expose] public section
 
 /-!
 # Combining independent blocks of a biclique certificate

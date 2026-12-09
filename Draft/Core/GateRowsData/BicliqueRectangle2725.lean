@@ -1,8 +1,12 @@
-import Draft.Core.GateStarPaletteCover
-import Draft.Core.GateRowsData.BicliqueWidths
-import Draft.Core.GateRowsData.Hubs044NSound
-import Draft.Core.GateRowsData.Hubs413FSound
-import Draft.Core.GateRowsData.Hubs535FSound
+module
+
+public import Draft.Core.GateStarPaletteCover
+public import Draft.Core.GateRowsData.BicliqueWidths
+public import Draft.Core.GateRowsData.Hubs044NSound
+public import Draft.Core.GateRowsData.Hubs413FSound
+public import Draft.Core.GateRowsData.Hubs535FSound
+
+@[expose] public section
 
 /-! # Common hub triples for a signed biclique frame -/
 

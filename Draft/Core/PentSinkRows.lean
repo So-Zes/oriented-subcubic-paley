@@ -1,4 +1,8 @@
-import Draft.Core.OppositeCover
+module
+
+public import Draft.Core.OppositeCover
+
+@[expose] public section
 
 /-! Kernel-checked local colour sets and exterior requests for §11. -/
 

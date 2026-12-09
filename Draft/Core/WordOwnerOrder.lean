@@ -1,6 +1,10 @@
-import Draft.Core.MovePlacement
-import Draft.Core.OpenOwners
-import Draft.Core.SelectedWordSigns
+module
+
+public import Draft.Core.MovePlacement
+public import Draft.Core.OpenOwners
+public import Draft.Core.SelectedWordSigns
+
+@[expose] public section
 
 /-! # Actual positions of the free variables in the selected word
 

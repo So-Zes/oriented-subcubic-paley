@@ -1,4 +1,8 @@
-import Draft.Parts.Arcs.Interface
+module
+
+public import Draft.Parts.Arcs.Interface
+
+@[expose] public section
 
 /-!
 # Local structure of the members of the list

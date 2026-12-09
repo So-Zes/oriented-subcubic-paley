@@ -1,5 +1,9 @@
-import Draft.Core.GatePackedModel
-import Draft.Core.PrintedGateBudget
+module
+
+public import Draft.Core.GatePackedModel
+public import Draft.Core.PrintedGateBudget
+
+@[expose] public section
 
 /-!
 # A finite ternary index for every physical elementary gate

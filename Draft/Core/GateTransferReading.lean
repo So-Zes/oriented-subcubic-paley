@@ -1,7 +1,11 @@
-import Draft.Core.GateTransferReceipt
-import Draft.Core.GateSymmetryAttachment
-import Draft.Core.GateSuppressedTable
-import Draft.Core.GatePublishedFullRead
+module
+
+public import Draft.Core.GateTransferReceipt
+public import Draft.Core.GateSymmetryAttachment
+public import Draft.Core.GateSuppressedTable
+public import Draft.Core.GatePublishedFullRead
+
+@[expose] public section
 
 /-! # Transporting a signed exterior colouring and restoring its numbered gate -/
 

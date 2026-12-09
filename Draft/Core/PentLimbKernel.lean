@@ -1,4 +1,8 @@
-import Draft.Core.EndGateCompute
+module
+
+public import Draft.Core.EndGateCompute
+
+@[expose] public section
 
 /-! # Boundary words of a three-site limb
 

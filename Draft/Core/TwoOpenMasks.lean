@@ -1,4 +1,8 @@
-import Draft.Core.WordMaskData
+module
+
+public import Draft.Core.WordMaskData
+
+@[expose] public section
 
 /-!
 # The nine front rows with two open arm colours

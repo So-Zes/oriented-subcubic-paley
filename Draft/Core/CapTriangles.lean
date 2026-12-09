@@ -1,5 +1,9 @@
-import Draft.Core.CapFrame
-import Draft.Core.PinEffectiveness
+module
+
+public import Draft.Core.CapFrame
+public import Draft.Core.PinEffectiveness
+
+@[expose] public section
 
 /-! # Ordinary marks on the spokes of an end are effective
 

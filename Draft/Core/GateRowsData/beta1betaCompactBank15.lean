@@ -1,23 +1,28 @@
-import Draft.Core.GateChunkCover
-import Draft.Core.GateRowsData.BetaScalarReading0
-import Draft.Core.GateRowsData.BetaScalarReading1
-import Draft.Core.GateRowsData.BetaScalarReading2
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan130
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan142
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan15
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan183
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan212
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan55
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan85
-import Draft.Core.GateRowsData.beta1betaModesPart1
-import Draft.Core.GateRowsData.beta1betaTransportLevel1Read0
-import Draft.Core.GateRowsData.beta1betaTransportLevel1Read1
-import Draft.Core.GateRowsData.beta1betaTransportLevel1Read2
-import Draft.Core.GateRowsData.beta1betaTransportLevel1Read3
-import Draft.Core.GateRowsData.beta1betaTransportLevel2Read0
-import Draft.Core.GateSinglePlan
-import Draft.Core.GateSparseChart
-import Draft.Core.GateSparsePlan
+module
+
+public import Draft.Core.GateChunkCover
+public import Draft.Core.GateRowsData.BetaScalarReading0
+public import Draft.Core.GateRowsData.BetaScalarReading1
+public import Draft.Core.GateRowsData.BetaScalarReading2
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan130
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan142
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan15
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan183
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan212
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan55
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan85
+public import Draft.Core.GateRowsData.beta1betaModesPart1
+public import Draft.Core.GateRowsData.beta1betaTransportLevel1Read0
+public import Draft.Core.GateRowsData.beta1betaTransportLevel1Read1
+public import Draft.Core.GateRowsData.beta1betaTransportLevel1Read2
+public import Draft.Core.GateRowsData.beta1betaTransportLevel1Read3
+public import Draft.Core.GateRowsData.beta1betaTransportLevel2Read0
+public import Draft.Core.GateSinglePlan
+public import Draft.Core.GateSparseChart
+public import Draft.Core.GateSparsePlan
+import all Init.Data.Array.Basic
+
+@[expose] public section
 
 /-! # Local elementary rows beyond the delivered G1 tables -/
 

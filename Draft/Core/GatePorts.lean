@@ -1,5 +1,9 @@
-import Draft.Core.MoveGate
-import Draft.Core.GateRenaming
+module
+
+public import Draft.Core.MoveGate
+public import Draft.Core.GateRenaming
+
+@[expose] public section
 
 /-!
 # The physical boundary labels and short request paths of a cluster gate

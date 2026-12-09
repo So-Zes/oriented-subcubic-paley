@@ -1,4 +1,8 @@
-import Draft.Core.BoundedQuery
+module
+
+public import Draft.Core.BoundedQuery
+
+@[expose] public section
 
 /-! Checked centre pairs and disjoint arc pairs on the bounded cubic models. -/
 

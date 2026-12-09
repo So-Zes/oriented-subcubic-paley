@@ -1,5 +1,9 @@
-import Draft.Core.CapJoin
-import Draft.Core.TightCaps
+module
+
+public import Draft.Core.CapJoin
+public import Draft.Core.TightCaps
+
+@[expose] public section
 
 /-! # Reading the two tight end signatures of an actual cluster
 

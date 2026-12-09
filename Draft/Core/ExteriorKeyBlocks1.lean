@@ -1,12 +1,16 @@
-import Draft.Core.ExteriorKeys
-import Draft.Core.ExteriorRows8
-import Draft.Core.ExteriorRows9
-import Draft.Core.ExteriorRows10
-import Draft.Core.ExteriorRows11
-import Draft.Core.ExteriorRows12
-import Draft.Core.ExteriorRows13
-import Draft.Core.ExteriorRows14
-import Draft.Core.ExteriorRows15
+module
+
+public import Draft.Core.ExteriorKeys
+public import Draft.Core.ExteriorRows8
+public import Draft.Core.ExteriorRows9
+public import Draft.Core.ExteriorRows10
+public import Draft.Core.ExteriorRows11
+public import Draft.Core.ExteriorRows12
+public import Draft.Core.ExteriorRows13
+public import Draft.Core.ExteriorRows14
+public import Draft.Core.ExteriorRows15
+
+@[expose] public section
 
 /-! Index agreement for the certified exterior drawings. -/
 

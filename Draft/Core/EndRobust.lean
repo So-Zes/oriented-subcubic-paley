@@ -1,6 +1,10 @@
-import Draft.Core.EndCapMarks
-import Draft.Core.ArcRequest
-import Draft.Parts.Arcs.Short
+module
+
+public import Draft.Core.EndCapMarks
+public import Draft.Core.ArcRequest
+public import Draft.Parts.Arcs.Short
+
+@[expose] public section
 
 /-!
 # A short cycle survives one arc deletion

@@ -1,5 +1,9 @@
-import Draft.Core.WindowRestore
-import Draft.Core.SingletonTree
+module
+
+public import Draft.Core.WindowRestore
+public import Draft.Core.SingletonTree
+
+@[expose] public section
 
 /-! The clean-cycle case of the blocking dichotomy, Proposition 9.2. -/
 

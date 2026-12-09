@@ -1,5 +1,9 @@
-import Draft.Core.GateStarFrame
-import Draft.Core.GateCoverReverse
+module
+
+public import Draft.Core.GateStarFrame
+public import Draft.Core.GateCoverReverse
+
+@[expose] public section
 
 /-! # Reusing a biclique row after reversing all its arcs -/
 

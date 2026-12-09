@@ -1,4 +1,8 @@
-import Draft.Core.GateStarReversal
+module
+
+public import Draft.Core.GateStarReversal
+
+@[expose] public section
 
 /-! # Reading a complete canonical G1 row in a different printed vertex and port order -/
 

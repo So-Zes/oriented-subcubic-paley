@@ -1,5 +1,9 @@
-import Draft.Lemmas.L21_SparseContract
-import Draft.Lemmas.L22_SparsePrimitive
+module
+
+public import Draft.Lemmas.L21_SparseContract
+public import Draft.Lemmas.L22_SparsePrimitive
+
+@[expose] public section
 
 namespace Seven
 

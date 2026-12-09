@@ -1,5 +1,9 @@
-import Draft.Core.GateSkeleton
-import Draft.Core.LegMove
+module
+
+public import Draft.Core.GateSkeleton
+public import Draft.Core.LegMove
+
+@[expose] public section
 
 /-!
 # Placing the numbered vertices of a gate in its original graph

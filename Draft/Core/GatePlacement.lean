@@ -1,4 +1,8 @@
-import Draft.Core.GatePatch
+module
+
+public import Draft.Core.GatePatch
+
+@[expose] public section
 
 /-!
 # Placing a cluster gate on the original arc set

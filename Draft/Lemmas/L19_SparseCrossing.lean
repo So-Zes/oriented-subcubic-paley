@@ -1,4 +1,8 @@
-import Draft.Lemmas.L18_CutDeficit
+module
+
+public import Draft.Lemmas.L18_CutDeficit
+
+@[expose] public section
 
 namespace Seven
 

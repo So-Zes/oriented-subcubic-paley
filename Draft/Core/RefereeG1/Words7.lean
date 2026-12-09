@@ -1,6 +1,10 @@
-import Draft.Core.GatePublishedPlanRead
-import Draft.Core.GateG1Codes
-import Draft.Core.RefereeG1.Requests7Page0
+module
+
+public import Draft.Core.GatePublishedPlanRead
+public import Draft.Core.GateG1Codes
+public import Draft.Core.RefereeG1.Requests7Page0
+
+@[expose] public section
 
 /-! # Published rows on the vertices of one physical gate -/
 

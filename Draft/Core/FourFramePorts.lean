@@ -1,4 +1,8 @@
-import Draft.Core.FourFrames
+module
+
+public import Draft.Core.FourFrames
+
+@[expose] public section
 
 /-!
 # Identifying the exterior ports from their degrees

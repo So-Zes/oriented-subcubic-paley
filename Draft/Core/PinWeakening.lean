@@ -1,4 +1,8 @@
-import Draft.Core.PinPullback
+module
+
+public import Draft.Core.PinPullback
+
+@[expose] public section
 
 /-!
 # Colouring a weakened mark or run

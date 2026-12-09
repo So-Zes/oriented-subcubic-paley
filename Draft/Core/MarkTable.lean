@@ -1,4 +1,8 @@
-import Draft.Core.RunTable
+module
+
+public import Draft.Core.RunTable
+
+@[expose] public section
 
 /-!
 # Up to three subdivisions on the small obstructions

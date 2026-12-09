@@ -1,4 +1,8 @@
-import Draft.Core.GateScalarReceipt
+module
+
+public import Draft.Core.GateScalarReceipt
+
+@[expose] public section
 
 /-! # Windows for the located addresses of the scalar receipts
 

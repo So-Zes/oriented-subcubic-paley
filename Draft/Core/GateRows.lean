@@ -1,5 +1,9 @@
-import Draft.Core.GatePorts
-import Draft.Core.GateCases
+module
+
+public import Draft.Core.GatePorts
+public import Draft.Core.GateCases
+
+@[expose] public section
 
 /-!
 # From a numbered gate row to the original clustered reduction

@@ -1,5 +1,9 @@
-import Draft.Core.MixedRunLayout
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Core.MixedRunLayout
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # The thirteen internal edges exhaust the mixed-run shore

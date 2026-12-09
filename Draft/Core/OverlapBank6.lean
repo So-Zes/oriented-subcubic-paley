@@ -1,33 +1,37 @@
-import Draft.Core.OverlapCodes6
-import Draft.Core.OverlapPlans6_0
-import Draft.Core.OverlapPlans6_1
-import Draft.Core.OverlapPlans6_2
-import Draft.Core.OverlapPlans6_3
-import Draft.Core.OverlapPlans6_4
-import Draft.Core.OverlapPlans6_5
-import Draft.Core.OverlapPlans6_6
-import Draft.Core.OverlapPlans6_7
-import Draft.Core.OverlapPlans6_8
-import Draft.Core.OverlapPlans6_9
-import Draft.Core.OverlapPlans6_10
-import Draft.Core.OverlapPlans6_11
-import Draft.Core.OverlapPlans6_12
-import Draft.Core.OverlapPlans6_13
-import Draft.Core.OverlapPlans6_14
-import Draft.Core.OverlapPlans6_15
-import Draft.Core.OverlapPlans6_16
-import Draft.Core.OverlapPlans6_17
-import Draft.Core.OverlapPlans6_18
-import Draft.Core.OverlapPlans6_19
-import Draft.Core.OverlapPlans6_20
-import Draft.Core.OverlapPlans6_21
-import Draft.Core.OverlapPlans6_22
-import Draft.Core.OverlapPlans6_23
-import Draft.Core.OverlapPlans6_24
-import Draft.Core.OverlapPlans6_25
-import Draft.Core.OverlapPlans6_26
-import Draft.Core.OverlapPlans6_27
-import Draft.Core.OverlapPlans6_28
+module
+
+public import Draft.Core.OverlapCodes6
+public import Draft.Core.OverlapPlans6_0
+public import Draft.Core.OverlapPlans6_1
+public import Draft.Core.OverlapPlans6_2
+public import Draft.Core.OverlapPlans6_3
+public import Draft.Core.OverlapPlans6_4
+public import Draft.Core.OverlapPlans6_5
+public import Draft.Core.OverlapPlans6_6
+public import Draft.Core.OverlapPlans6_7
+public import Draft.Core.OverlapPlans6_8
+public import Draft.Core.OverlapPlans6_9
+public import Draft.Core.OverlapPlans6_10
+public import Draft.Core.OverlapPlans6_11
+public import Draft.Core.OverlapPlans6_12
+public import Draft.Core.OverlapPlans6_13
+public import Draft.Core.OverlapPlans6_14
+public import Draft.Core.OverlapPlans6_15
+public import Draft.Core.OverlapPlans6_16
+public import Draft.Core.OverlapPlans6_17
+public import Draft.Core.OverlapPlans6_18
+public import Draft.Core.OverlapPlans6_19
+public import Draft.Core.OverlapPlans6_20
+public import Draft.Core.OverlapPlans6_21
+public import Draft.Core.OverlapPlans6_22
+public import Draft.Core.OverlapPlans6_23
+public import Draft.Core.OverlapPlans6_24
+public import Draft.Core.OverlapPlans6_25
+public import Draft.Core.OverlapPlans6_26
+public import Draft.Core.OverlapPlans6_27
+public import Draft.Core.OverlapPlans6_28
+
+@[expose] public section
 
 /-! Select the checked strategy for the two limb orientations. -/
 

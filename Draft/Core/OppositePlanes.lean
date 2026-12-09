@@ -1,4 +1,8 @@
-import Draft.Core.OppositeData
+module
+
+public import Draft.Core.OppositeData
+
+@[expose] public section
 
 /-!
 # Boolean operations on sets of exterior labellings

@@ -1,4 +1,8 @@
-import Draft.Core.HexPositions
+module
+
+public import Draft.Core.HexPositions
+
+@[expose] public section
 
 /-!
 # Name-independent contradiction for ordered intervals of opposite runs

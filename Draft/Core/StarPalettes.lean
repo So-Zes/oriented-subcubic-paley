@@ -1,4 +1,8 @@
-import Draft.Core.PaletteSources
+module
+
+public import Draft.Core.PaletteSources
+
+@[expose] public section
 
 /-!
 # Word palettes from the local cubic stars

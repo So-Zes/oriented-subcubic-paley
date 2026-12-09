@@ -1,4 +1,8 @@
-import Draft.Core.GateCodeDigits
+module
+
+public import Draft.Core.GateCodeDigits
+
+@[expose] public section
 
 /-! # Recovering every used exterior coordinate from a normalized gate word -/
 

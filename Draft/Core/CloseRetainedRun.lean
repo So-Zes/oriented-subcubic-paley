@@ -1,5 +1,9 @@
-import Draft.Core.TruncatedContacts
-import Draft.Core.IndexedGap
+module
+
+public import Draft.Core.TruncatedContacts
+public import Draft.Core.IndexedGap
+
+@[expose] public section
 
 /-! # Closing the surviving run after its earlier companion -/
 

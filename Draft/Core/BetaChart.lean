@@ -1,4 +1,8 @@
-import Draft.Core.OneArcModels
+module
+
+public import Draft.Core.OneArcModels
+
+@[expose] public section
 
 /-!
 # A common numbering of the punctured beta model

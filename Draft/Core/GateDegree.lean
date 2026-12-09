@@ -1,5 +1,9 @@
-import Draft.Core.GateEdges
-import Draft.Core.MoveDegree
+module
+
+public import Draft.Core.GateEdges
+public import Draft.Core.MoveDegree
+
+@[expose] public section
 
 /-!
 # The remaining boundary slots of a cluster gate

@@ -1,6 +1,10 @@
-import Draft.Core.TreeWords
-import Draft.Core.FourFrames
-import Draft.Core.PuncturedArms
+module
+
+public import Draft.Core.TreeWords
+public import Draft.Core.FourFrames
+public import Draft.Core.PuncturedArms
+
+@[expose] public section
 
 /-!
 # The common bounded exception for tree and double-arc surgeries

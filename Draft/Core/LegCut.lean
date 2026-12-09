@@ -1,6 +1,10 @@
-import Draft.Core.LegRunIndex
-import Draft.Core.RunOrderChoice
-import Draft.Core.MoveCatalog
+module
+
+public import Draft.Core.LegRunIndex
+public import Draft.Core.RunOrderChoice
+public import Draft.Core.MoveCatalog
+
+@[expose] public section
 
 /-!
 # The deleted sites and arm vertices in each selected reduction

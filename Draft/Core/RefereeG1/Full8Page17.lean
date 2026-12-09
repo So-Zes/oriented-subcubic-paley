@@ -1,10 +1,14 @@
-import Draft.Core.GatePublishedFull
-import Draft.Parts.Tables.GateG1_54
-import Draft.Parts.Tables.GateG1_55
-import Draft.Parts.Tables.GateG1_56
-import Draft.Parts.Tables.GateG1_57
-import Draft.Parts.Tables.GateG1_58
-import Draft.Parts.Tables.GateG1_59
+module
+
+public import Draft.Core.GatePublishedFull
+public import Draft.Parts.Tables.GateG1_54
+public import Draft.Parts.Tables.GateG1_55
+public import Draft.Parts.Tables.GateG1_56
+public import Draft.Parts.Tables.GateG1_57
+public import Draft.Parts.Tables.GateG1_58
+public import Draft.Parts.Tables.GateG1_59
+
+@[expose] public section
 
 /-! # Published coverage for unrestricted numbered gate rows -/
 

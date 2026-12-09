@@ -1,12 +1,16 @@
-import Draft.Core.GateOrbitSupply
-import Draft.Core.GatePackedModel
-import Draft.Core.GateRowsData.GammaIrreducible6Book
-import Draft.Core.GateRowsData.GammaIrreducible6Expansion
-import Draft.Core.GateRowsData.GammaIrreducible7Book
-import Draft.Core.GateRowsData.GammaIrreducible7Expansion
-import Draft.Core.GateRowsData.GammaPrefixChecks
-import Draft.Core.GateRowsData.gamma0betaModes
-import Draft.Core.GateSuppressedTable
+module
+
+public import Draft.Core.GateOrbitSupply
+public import Draft.Core.GatePackedModel
+public import Draft.Core.GateRowsData.GammaIrreducible6Book
+public import Draft.Core.GateRowsData.GammaIrreducible6Expansion
+public import Draft.Core.GateRowsData.GammaIrreducible7Book
+public import Draft.Core.GateRowsData.GammaIrreducible7Expansion
+public import Draft.Core.GateRowsData.GammaPrefixChecks
+public import Draft.Core.GateRowsData.gamma0betaModes
+public import Draft.Core.GateSuppressedTable
+
+@[expose] public section
 
 /-! # Coverage of the elementary signed stencils -/
 

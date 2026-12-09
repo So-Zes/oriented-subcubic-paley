@@ -1,5 +1,9 @@
-import Draft.Core.GatePackedTransfer
-import Draft.Core.GateTransferReceipt
+module
+
+public import Draft.Core.GatePackedTransfer
+public import Draft.Core.GateTransferReceipt
+
+@[expose] public section
 
 /-! # The fixed signed permutation at the actual coloured boundary -/
 

@@ -1,6 +1,10 @@
-import Draft.Core.GateArmIndex
-import Draft.Core.GateStencil
-import Draft.Core.GateTipCount
+module
+
+public import Draft.Core.GateArmIndex
+public import Draft.Core.GateStencil
+public import Draft.Core.GateTipCount
+
+@[expose] public section
 
 /-!
 # The physical boundary names in a numbered gate stencil
@@ -20,6 +24,7 @@ variable {G : ArcPin.ArcSet} {K X : Finset ℕ} (F : MoveFamily G K X) (o : Orie
 
 local notation "C" => InducedClusters.cluster i
 
+set_option backward.proofsInPublic true in
 noncomputable def tipName (i : InducedClusters.Index F.graph) (z : ℕ) := by
   classical
   exact if h : (F.tipsAt o clean (InducedClusters.cluster i) z).Nonempty then h.choose else 0

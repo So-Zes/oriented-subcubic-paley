@@ -1,4 +1,8 @@
-import Draft.Core.LegMove
+module
+
+public import Draft.Core.LegMove
+
+@[expose] public section
 
 /-!
 # Ordinary, paired and shared arms at a selected tree deletion

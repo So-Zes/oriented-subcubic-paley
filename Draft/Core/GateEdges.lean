@@ -1,4 +1,8 @@
-import Draft.Core.GatePorts
+module
+
+public import Draft.Core.GatePorts
+
+@[expose] public section
 
 /-!
 # Enumerating the three kinds of internal cluster arcs

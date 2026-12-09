@@ -1,4 +1,8 @@
-import Draft.Core.ModelMarks
+module
+
+public import Draft.Core.ModelMarks
+
+@[expose] public section
 
 /-!
 # Four marked edges attached to two adjacent sites

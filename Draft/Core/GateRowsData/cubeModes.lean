@@ -1,4 +1,8 @@
-import Draft.Core.GateRowsData.cubeModesPart0
-import Draft.Core.GateRowsData.cubeModesPart1
-import Draft.Core.GateRowsData.cubeModesPart2
-import Draft.Core.GateRowsData.cubeModesPart3
+module
+
+public import Draft.Core.GateRowsData.cubeModesPart0
+public import Draft.Core.GateRowsData.cubeModesPart1
+public import Draft.Core.GateRowsData.cubeModesPart2
+public import Draft.Core.GateRowsData.cubeModesPart3
+
+@[expose] public section

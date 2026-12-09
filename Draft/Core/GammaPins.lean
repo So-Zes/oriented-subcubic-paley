@@ -1,4 +1,8 @@
-import Draft.Core.ChainPinCounts
+module
+
+public import Draft.Core.ChainPinCounts
+
+@[expose] public section
 
 /-! # A gamma cap is absent from every tight two-cap gate row
 

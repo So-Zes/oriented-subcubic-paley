@@ -1,4 +1,8 @@
-import Draft.Core.GateComputedColumn
+module
+
+public import Draft.Core.GateComputedColumn
+
+@[expose] public section
 
 /-!
 # Port columns shared by different numbered exterior graphs

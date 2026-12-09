@@ -1,5 +1,9 @@
-import Draft.Core.MoveWords
-import Draft.Core.LegPorts
+module
+
+public import Draft.Core.MoveWords
+public import Draft.Core.LegPorts
+
+@[expose] public section
 
 /-! # All surviving links of the physical open variables
 

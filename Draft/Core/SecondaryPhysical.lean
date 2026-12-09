@@ -1,6 +1,10 @@
-import Draft.Core.GrownFastCheck
-import Draft.Core.SecondarySamples
-import Draft.Core.SquareMaskPhysical
+module
+
+public import Draft.Core.GrownFastCheck
+public import Draft.Core.SecondarySamples
+public import Draft.Core.SquareMaskPhysical
+
+@[expose] public section
 
 /-! Reading the computed pair of new colours as a physical secondary square certificate. -/
 

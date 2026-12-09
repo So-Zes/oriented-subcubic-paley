@@ -1,4 +1,8 @@
-import Draft.Core.OneOpenData
+module
+
+public import Draft.Core.OneOpenData
+
+@[expose] public section
 
 /-! Index of the doubled physical A front for every row. -/
 

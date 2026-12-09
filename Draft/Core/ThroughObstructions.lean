@@ -1,7 +1,11 @@
-import Draft.Core.ThroughFrameTransfer
-import Draft.Core.ThroughPlacement
-import Draft.Core.ThreeErasures
-import Draft.Core.ThroughArm
+module
+
+public import Draft.Core.ThroughFrameTransfer
+public import Draft.Core.ThroughPlacement
+public import Draft.Core.ThreeErasures
+public import Draft.Core.ThroughArm
+
+@[expose] public section
 
 /-!
 # Obstructions in matching requests at a smooth pentagon

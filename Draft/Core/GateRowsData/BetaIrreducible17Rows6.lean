@@ -1,8 +1,12 @@
-import Draft.Core.GateRowsData.Suffix21122
-import Draft.Core.GateRowsData.Suffix21221
-import Draft.Core.GateRankedSpan
-import Draft.Core.GateRowsData.BetaIrreducible17Modes
-import Draft.Core.GateRowsData.BetaPrefixLists
+module
+
+public import Draft.Core.GateRowsData.Suffix21122
+public import Draft.Core.GateRowsData.Suffix21221
+public import Draft.Core.GateRankedSpan
+public import Draft.Core.GateRowsData.BetaIrreducible17Modes
+public import Draft.Core.GateRowsData.BetaPrefixLists
+
+@[expose] public section
 
 /-! # Scalar-representative centre-word blocks -/
 

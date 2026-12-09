@@ -1,4 +1,8 @@
-import Draft.Core.SquareMasks
+module
+
+public import Draft.Core.SquareMasks
+
+@[expose] public section
 
 /-!
 # Realizing a strategy at the boundary of a square

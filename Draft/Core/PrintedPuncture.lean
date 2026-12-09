@@ -1,6 +1,10 @@
-import Draft.Core.GateCoreStencil
-import Draft.Core.GatePunctures
-import Draft.Core.CapEffective
+module
+
+public import Draft.Core.GateCoreStencil
+public import Draft.Core.GatePunctures
+public import Draft.Core.CapEffective
+
+@[expose] public section
 
 /-! # Punctured colourings of the physical elementary cluster
 

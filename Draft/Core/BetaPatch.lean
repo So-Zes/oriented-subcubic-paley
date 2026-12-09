@@ -1,5 +1,9 @@
-import Draft.Core.BetaSlots
-import Draft.Core.BetaPlace
+module
+
+public import Draft.Core.BetaSlots
+public import Draft.Core.BetaPlace
+
+@[expose] public section
 
 /-!
 # Restoring the named beta patch and the adjacent square

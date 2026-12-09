@@ -1,4 +1,8 @@
-import Draft.Parts.Obst.Second
+module
+
+public import Draft.Parts.Obst.Second
+
+@[expose] public section
 
 /-!
 # Chains with a β end and the tournament `second`

@@ -1,5 +1,9 @@
-import Draft.Core.ForkContacts
-import Draft.Core.LeafRunGroups
+module
+
+public import Draft.Core.ForkContacts
+public import Draft.Core.LeafRunGroups
+
+@[expose] public section
 
 /-! # The physical runs strictly on either side of a fork -/
 

@@ -1,4 +1,8 @@
-import Draft.Core.GateRowsData.WideTransfer3x372LocationBlocks
+module
+
+public import Draft.Core.GateRowsData.WideTransfer3x372LocationBlocks
+
+@[expose] public section
 
 /-! # Positions of the real permuted exceptional boundary words -/
 

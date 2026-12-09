@@ -1,4 +1,8 @@
-import Draft.Core.GateChunkBits
+module
+
+public import Draft.Core.GateChunkBits
+
+@[expose] public section
 
 /-! # Directed core edges and thin vertices for the gate checker -/
 

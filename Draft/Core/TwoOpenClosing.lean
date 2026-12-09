@@ -1,4 +1,8 @@
-import Draft.Core.TwoOpenWords
+module
+
+public import Draft.Core.TwoOpenWords
+
+@[expose] public section
 
 /-! # Closing a short run while its companion stays open
 

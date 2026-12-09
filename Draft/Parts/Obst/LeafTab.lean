@@ -1,4 +1,8 @@
-import Draft.Parts.Obst.Search
+module
+
+public import Draft.Parts.Obst.Search
+
+@[expose] public section
 
 /-!
 # The leaf table

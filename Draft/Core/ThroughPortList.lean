@@ -1,4 +1,8 @@
-import Draft.Core.ThroughPortCodes
+module
+
+public import Draft.Core.ThroughPortCodes
+
+@[expose] public section
 
 /-! # The ordered port placements of four and six distinct ends -/
 

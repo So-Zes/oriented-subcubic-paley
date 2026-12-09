@@ -1,6 +1,10 @@
-import Draft.Core.CycleChart
-import Draft.Core.Pentagon
-import Draft.Parts.Arcs.Transport
+module
+
+public import Draft.Core.CycleChart
+public import Draft.Core.Pentagon
+public import Draft.Parts.Arcs.Transport
+
+@[expose] public section
 
 /-!
 # Choosing the three independent middle origins

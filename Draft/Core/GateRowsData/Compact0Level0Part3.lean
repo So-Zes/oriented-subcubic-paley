@@ -1,16 +1,20 @@
-import Draft.Core.GateMirrorBank
-import Draft.Core.GateOrbitSupply
-import Draft.Core.GatePackedModel
-import Draft.Core.GateRowsData.K4Modes
-import Draft.Core.GateRowsData.TetraIrreducible1Book
-import Draft.Core.GateRowsData.TetraIrreducible1Expansion
-import Draft.Core.GateRowsData.TetraIrreducible2Book
-import Draft.Core.GateRowsData.TetraIrreducible2Expansion
-import Draft.Core.GateRowsData.TetraPrefixChecks
-import Draft.Core.GateSuppressedTable
-import Draft.Parts.Tables.GateG1_00
-import Draft.Parts.Tables.GateG1_02
-import Draft.Parts.Tables.GateG1_03
+module
+
+public import Draft.Core.GateMirrorBank
+public import Draft.Core.GateOrbitSupply
+public import Draft.Core.GatePackedModel
+public import Draft.Core.GateRowsData.K4Modes
+public import Draft.Core.GateRowsData.TetraIrreducible1Book
+public import Draft.Core.GateRowsData.TetraIrreducible1Expansion
+public import Draft.Core.GateRowsData.TetraIrreducible2Book
+public import Draft.Core.GateRowsData.TetraIrreducible2Expansion
+public import Draft.Core.GateRowsData.TetraPrefixChecks
+public import Draft.Core.GateSuppressedTable
+public import Draft.Parts.Tables.GateG1_00
+public import Draft.Parts.Tables.GateG1_02
+public import Draft.Parts.Tables.GateG1_03
+
+@[expose] public section
 
 /-! # Coverage of the elementary signed stencils -/
 

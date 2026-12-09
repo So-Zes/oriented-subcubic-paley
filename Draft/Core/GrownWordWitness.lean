@@ -1,5 +1,9 @@
-import Draft.Core.SquareSpikes
-import Draft.Core.GrownSquare
+module
+
+public import Draft.Core.SquareSpikes
+public import Draft.Core.GrownSquare
+
+@[expose] public section
 
 /-!
 # Seven explicit boundary assignments for a grown square

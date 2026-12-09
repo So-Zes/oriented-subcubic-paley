@@ -1,4 +1,8 @@
-import Draft.Core.GateBits
+module
+
+public import Draft.Core.GateBits
+
+@[expose] public section
 
 /-!
 # Kernel gate checks on consecutive blocks of exterior assignments

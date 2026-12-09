@@ -1,4 +1,8 @@
-import Draft.Core.RunLift
+module
+
+public import Draft.Core.RunLift
+
+@[expose] public section
 
 /-!
 # Uniqueness of incident second requests

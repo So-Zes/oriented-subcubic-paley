@@ -1,5 +1,9 @@
-import Draft.Core.RouteIntervals
-import Draft.Core.LegCut
+module
+
+public import Draft.Core.RouteIntervals
+public import Draft.Core.LegCut
+
+@[expose] public section
 
 /-!
 # Available physical arm slots on a simple tree path

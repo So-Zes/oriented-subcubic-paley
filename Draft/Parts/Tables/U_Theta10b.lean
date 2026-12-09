@@ -1,4 +1,8 @@
-import Draft.Parts.Kernel.Slice
+module
+
+public import Draft.Parts.Kernel.Slice
+
+@[expose] public section
 
 /-!
 # A graph of order 10 at the end of the theta case (hubs 0, 1; paths 0 2 1, 0 3 4 1, 0 5 6 1; y = 7 adjacent to 3 and 6; s = 8 adjacent to 2 and y; t = 9 adjacent to s, 4, 5)

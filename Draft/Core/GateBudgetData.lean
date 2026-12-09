@@ -1,5 +1,9 @@
-import Draft.Core.GatePunctureData
-import Draft.Core.GatePackedModel
+module
+
+public import Draft.Core.GatePunctureData
+public import Draft.Core.GatePackedModel
+
+@[expose] public section
 
 /-! # Finite counts of paired and effectively punctured arcs in the printed stencil -/
 

@@ -1,4 +1,8 @@
-import Draft.Core.TreePathShape
+module
+
+public import Draft.Core.TreePathShape
+
+@[expose] public section
 
 /-!
 # A longest path starting at any branch

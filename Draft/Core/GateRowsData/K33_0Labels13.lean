@@ -1,44 +1,48 @@
-import Draft.Core.GateRowsData.K33_0Traces13
-import Draft.Core.GateRowsData.BicliqueRectangle993
-import Draft.Core.GateRowsData.BicliqueRectangle994
-import Draft.Core.GateRowsData.BicliqueRectangle996
-import Draft.Core.GateRowsData.BicliqueRectangle998
-import Draft.Core.GateRowsData.BicliqueRectangle999
-import Draft.Core.GateRowsData.BicliqueRectangle1242
-import Draft.Core.GateRowsData.BicliqueRectangle1260
-import Draft.Core.GateRowsData.BicliqueRectangle1489
-import Draft.Core.GateRowsData.BicliqueRectangle1536
-import Draft.Core.GateRowsData.BicliqueRectangle1562
-import Draft.Core.GateRowsData.BicliqueRectangle1706
-import Draft.Core.GateRowsData.BicliqueRectangle1716
-import Draft.Core.GateRowsData.BicliqueRectangle1721
-import Draft.Core.GateRowsData.BicliqueRectangle1723
-import Draft.Core.GateRowsData.BicliqueRectangle1773
-import Draft.Core.GateRowsData.BicliqueRectangle1776
-import Draft.Core.GateRowsData.BicliqueRectangle1778
-import Draft.Core.GateRowsData.BicliqueRectangle1859
-import Draft.Core.GateRowsData.BicliqueRectangle2210
-import Draft.Core.GateRowsData.BicliqueRectangle2424
-import Draft.Core.GateRowsData.BicliqueRectangle2484
-import Draft.Core.GateRowsData.BicliqueRectangle2485
-import Draft.Core.GateRowsData.BicliqueRectangle2502
-import Draft.Core.GateRowsData.BicliqueRectangle2564
-import Draft.Core.GateRowsData.BicliqueRectangle2565
-import Draft.Core.GateRowsData.BicliqueRectangle2620
-import Draft.Core.GateRowsData.BicliqueRectangle2637
-import Draft.Core.GateRowsData.BicliqueRectangle2656
-import Draft.Core.GateRowsData.BicliqueRectangle2657
-import Draft.Core.GateRowsData.BicliqueRectangle2658
-import Draft.Core.GateRowsData.BicliqueRectangle2662
-import Draft.Core.GateRowsData.BicliqueRectangle2668
-import Draft.Core.GateRowsData.BicliqueRectangle2720
-import Draft.Core.GateRowsData.BicliqueRectangle2721
-import Draft.Core.GateRowsData.BicliqueRectangle2722
-import Draft.Core.GateRowsData.BicliqueRectangle2723
-import Draft.Core.GateRowsData.BicliqueRectangle2752
-import Draft.Core.GateRowsData.BicliqueRectangle2863
-import Draft.Core.GateRowsData.BicliqueRectangle2902
-import Draft.Core.GateRowsData.BicliqueRectangle3186
+module
+
+public import Draft.Core.GateRowsData.K33_0Traces13
+public import Draft.Core.GateRowsData.BicliqueRectangle993
+public import Draft.Core.GateRowsData.BicliqueRectangle994
+public import Draft.Core.GateRowsData.BicliqueRectangle996
+public import Draft.Core.GateRowsData.BicliqueRectangle998
+public import Draft.Core.GateRowsData.BicliqueRectangle999
+public import Draft.Core.GateRowsData.BicliqueRectangle1242
+public import Draft.Core.GateRowsData.BicliqueRectangle1260
+public import Draft.Core.GateRowsData.BicliqueRectangle1489
+public import Draft.Core.GateRowsData.BicliqueRectangle1536
+public import Draft.Core.GateRowsData.BicliqueRectangle1562
+public import Draft.Core.GateRowsData.BicliqueRectangle1706
+public import Draft.Core.GateRowsData.BicliqueRectangle1716
+public import Draft.Core.GateRowsData.BicliqueRectangle1721
+public import Draft.Core.GateRowsData.BicliqueRectangle1723
+public import Draft.Core.GateRowsData.BicliqueRectangle1773
+public import Draft.Core.GateRowsData.BicliqueRectangle1776
+public import Draft.Core.GateRowsData.BicliqueRectangle1778
+public import Draft.Core.GateRowsData.BicliqueRectangle1859
+public import Draft.Core.GateRowsData.BicliqueRectangle2210
+public import Draft.Core.GateRowsData.BicliqueRectangle2424
+public import Draft.Core.GateRowsData.BicliqueRectangle2484
+public import Draft.Core.GateRowsData.BicliqueRectangle2485
+public import Draft.Core.GateRowsData.BicliqueRectangle2502
+public import Draft.Core.GateRowsData.BicliqueRectangle2564
+public import Draft.Core.GateRowsData.BicliqueRectangle2565
+public import Draft.Core.GateRowsData.BicliqueRectangle2620
+public import Draft.Core.GateRowsData.BicliqueRectangle2637
+public import Draft.Core.GateRowsData.BicliqueRectangle2656
+public import Draft.Core.GateRowsData.BicliqueRectangle2657
+public import Draft.Core.GateRowsData.BicliqueRectangle2658
+public import Draft.Core.GateRowsData.BicliqueRectangle2662
+public import Draft.Core.GateRowsData.BicliqueRectangle2668
+public import Draft.Core.GateRowsData.BicliqueRectangle2720
+public import Draft.Core.GateRowsData.BicliqueRectangle2721
+public import Draft.Core.GateRowsData.BicliqueRectangle2722
+public import Draft.Core.GateRowsData.BicliqueRectangle2723
+public import Draft.Core.GateRowsData.BicliqueRectangle2752
+public import Draft.Core.GateRowsData.BicliqueRectangle2863
+public import Draft.Core.GateRowsData.BicliqueRectangle2902
+public import Draft.Core.GateRowsData.BicliqueRectangle3186
+
+@[expose] public section
 
 /-! # Restoring the labels of each verified six-vertex frame -/
 

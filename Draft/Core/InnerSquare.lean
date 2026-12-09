@@ -1,5 +1,9 @@
-import Draft.Core.CommonPort
-import Draft.Core.SquareChart
+module
+
+public import Draft.Core.CommonPort
+public import Draft.Core.SquareChart
+
+@[expose] public section
 
 /-!
 # A reducible orientation at an interior alternating square

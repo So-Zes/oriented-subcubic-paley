@@ -1,32 +1,36 @@
-import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read1
-import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read2
-import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read3
-import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read4
-import Draft.Core.GateRowsData.beta1betaTransfers20
-import Draft.Core.GateRowsData.beta1betaTransfers21
-import Draft.Core.GateRowsData.beta1betaTransfers22
-import Draft.Core.GateRowsData.beta1betaTransfers23
-import Draft.Core.GateRowsData.beta1betaTransfers24
-import Draft.Core.GateRowsData.beta1betaTransfers25
-import Draft.Core.GateRowsData.beta1betaTransfers26
-import Draft.Core.GateRowsData.beta1betaTransfers27
-import Draft.Core.GateRowsData.beta1betaTransfers28
-import Draft.Core.GateRowsData.beta1betaTransfers29
-import Draft.Core.GateRowsData.beta1betaTransfers30
-import Draft.Core.GateRowsData.beta1betaTransfers31
-import Draft.Core.GateRowsData.beta1betaTransfers32
-import Draft.Core.GateRowsData.beta1betaTransfers33
-import Draft.Core.GateRowsData.beta1betaTransfers34
-import Draft.Core.GateRowsData.beta1betaTransfers35
-import Draft.Core.GateRowsData.beta1betaTransfers36
-import Draft.Core.GateRowsData.beta1betaTransfers37
-import Draft.Core.GateRowsData.beta1betaTransfers38
-import Draft.Core.GateRowsData.beta1betaTransfers39
-import Draft.Core.GateRowsData.beta1betaTransfers40
-import Draft.Core.GateRowsData.beta1betaTransfers41
-import Draft.Core.GateRowsData.beta1betaTransfers42
-import Draft.Core.GateRowsData.beta1betaTransfers43
-import Draft.Core.GateTransferReading
+module
+
+public import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read1
+public import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read2
+public import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read3
+public import Draft.Core.GateRowsData.alpha1betaRevTransportLevel1Read4
+public import Draft.Core.GateRowsData.beta1betaTransfers20
+public import Draft.Core.GateRowsData.beta1betaTransfers21
+public import Draft.Core.GateRowsData.beta1betaTransfers22
+public import Draft.Core.GateRowsData.beta1betaTransfers23
+public import Draft.Core.GateRowsData.beta1betaTransfers24
+public import Draft.Core.GateRowsData.beta1betaTransfers25
+public import Draft.Core.GateRowsData.beta1betaTransfers26
+public import Draft.Core.GateRowsData.beta1betaTransfers27
+public import Draft.Core.GateRowsData.beta1betaTransfers28
+public import Draft.Core.GateRowsData.beta1betaTransfers29
+public import Draft.Core.GateRowsData.beta1betaTransfers30
+public import Draft.Core.GateRowsData.beta1betaTransfers31
+public import Draft.Core.GateRowsData.beta1betaTransfers32
+public import Draft.Core.GateRowsData.beta1betaTransfers33
+public import Draft.Core.GateRowsData.beta1betaTransfers34
+public import Draft.Core.GateRowsData.beta1betaTransfers35
+public import Draft.Core.GateRowsData.beta1betaTransfers36
+public import Draft.Core.GateRowsData.beta1betaTransfers37
+public import Draft.Core.GateRowsData.beta1betaTransfers38
+public import Draft.Core.GateRowsData.beta1betaTransfers39
+public import Draft.Core.GateRowsData.beta1betaTransfers40
+public import Draft.Core.GateRowsData.beta1betaTransfers41
+public import Draft.Core.GateRowsData.beta1betaTransfers42
+public import Draft.Core.GateRowsData.beta1betaTransfers43
+public import Draft.Core.GateTransferReading
+
+@[expose] public section
 
 /-! # Applying the printed transformations to the elementary gate -/
 

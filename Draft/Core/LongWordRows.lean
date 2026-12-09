@@ -1,6 +1,10 @@
-import Draft.Core.TwoSpanningPhysical
-import Draft.Core.SingleTruncation
-import Draft.Core.SingleSharedTruncation
+module
+
+public import Draft.Core.TwoSpanningPhysical
+public import Draft.Core.SingleTruncation
+public import Draft.Core.SingleSharedTruncation
+
+@[expose] public section
 
 /-! # Reducing the full path extension to cuts with a short run at a leaf -/
 

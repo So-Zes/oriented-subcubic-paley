@@ -1,8 +1,12 @@
-import Draft.Core.WordTables.B0Complete
-import Draft.Core.WordTables.B1Complete
-import Draft.Core.WordTables.E0Complete
-import Draft.Core.WordTables.E1Complete
-import Draft.Core.WordTables.E3Complete
+module
+
+public import Draft.Core.WordTables.B0Complete
+public import Draft.Core.WordTables.B1Complete
+public import Draft.Core.WordTables.E0Complete
+public import Draft.Core.WordTables.E1Complete
+public import Draft.Core.WordTables.E3Complete
+
+@[expose] public section
 
 /-!
 # The B and E frontier families

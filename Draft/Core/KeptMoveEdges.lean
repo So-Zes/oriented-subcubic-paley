@@ -1,4 +1,8 @@
-import Draft.Core.MoveContacts
+module
+
+public import Draft.Core.MoveContacts
+
+@[expose] public section
 
 /-!
 # Original shore incidences of a retained pin arm

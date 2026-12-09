@@ -1,31 +1,35 @@
-import Draft.Core.GateRowsData.BetaIrreducible11Book
-import Draft.Core.GateRowsData.BetaIrreducible11Expanded
-import Draft.Core.GateRowsData.BetaIrreducible12Book
-import Draft.Core.GateRowsData.BetaIrreducible12Expanded
-import Draft.Core.GateRowsData.BetaIrreducible14Book
-import Draft.Core.GateRowsData.BetaIrreducible14Expanded
-import Draft.Core.GateRowsData.BetaIrreducible22Book
-import Draft.Core.GateRowsData.BetaIrreducible22Expanded
-import Draft.Core.GateRowsData.BetaIrreducible23Book
-import Draft.Core.GateRowsData.BetaIrreducible23Expanded
-import Draft.Core.GateRowsData.BetaIrreducible26Book
-import Draft.Core.GateRowsData.BetaIrreducible26Expanded
-import Draft.Core.GateRowsData.BetaIrreducible27Book
-import Draft.Core.GateRowsData.BetaIrreducible27Expanded
-import Draft.Core.GateRowsData.BetaIrreducible33Book
-import Draft.Core.GateRowsData.BetaIrreducible33Expanded
-import Draft.Core.GateRowsData.BetaIrreducible36Book
-import Draft.Core.GateRowsData.BetaIrreducible36Expanded
-import Draft.Core.GateRowsData.BetaIrreducible6Book
-import Draft.Core.GateRowsData.BetaIrreducible6Expanded
-import Draft.Core.GateRowsData.BetaScalarPrefixes
-import Draft.Core.GateRowsData.beta1betaModesPart0
-import Draft.Core.GateRowsData.beta1betaModesPart1
-import Draft.Core.GateRowsData.beta1betaModesPart2
-import Draft.Core.GateRowsData.beta1betaModesPart3
-import Draft.Core.GateRowsData.beta1betaModesPart4
-import Draft.Core.GateScalarReceipt
-import Draft.Core.GateScalarWindows
+module
+
+public import Draft.Core.GateRowsData.BetaIrreducible11Book
+public import Draft.Core.GateRowsData.BetaIrreducible11Expanded
+public import Draft.Core.GateRowsData.BetaIrreducible12Book
+public import Draft.Core.GateRowsData.BetaIrreducible12Expanded
+public import Draft.Core.GateRowsData.BetaIrreducible14Book
+public import Draft.Core.GateRowsData.BetaIrreducible14Expanded
+public import Draft.Core.GateRowsData.BetaIrreducible22Book
+public import Draft.Core.GateRowsData.BetaIrreducible22Expanded
+public import Draft.Core.GateRowsData.BetaIrreducible23Book
+public import Draft.Core.GateRowsData.BetaIrreducible23Expanded
+public import Draft.Core.GateRowsData.BetaIrreducible26Book
+public import Draft.Core.GateRowsData.BetaIrreducible26Expanded
+public import Draft.Core.GateRowsData.BetaIrreducible27Book
+public import Draft.Core.GateRowsData.BetaIrreducible27Expanded
+public import Draft.Core.GateRowsData.BetaIrreducible33Book
+public import Draft.Core.GateRowsData.BetaIrreducible33Expanded
+public import Draft.Core.GateRowsData.BetaIrreducible36Book
+public import Draft.Core.GateRowsData.BetaIrreducible36Expanded
+public import Draft.Core.GateRowsData.BetaIrreducible6Book
+public import Draft.Core.GateRowsData.BetaIrreducible6Expanded
+public import Draft.Core.GateRowsData.BetaScalarPrefixes
+public import Draft.Core.GateRowsData.beta1betaModesPart0
+public import Draft.Core.GateRowsData.beta1betaModesPart1
+public import Draft.Core.GateRowsData.beta1betaModesPart2
+public import Draft.Core.GateRowsData.beta1betaModesPart3
+public import Draft.Core.GateRowsData.beta1betaModesPart4
+public import Draft.Core.GateScalarReceipt
+public import Draft.Core.GateScalarWindows
+
+@[expose] public section
 
 /-! # Numerical least-prefix receipts for the beta model -/
 

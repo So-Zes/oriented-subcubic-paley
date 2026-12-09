@@ -1,6 +1,10 @@
-import Draft.Core.SelectedWordSigns
-import Draft.Core.NormalizedLetters
-import Draft.Core.RunIntervalGeometry
+module
+
+public import Draft.Core.SelectedWordSigns
+public import Draft.Core.NormalizedLetters
+public import Draft.Core.RunIntervalGeometry
+
+@[expose] public section
 
 /-! # Every intermediate port of the truncated run carries its exterior label -/
 

@@ -1,4 +1,8 @@
-import Draft.Spec
+module
+
+public import Draft.Spec
+
+@[expose] public section
 
 namespace Seven
 

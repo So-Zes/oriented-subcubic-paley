@@ -1,4 +1,8 @@
-import Draft.Core.ThroughFrameMasks
+module
+
+public import Draft.Core.ThroughFrameMasks
+
+@[expose] public section
 
 /-!
 # Reading the contacts of a through-pentagon from four-bit port digits

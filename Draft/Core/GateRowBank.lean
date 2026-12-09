@@ -1,4 +1,8 @@
-import Draft.Core.GateNeighbours
+module
+
+public import Draft.Core.GateNeighbours
+
+@[expose] public section
 
 /-!
 # Applying a table of unconditional and short directed gate rows

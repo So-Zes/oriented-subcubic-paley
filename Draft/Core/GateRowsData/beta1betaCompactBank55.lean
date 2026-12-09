@@ -1,21 +1,26 @@
-import Draft.Core.GateChunkCover
-import Draft.Core.GateRowsData.BetaScalarReading0
-import Draft.Core.GateRowsData.BetaScalarReading1
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan197
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan245
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan297
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan54
-import Draft.Core.GateRowsData.Sparsebeta1betaPlan8
-import Draft.Core.GateRowsData.beta1betaModesPart4
-import Draft.Core.GateRowsData.beta1betaTransportLevel1Read0
-import Draft.Core.GateRowsData.beta1betaTransportLevel1Read1
-import Draft.Core.GateRowsData.beta1betaTransportLevel1Read2
-import Draft.Core.GateRowsData.beta1betaTransportLevel1Read3
-import Draft.Core.GateRowsData.beta1betaTransportLevel1Read4
-import Draft.Core.GateRowsData.beta1betaTransportLevel2Read0
-import Draft.Core.GateSinglePlan
-import Draft.Core.GateSparseChart
-import Draft.Core.GateSparsePlan
+module
+
+public import Draft.Core.GateChunkCover
+public import Draft.Core.GateRowsData.BetaScalarReading0
+public import Draft.Core.GateRowsData.BetaScalarReading1
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan197
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan245
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan297
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan54
+public import Draft.Core.GateRowsData.Sparsebeta1betaPlan8
+public import Draft.Core.GateRowsData.beta1betaModesPart4
+public import Draft.Core.GateRowsData.beta1betaTransportLevel1Read0
+public import Draft.Core.GateRowsData.beta1betaTransportLevel1Read1
+public import Draft.Core.GateRowsData.beta1betaTransportLevel1Read2
+public import Draft.Core.GateRowsData.beta1betaTransportLevel1Read3
+public import Draft.Core.GateRowsData.beta1betaTransportLevel1Read4
+public import Draft.Core.GateRowsData.beta1betaTransportLevel2Read0
+public import Draft.Core.GateSinglePlan
+public import Draft.Core.GateSparseChart
+public import Draft.Core.GateSparsePlan
+import all Init.Data.Array.Basic
+
+@[expose] public section
 
 /-! # Local elementary rows beyond the delivered G1 tables -/
 

@@ -1,5 +1,9 @@
-import Draft.Core.EndGateProtocol
-import Draft.Parts.Kernel.RowCache
+module
+
+public import Draft.Core.EndGateProtocol
+public import Draft.Parts.Kernel.RowCache
+
+@[expose] public section
 
 /-!
 # Evaluating the tight ends with balanced digit columns

@@ -1,5 +1,9 @@
-import Draft.Core.GateModels
-import Draft.Core.GateStencil
+module
+
+public import Draft.Core.GateModels
+public import Draft.Core.GateStencil
+
+@[expose] public section
 
 /-! # Ternary codes for the signed edge subdivisions of an elementary gate -/
 

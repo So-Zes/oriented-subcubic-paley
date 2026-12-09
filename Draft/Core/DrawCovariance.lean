@@ -1,6 +1,10 @@
-import Draft.Core.WordIntervals
-import Draft.Core.WordNormalization
-import Draft.Core.OneOpenMasks
+module
+
+public import Draft.Core.WordIntervals
+public import Draft.Core.WordNormalization
+public import Draft.Core.OneOpenMasks
+
+@[expose] public section
 
 /-! # Independent arm assignments on a prefix under a change of colours -/
 

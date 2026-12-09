@@ -1,4 +1,8 @@
-import Draft.Core.SeparatedCaps
+module
+
+public import Draft.Core.SeparatedCaps
+
+@[expose] public section
 
 /-! # The two exposed caps of a chain and one intervening square
 

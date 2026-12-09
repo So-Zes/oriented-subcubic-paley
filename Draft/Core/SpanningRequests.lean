@@ -1,6 +1,10 @@
-import Draft.Core.OneArcFourPole
-import Draft.Core.ObstructionCompletion
-import Draft.Core.DirectRequests
+module
+
+public import Draft.Core.OneArcFourPole
+public import Draft.Core.ObstructionCompletion
+public import Draft.Core.DirectRequests
+
+@[expose] public section
 
 /-!
 # The spanning obstruction in a four-pole with two directed requests

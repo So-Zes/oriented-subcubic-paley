@@ -1,4 +1,8 @@
-import Draft.Core.ExteriorCodes
+module
+
+public import Draft.Core.ExteriorCodes
+
+@[expose] public section
 
 /-! Four selected bit positions for reading every lane of a palette mask at once. -/
 

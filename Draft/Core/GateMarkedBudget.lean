@@ -1,5 +1,9 @@
-import Draft.Core.GateBudgetData
-import Draft.Core.GatePackedIndex
+module
+
+public import Draft.Core.GateBudgetData
+public import Draft.Core.GatePackedIndex
+
+@[expose] public section
 
 /-! # The two multisets counted by the physical and bit-sliced gate budgets -/
 

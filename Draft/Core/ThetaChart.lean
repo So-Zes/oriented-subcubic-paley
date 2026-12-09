@@ -1,4 +1,8 @@
-import Draft.Core.PortTemplate
+module
+
+public import Draft.Core.PortTemplate
+
+@[expose] public section
 
 /-!
 # The two theta charts in Lemma 7.1

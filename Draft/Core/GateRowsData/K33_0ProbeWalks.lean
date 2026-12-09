@@ -1,5 +1,9 @@
-import Draft.Core.GateProbeNumbers
-import Draft.Core.GateRowsData.K33_0Screen
+module
+
+public import Draft.Core.GateProbeNumbers
+public import Draft.Core.GateRowsData.K33_0Screen
+
+@[expose] public section
 
 /-! # Numbered cycle witnesses for the physical gate screen -/
 

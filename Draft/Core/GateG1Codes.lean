@@ -1,4 +1,8 @@
-import Draft.Core.GateChunkBits
+module
+
+public import Draft.Core.GateChunkBits
+
+@[expose] public section
 
 /-! # The canonical numbered placements supplied for case G1 -/
 

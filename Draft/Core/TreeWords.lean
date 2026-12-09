@@ -1,6 +1,10 @@
-import Draft.Core.SeparatedCaps
-import Draft.Core.DoubleChain
-import Draft.Core.SignedTree
+module
+
+public import Draft.Core.SeparatedCaps
+public import Draft.Core.DoubleChain
+public import Draft.Core.SignedTree
+
+@[expose] public section
 
 /-!
 # A signed-tree exception is a bounded graph or a square word

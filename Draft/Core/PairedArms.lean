@@ -1,5 +1,9 @@
-import Draft.Core.ClosedArms
-import Draft.Core.SmallModels
+module
+
+public import Draft.Core.ClosedArms
+public import Draft.Core.SmallModels
+
+@[expose] public section
 
 /-!
 # The two connected arms of a closed obstruction

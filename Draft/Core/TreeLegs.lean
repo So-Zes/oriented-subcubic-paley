@@ -1,4 +1,8 @@
-import Draft.Core.BranchBase
+module
+
+public import Draft.Core.BranchBase
+
+@[expose] public section
 
 /-!
 # Leaf-to-leaf legs of a closed blocking tree

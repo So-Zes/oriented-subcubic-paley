@@ -1,13 +1,17 @@
-import Draft.Core.GateAlphaReversal
-import Draft.Core.GateRowsData.AlphaScalarReading1
-import Draft.Core.GateRowsData.Compact1Level0Part17
-import Draft.Core.GateRowsData.Compact1Level0Part18
-import Draft.Core.GateRowsData.Compact1Level0Part19
-import Draft.Core.GateRowsData.Compact1Level0Part20
-import Draft.Core.GateRowsData.Compact1Level0Part21
-import Draft.Core.GateRowsData.Compact1Level0Part27
-import Draft.Core.GateRowsData.Compact1Level0Part29
-import Draft.Core.GateRowsData.alpha1betaRevModes
+module
+
+public import Draft.Core.GateAlphaReversal
+public import Draft.Core.GateRowsData.AlphaScalarReading1
+public import Draft.Core.GateRowsData.Compact1Level0Part17
+public import Draft.Core.GateRowsData.Compact1Level0Part18
+public import Draft.Core.GateRowsData.Compact1Level0Part19
+public import Draft.Core.GateRowsData.Compact1Level0Part20
+public import Draft.Core.GateRowsData.Compact1Level0Part21
+public import Draft.Core.GateRowsData.Compact1Level0Part27
+public import Draft.Core.GateRowsData.Compact1Level0Part29
+public import Draft.Core.GateRowsData.alpha1betaRevModes
+
+@[expose] public section
 
 /-! # Applying the printed transformations to the elementary gate -/
 

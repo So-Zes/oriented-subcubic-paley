@@ -1,13 +1,17 @@
-import Draft.Core.GatePublishedPlan
-import Draft.Parts.Tables.GateG1_29
-import Draft.Parts.Tables.GateG1_30
-import Draft.Parts.Tables.GateG1_31
-import Draft.Parts.Tables.GateG1_32
-import Draft.Parts.Tables.GateG1_33
-import Draft.Parts.Tables.GateG1_34
-import Draft.Parts.Tables.GateG1_35
-import Draft.Parts.Tables.GateG1_36
-import Draft.Parts.Tables.GateG1_37
+module
+
+public import Draft.Core.GatePublishedPlan
+public import Draft.Parts.Tables.GateG1_29
+public import Draft.Parts.Tables.GateG1_30
+public import Draft.Parts.Tables.GateG1_31
+public import Draft.Parts.Tables.GateG1_32
+public import Draft.Parts.Tables.GateG1_33
+public import Draft.Parts.Tables.GateG1_34
+public import Draft.Parts.Tables.GateG1_35
+public import Draft.Parts.Tables.GateG1_36
+public import Draft.Parts.Tables.GateG1_37
+
+@[expose] public section
 
 /-! # Published gate rows and their adjacent exterior requests -/
 

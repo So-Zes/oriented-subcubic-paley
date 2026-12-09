@@ -1,5 +1,9 @@
-import Draft.Parts.Arcs.Patch
-import Draft.Core.PaletteBridge
+module
+
+public import Draft.Parts.Arcs.Patch
+public import Draft.Core.PaletteBridge
+
+@[expose] public section
 
 /-!
 # Terminal labels after a missing arc of a chain half

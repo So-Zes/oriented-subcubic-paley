@@ -1,5 +1,9 @@
-import Draft.Core.FixedRows
-import Draft.Core.OneOpenLetters
+module
+
+public import Draft.Core.FixedRows
+public import Draft.Core.OneOpenLetters
+
+@[expose] public section
 
 /-! # The inherited colour in a fixed suffix after a run opens -/
 

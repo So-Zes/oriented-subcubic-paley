@@ -1,5 +1,9 @@
-import Draft.Core.ShapeNames
-import Draft.Core.Pentagon
+module
+
+public import Draft.Core.ShapeNames
+public import Draft.Core.Pentagon
+
+@[expose] public section
 
 /-!
 # The two length-three replacements in a good-oriented run

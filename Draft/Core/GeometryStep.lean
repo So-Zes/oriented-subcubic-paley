@@ -1,5 +1,9 @@
-import Draft.Core.FailureTree
-import Draft.Core.PhysicalLargeTree
+module
+
+public import Draft.Core.FailureTree
+public import Draft.Core.PhysicalLargeTree
+
+@[expose] public section
 
 /-! # The geometric induction step from the physical tables of a closed tree -/
 

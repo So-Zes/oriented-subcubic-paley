@@ -1,4 +1,8 @@
-import Draft.Core.GateJoinedProducts
+module
+
+public import Draft.Core.GateJoinedProducts
+
+@[expose] public section
 
 /-! # The long-by-short grid products of the signed bicliques -/
 

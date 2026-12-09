@@ -1,5 +1,9 @@
-import Draft.Core.ArcRequest
-import Draft.Core.BlockingOrder
+module
+
+public import Draft.Core.ArcRequest
+public import Draft.Core.BlockingOrder
+
+@[expose] public section
 
 /-!
 # Pure vertices on almost-blocking cycles

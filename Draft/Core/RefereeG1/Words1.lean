@@ -1,10 +1,14 @@
-import Draft.Core.GatePublishedPlanRead
-import Draft.Core.GateG1Codes
-import Draft.Core.RefereeG1.Requests1Page0
-import Draft.Core.RefereeG1.Requests1Page1
-import Draft.Core.RefereeG1.Requests1Page2
-import Draft.Core.RefereeG1.Requests1Page3
-import Draft.Core.RefereeG1.Requests1Page4
+module
+
+public import Draft.Core.GatePublishedPlanRead
+public import Draft.Core.GateG1Codes
+public import Draft.Core.RefereeG1.Requests1Page0
+public import Draft.Core.RefereeG1.Requests1Page1
+public import Draft.Core.RefereeG1.Requests1Page2
+public import Draft.Core.RefereeG1.Requests1Page3
+public import Draft.Core.RefereeG1.Requests1Page4
+
+@[expose] public section
 
 /-! # Published rows on the vertices of one physical gate -/
 

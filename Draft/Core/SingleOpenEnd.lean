@@ -1,5 +1,9 @@
-import Draft.Core.OneOpenPath
-import Draft.Core.FullOpenCases
+module
+
+public import Draft.Core.OneOpenPath
+public import Draft.Core.FullOpenCases
+
+@[expose] public section
 
 /-! # The marked companion of a single open arm at a leaf -/
 

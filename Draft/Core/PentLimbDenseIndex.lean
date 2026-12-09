@@ -1,11 +1,15 @@
-import Draft.Core.PentLimbDense0
-import Draft.Core.PentLimbDense1
-import Draft.Core.PentLimbDense2
-import Draft.Core.PentLimbDense3
-import Draft.Core.PentLimbDense4
-import Draft.Core.PentLimbDense5
-import Draft.Core.PentLimbDense6
-import Draft.Core.PentLimbDense7
+module
+
+public import Draft.Core.PentLimbDense0
+public import Draft.Core.PentLimbDense1
+public import Draft.Core.PentLimbDense2
+public import Draft.Core.PentLimbDense3
+public import Draft.Core.PentLimbDense4
+public import Draft.Core.PentLimbDense5
+public import Draft.Core.PentLimbDense6
+public import Draft.Core.PentLimbDense7
+
+@[expose] public section
 
 /-! Index the boundary rows by the seven orientation bits. -/
 

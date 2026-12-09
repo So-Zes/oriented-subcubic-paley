@@ -1,4 +1,8 @@
-import Draft.Core.PairedRowBlocks
+module
+
+public import Draft.Core.PairedRowBlocks
+
+@[expose] public section
 
 /-! Checked intervals inside one 32-state rank of a paired path table. -/
 

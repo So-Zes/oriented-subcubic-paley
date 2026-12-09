@@ -1,4 +1,8 @@
-import Draft.Core.ThroughContactClaims
+module
+
+public import Draft.Core.ThroughContactClaims
+
+@[expose] public section
 
 /-! A selected column certifies the contact edges for the same witness key. -/
 

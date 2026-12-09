@@ -1,4 +1,8 @@
-import Draft.Core.GateActualNames
+module
+
+public import Draft.Core.GateActualNames
+
+@[expose] public section
 
 /-!
 # Matching every actual gate piece to its numbered rule

@@ -1,4 +1,8 @@
-import Draft.Core.ThroughRing
+module
+
+public import Draft.Core.ThroughRing
+
+@[expose] public section
 
 /-!
 # Removing the smooth outer neighbour of a through pentagon
@@ -117,6 +121,7 @@ private def sides : Fin 6 → (Fin 6 ⊕ Fin 6) × (Fin 6 ⊕ Fin 6) × (Fin 6 �
   ![(.inl 4,.inl 1,.inl 5),(.inl 0,.inl 2,.inr 2),(.inl 1,.inl 3,.inr 3),
     (.inl 2,.inl 4,.inr 4),(.inl 3,.inl 0,.inr 5),(.inl 0,.inr 0,.inr 1)]
 
+set_option synthInstance.maxSize 256 in
 theorem patch (graph : C4C G) (girth : Girth5 G) (sep : NoSharedPentagon G) :
     Patch G (inside v s) (ports s p r) core contacts := by
   have rimStar (i : Fin 5) : Star G (v i) (v (i+4)) (v (i+1)) (s i) :=

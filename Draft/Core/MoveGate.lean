@@ -1,5 +1,9 @@
-import Draft.Core.LegMove
-import Draft.Core.GateFamilies
+module
+
+public import Draft.Core.LegMove
+public import Draft.Core.GateFamilies
+
+@[expose] public section
 
 /-!
 # The gate associated with any selection of physical moves

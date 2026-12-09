@@ -1,35 +1,39 @@
-import Draft.Core.PentLimbWide0
-import Draft.Core.PentLimbWide1
-import Draft.Core.PentLimbWide2
-import Draft.Core.PentLimbWide3
-import Draft.Core.PentLimbWide4
-import Draft.Core.PentLimbWide5
-import Draft.Core.PentLimbWide6
-import Draft.Core.PentLimbWide7
-import Draft.Core.PentLimbWide8
-import Draft.Core.PentLimbWide9
-import Draft.Core.PentLimbWide10
-import Draft.Core.PentLimbWide11
-import Draft.Core.PentLimbWide12
-import Draft.Core.PentLimbWide13
-import Draft.Core.PentLimbWide14
-import Draft.Core.PentLimbWide15
-import Draft.Core.PentLimbWide16
-import Draft.Core.PentLimbWide17
-import Draft.Core.PentLimbWide18
-import Draft.Core.PentLimbWide19
-import Draft.Core.PentLimbWide20
-import Draft.Core.PentLimbWide21
-import Draft.Core.PentLimbWide22
-import Draft.Core.PentLimbWide23
-import Draft.Core.PentLimbWide24
-import Draft.Core.PentLimbWide25
-import Draft.Core.PentLimbWide26
-import Draft.Core.PentLimbWide27
-import Draft.Core.PentLimbWide28
-import Draft.Core.PentLimbWide29
-import Draft.Core.PentLimbWide30
-import Draft.Core.PentLimbWide31
+module
+
+public import Draft.Core.PentLimbWide0
+public import Draft.Core.PentLimbWide1
+public import Draft.Core.PentLimbWide2
+public import Draft.Core.PentLimbWide3
+public import Draft.Core.PentLimbWide4
+public import Draft.Core.PentLimbWide5
+public import Draft.Core.PentLimbWide6
+public import Draft.Core.PentLimbWide7
+public import Draft.Core.PentLimbWide8
+public import Draft.Core.PentLimbWide9
+public import Draft.Core.PentLimbWide10
+public import Draft.Core.PentLimbWide11
+public import Draft.Core.PentLimbWide12
+public import Draft.Core.PentLimbWide13
+public import Draft.Core.PentLimbWide14
+public import Draft.Core.PentLimbWide15
+public import Draft.Core.PentLimbWide16
+public import Draft.Core.PentLimbWide17
+public import Draft.Core.PentLimbWide18
+public import Draft.Core.PentLimbWide19
+public import Draft.Core.PentLimbWide20
+public import Draft.Core.PentLimbWide21
+public import Draft.Core.PentLimbWide22
+public import Draft.Core.PentLimbWide23
+public import Draft.Core.PentLimbWide24
+public import Draft.Core.PentLimbWide25
+public import Draft.Core.PentLimbWide26
+public import Draft.Core.PentLimbWide27
+public import Draft.Core.PentLimbWide28
+public import Draft.Core.PentLimbWide29
+public import Draft.Core.PentLimbWide30
+public import Draft.Core.PentLimbWide31
+
+@[expose] public section
 
 /-! Index the boundary rows by the seven orientation bits. -/
 

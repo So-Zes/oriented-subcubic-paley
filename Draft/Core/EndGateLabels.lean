@@ -1,5 +1,9 @@
-import Draft.Core.SquareMasks
-import Draft.Core.GatePieces
+module
+
+public import Draft.Core.SquareMasks
+public import Draft.Core.GatePieces
+
+@[expose] public section
 
 /-!
 # Boundary relations on a tight end of a chain

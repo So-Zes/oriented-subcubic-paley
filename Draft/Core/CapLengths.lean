@@ -1,6 +1,10 @@
-import Draft.Core.CapFrame
-import Draft.Core.MoveLimbs
-import Draft.Core.ThetaCosts
+module
+
+public import Draft.Core.CapFrame
+public import Draft.Core.MoveLimbs
+public import Draft.Core.ThetaCosts
+
+@[expose] public section
 
 /-! # Weights of the six physical incidences of an end piece
 

@@ -1,5 +1,9 @@
-import Draft.Core.PentTrackRing
-import Draft.Core.OppositeDrawing
+module
+
+public import Draft.Core.PentTrackRing
+public import Draft.Core.OppositeDrawing
+
+@[expose] public section
 
 /-!
 # Building the pentagon layout from the actual route

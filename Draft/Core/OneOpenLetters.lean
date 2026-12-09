@@ -1,5 +1,9 @@
-import Draft.Core.OneOpenMasks
-import Draft.Core.WordColours
+module
+
+public import Draft.Core.OneOpenMasks
+public import Draft.Core.WordColours
+
+@[expose] public section
 
 /-! # Reading single-arm letters on a physical path -/
 

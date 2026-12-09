@@ -1,4 +1,8 @@
-import Init
+module
+
+public import Init
+
+@[expose] public section
 
 /-! Packed paired-front profiles and initial indices at origin one. -/
 

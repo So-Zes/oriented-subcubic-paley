@@ -1,5 +1,9 @@
-import Draft.Core.GatePackedExceptions
-import Draft.Core.GateRowsData.alpha1betaModesPart1
+module
+
+public import Draft.Core.GatePackedExceptions
+public import Draft.Core.GateRowsData.alpha1betaModesPart1
+
+@[expose] public section
 
 /-! # The original signed boundary words at their published positions -/
 

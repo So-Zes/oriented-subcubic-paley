@@ -1,5 +1,9 @@
-import Draft.Core.KeptRunPrefix
-import Draft.Core.RecolouredGap
+module
+
+public import Draft.Core.KeptRunPrefix
+public import Draft.Core.RecolouredGap
+
+@[expose] public section
 
 /-! # Propagating a retained arm across a gap of marked and pinned sites -/
 

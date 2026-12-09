@@ -1,5 +1,9 @@
-import Draft.Core.BetaCheckFast
-import Draft.Core.BetaTipWitness
+module
+
+public import Draft.Core.BetaCheckFast
+public import Draft.Core.BetaTipWitness
+
+@[expose] public section
 
 set_option Elab.async false
 

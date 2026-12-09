@@ -1,5 +1,9 @@
-import Draft.Core.OpenFront
-import Draft.Core.RouteBonds
+module
+
+public import Draft.Core.OpenFront
+public import Draft.Core.RouteBonds
+
+@[expose] public section
 
 /-!
 # Extracting a word from any physical path with open arms

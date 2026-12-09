@@ -1,5 +1,9 @@
-import Draft.Parts.Obst.MilestoneB
-import Draft.Parts.Obst.Beta
+module
+
+public import Draft.Parts.Obst.MilestoneB
+public import Draft.Parts.Obst.Beta
+
+@[expose] public section
 
 /-!
 # Milestone A from the main theorem and the chain case

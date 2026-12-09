@@ -1,5 +1,9 @@
-import Draft.Parts.Basic
-import Draft.Parts.Kernel.Slice
+module
+
+public import Draft.Parts.Basic
+public import Draft.Parts.Kernel.Slice
+
+@[expose] public section
 
 /-!
 # From finite checks to maps of arc sets

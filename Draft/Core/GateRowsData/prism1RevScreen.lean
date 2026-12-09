@@ -1,5 +1,9 @@
-import Draft.Core.GateModeBits
-import Draft.Core.GateChunkBits
+module
+
+public import Draft.Core.GateModeBits
+public import Draft.Core.GateChunkBits
+
+@[expose] public section
 
 /-! # Parallel ternary screening of the prism1Rev placements -/
 
