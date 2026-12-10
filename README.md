@@ -74,6 +74,44 @@ KERNEL RECHECK OK (9156 modules, 442597 declarations)
 
 That run covered every module except `Draft/Spec.lean`, which contains only definitions; it was re-checked by the kernel separately on the same day. `verify/verify.sh` includes it.
 
+## Palomar files (branch `palomar`)
+
+This branch prepares the proof for the [Palomar registry](https://palomar-registry.org). Palomar requires every Lean file to use Lean's module system, so the 9,157 files of the accepted proof (commit 178d02b3, the sources of release v1.0.0) were ported to it. The port changes no statement and no proof step:
+
+- every file starts with `module`, its imports became `public import`, and its contents are in `@[expose] public section`; the library `Draft` is compiled with `backward.privateInPublic` (see [lakefile.toml](lakefile.toml));
+- 130 files also have `import all Init.Data.Array.Basic`, so that `decide +kernel` can still unfold `Array.all` and `Vector.all`;
+- 2 files ([SlicedMeeting.lean](Draft/Core/SlicedMeeting.lean) and [EndGateProfiles.lean](Draft/Core/EndGateProfiles.lean)) also have `public import Mathlib.Order.Basic`, a module already in the closure of their imports: a module sees only the public part of that closure;
+- in [GateFlatDecide.lean](Draft/Core/GateFlatDecide.lean), which defines a tactic, `import Lean` became `public meta import Lean` and one `partial def` became `meta partial def`;
+- two declarations have one option each: `set_option backward.proofsInPublic true in` before `tipName` ([GateActualNames.lean](Draft/Core/GateActualNames.lean)) and `set_option synthInstance.maxSize 256 in` before `patch` ([ThroughArm.lean](Draft/Core/ThroughArm.lean)).
+
+Apart from these lines every file is byte for byte the accepted file.
+
+The Palomar files are:
+
+- [Challenge.lean](Challenge.lean): the four statements, with the definitions they need, importing only Mathlib (`sorry` in place of the proofs);
+- [Solution.lean](Solution.lean): the same statements, each proved in one step from a final theorem in [Draft/Milestones.lean](Draft/Milestones.lean);
+- [comparator.json](comparator.json): the four theorem names `OrientedSubcubic.hom_to_paley_iff`, `OrientedSubcubic.cubic_c4c_maps_to_paley`, `OrientedSubcubic.seven_colouring_three_edge_connected_cubic` and `OrientedSubcubic.seven_colouring_no_triangle_no_K23`, and the axioms `propext`, `Quot.sound` and `Classical.choice`;
+- [formalization.yaml](formalization.yaml): the description of the formalization.
+
+On 10 December 2026 the whole branch was built from source with warnings treated as errors (36,564 jobs, no warning and no error); `Challenge.lean` builds with exactly four `sorry` warnings. We then checked the commit in a fresh copy, with the checks of [verify/verify.sh](verify/verify.sh) and a declaration-by-declaration comparison of the statements with the accepted build:
+
+```
+STATEMENT OK core_step : Seven.Stmt.ObstructionTheorem->CoreStep
+STATEMENT OK core_all : Seven.Stmt.CoreAll
+STATEMENT OK milestone_a : Seven.Stmt.MilestoneA
+STATEMENT OK milestone_b : Seven.Stmt.MilestoneB
+STATEMENT OK main_theorem : Seven.Stmt.MainTheorem
+AXIOMS (each of the five): [propext, Quot.sound, Classical.choice]
+statement closure: 1216 constants, identical to the accepted build 178d02b3
+kernel re-check: 9140 of 9157 modules OK (439182 declarations), 0 rejected, 17 not finished
+```
+
+The kernel re-check of the last 17 modules was stopped when another job used up the memory of our machine, and is still to be done.
+
+**Cost.** On our machine, with at most four Lean processes at a time, a build from source took 13.5 hours and 43 CPU hours, and the heaviest module needed 12 GiB of memory with four threads. The kernel re-check of the accepted build took 94,369 seconds, summed over its processes. Palomar checks a submission with a second kernel within fixed time limits: con-ron for at most 1 hour, then con-leche for at most 3 hours, each with `--jobs=2`. On the export of a single heavy module, con-ron took 1,315 seconds for one and did not finish within 3,600 seconds for another, and con-leche took 322 and 1,767 seconds. The proof has 36 such modules.
+
+The port and the Palomar files were made by Claude Opus 5.5 (Anthropic) in Claude Code.
+
 ## Use of AI
 
 The proof, the formal proof and the paper were produced by AI systems, which the author set up and directed. The table lists the harness, the model and the reasoning effort used for each part of the work.
